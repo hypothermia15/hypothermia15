@@ -25,6 +25,7 @@ Open, browser-based resources in Turkish for residents, medical students and fam
 | Tool | What it is | Source |
 | --- | --- | --- |
 | [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/) | Quiz with a pool of 1,500 questions, weighted towards child and adolescent psychiatry | [repo](https://github.com/hypothermia15/kendini-test-et) |
+| [Hickam’ın Düsturu](https://hickam-dusturu.vercel.app/) | Daily seven-question game on child and adolescent psychiatry; less obvious correct answers score more | private |
 | [Ruhsal Gelişim Atlası](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 developmental theories compared on a single age axis | [repo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
 | [Psikofarmakoloji Rehberi](https://miracbarisusta.com/psikofarmakoloji-rehberi/) | Starting, titrating, monitoring and switching for 71 psychiatric medicines, with approval ages | [repo](https://github.com/hypothermia15/psikofarmarehber) |
 | [Çocuk Psikiyatrisinin Sanatı](https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/) | Reading guide to Williams and Hill's *The Art of Child and Adolescent Psychiatry* | [repo](https://github.com/hypothermia15/cocuk-psikiyatrisi-sanati) |
@@ -38,6 +39,8 @@ Open, browser-based resources in Turkish for residents, medical students and fam
 | [Aralıklı tekrar: Nasıl Hatırlarsın?](https://hypothermia15.github.io/aralikli-tekrar/) | Interactive comic on spaced repetition and the forgetting curve | [repo](https://github.com/hypothermia15/aralikli-tekrar) |
 | [Nevrotik Nöronlar](https://hypothermia15.github.io/norotik-noronlar/) | Narrated explainer on neurons, learning and anxiety, with Turkish captions | [repo](https://github.com/hypothermia15/norotik-noronlar) |
 | [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/) | Essay on anxiety as a guard dog for your needs, with nine habits | [repo](https://github.com/hypothermia15/kaygi-kurdu) |
+| [DEHB’nin Katmanları](https://hypothermia15.github.io/dehb-katmanlari/) | ADHD in four layers, from genes to behaviour, with a risk-factor game built on published ratios | [repo](https://github.com/hypothermia15/dehb-katmanlari) |
+| [Ameliyat Sabahı](https://hypothermia15.github.io/ameliyat-sabahi/) | Perioperative management of psychotropic medicines: decision game, anaesthesia tray and consultation-note builder (for physicians) | [repo](https://github.com/hypothermia15/ameliyat-sabahi) |
 
 Several of these are Turkish adaptations of other people's open work: Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım (Danya Dotan's How to ADHD), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), and three public-domain works by [Nicky Case](https://ncase.me/): Aralıklı tekrar, Nevrotik Nöronlar and Kaygı Kurdu. Licences and credits are in each repository. The tools are for education and do not replace clinical assessment.
 

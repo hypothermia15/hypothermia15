@@ -15,8 +15,8 @@ jobs:
     name: Update README with the latest website posts
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: gautamkrishnar/blog-post-workflow@v1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1.9.8
         with:
           feed_list: "https://miracbarisusta.com/feed.xml"
           max_post_count: 5

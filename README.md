@@ -1,5 +1,7 @@
 # Miraç Barış Usta
 
+<sub>[Türkçe özet ↓](#turkce)</sub>
+
 **Child and Adolescent Psychiatrist · Associate Professor**\
 Department of Child and Adolescent Psychiatry, Ondokuz Mayıs University Faculty of Medicine, Samsun, Türkiye
 
@@ -20,30 +22,47 @@ I combine clinical work with research. I see children, adolescents and their fam
 
 ## Interactive teaching tools
 
-Open, browser-based resources in Turkish for residents, medical students and families. Each has its own repository here, and the collection is on [miracbarisusta.com/rehberler](https://miracbarisusta.com/rehberler/).
+Free, browser-based resources in Turkish for residents, medical students and families. Most have their own public repository here, and the collection is on [miracbarisusta.com/rehberler](https://miracbarisusta.com/rehberler/).
+
+### Clinical & decision support
+
+| Tool | What it is | Source |
+| --- | --- | --- |
+| [Ölçek Puanlama](https://hypothermia15.github.io/olcek-puanlama/) | Browser-based raw-score calculator and Excel workbook for 51 scales used in child and adolescent psychiatry | [repo](https://github.com/hypothermia15/olcek-puanlama) |
+| [Psikofarmakoloji Rehberi](https://miracbarisusta.com/psikofarmakoloji-rehberi/) | Starting, titrating, monitoring and switching for 71 psychiatric medicines, with approval ages | [repo](https://github.com/hypothermia15/psikofarmarehber) |
+| [Ameliyat Sabahı](https://hypothermia15.github.io/ameliyat-sabahi/) | Perioperative management of psychotropic medicines: decision game, anaesthesia tray and consultation-note builder (for physicians) | [repo](https://github.com/hypothermia15/ameliyat-sabahi) |
+
+### Resident training & reading guides
 
 | Tool | What it is | Source |
 | --- | --- | --- |
 | [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/) | Quiz with a pool of 1,500 questions, weighted towards child and adolescent psychiatry | [repo](https://github.com/hypothermia15/kendini-test-et) |
 | [Hickam’ın Düsturu](https://hickam-dusturu.vercel.app/) | Daily seven-question game on child and adolescent psychiatry; less obvious correct answers score more | private |
 | [Ruhsal Gelişim Atlası](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 developmental theories compared on a single age axis | [repo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
-| [Psikofarmakoloji Rehberi](https://miracbarisusta.com/psikofarmakoloji-rehberi/) | Starting, titrating, monitoring and switching for 71 psychiatric medicines, with approval ages | [repo](https://github.com/hypothermia15/psikofarmarehber) |
 | [Çocuk Psikiyatrisinin Sanatı](https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/) | Reading guide to Williams and Hill's *The Art of Child and Adolescent Psychiatry* | [repo](https://github.com/hypothermia15/cocuk-psikiyatrisi-sanati) |
 | [Psikodinamik Psikiyatri Okuma Rehberi](https://miracbarisusta.com/psikodinamik-okuma-rehberi/) | Reading guide to Gabbard's *Psychodynamic Psychiatry in Clinical Practice* through a child psychiatry lens | [repo](https://github.com/hypothermia15/psikodinamik-okuma-rehberi) |
 | [Davranışın Biyolojisi](https://miracbarisusta.com/davranisin-biyolojisi/) | Study notes on Sapolsky's Human Behavioral Biology lectures | [repo](https://github.com/hypothermia15/davranisin-biyolojisi) |
-| [Brain Rot mu?](https://miracbarisusta.com/brain-rot-mu/) | Guide to digital media use in children and adolescents | [repo](https://github.com/hypothermia15/brain-rot-mu) |
+
+### Interactive models & cognitive tasks
+
+| Tool | What it is | Source |
+| --- | --- | --- |
+| [DEHB’nin Katmanları](https://hypothermia15.github.io/dehb-katmanlari/) | ADHD in four layers, from genes to behaviour, with a risk-factor game built on published ratios | [repo](https://github.com/hypothermia15/dehb-katmanlari) |
 | [Bipolar Manzarası](https://hypothermia15.github.io/bipolar/) | Bipolar disorder as a dynamic energy landscape | [repo](https://github.com/hypothermia15/bipolar) |
 | [Dopamin Simülatörü](https://hypothermia15.github.io/dopamin-simulatoru/) | Interactive model of a dopamine synapse | [repo](https://github.com/hypothermia15/dopamin-simulatoru) |
 | [Dikkat ve İnhibisyon Görevleri](https://hypothermia15.github.io/dikkat-gorevleri/) | Stroop, N-back and Go/No-Go in the browser | [repo](https://github.com/hypothermia15/dikkat-gorevleri) |
-| [DEHB'de Bir Sonraki Adım](https://hypothermia15.github.io/dehb-sonraki-adim/) | Situation guide for parents of a child with ADHD | [repo](https://github.com/hypothermia15/dehb-sonraki-adim) |
 | [Aralıklı tekrar: Nasıl Hatırlarsın?](https://hypothermia15.github.io/aralikli-tekrar/) | Interactive comic on spaced repetition and the forgetting curve | [repo](https://github.com/hypothermia15/aralikli-tekrar) |
 | [Nevrotik Nöronlar](https://hypothermia15.github.io/norotik-noronlar/) | Narrated explainer on neurons, learning and anxiety, with Turkish captions | [repo](https://github.com/hypothermia15/norotik-noronlar) |
-| [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/) | Essay on anxiety as a guard dog for your needs, with nine habits | [repo](https://github.com/hypothermia15/kaygi-kurdu) |
-| [DEHB’nin Katmanları](https://hypothermia15.github.io/dehb-katmanlari/) | ADHD in four layers, from genes to behaviour, with a risk-factor game built on published ratios | [repo](https://github.com/hypothermia15/dehb-katmanlari) |
-| [Ameliyat Sabahı](https://hypothermia15.github.io/ameliyat-sabahi/) | Perioperative management of psychotropic medicines: decision game, anaesthesia tray and consultation-note builder (for physicians) | [repo](https://github.com/hypothermia15/ameliyat-sabahi) |
-| [Ölçek Puanlayıcı](https://hypothermia15.github.io/olcek-puanlama/) | Browser-based raw-score calculator and Excel workbook for 51 scales used in child and adolescent psychiatry | [repo](https://github.com/hypothermia15/olcek-puanlama) |
 
-Several of these are Turkish adaptations of other people's open work: Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım (Danya Dotan's How to ADHD), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), and three public-domain works by [Nicky Case](https://ncase.me/): Aralıklı tekrar, Nevrotik Nöronlar and Kaygı Kurdu. Licences and credits are in each repository. The tools are for education and do not replace clinical assessment.
+### For families & youth
+
+| Tool | What it is | Source |
+| --- | --- | --- |
+| [DEHB'de Bir Sonraki Adım](https://hypothermia15.github.io/dehb-sonraki-adim/) | Situation guide for parents of a child with ADHD | [repo](https://github.com/hypothermia15/dehb-sonraki-adim) |
+| [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/) | Essay on anxiety as a guard dog for your needs, with nine habits | [repo](https://github.com/hypothermia15/kaygi-kurdu) |
+| [Brain Rot mu?](https://miracbarisusta.com/brain-rot-mu/) | Guide to digital media use in children and adolescents | [repo](https://github.com/hypothermia15/brain-rot-mu) |
+
+Several of these are Turkish adaptations of other people's open work: Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), and three public-domain works by [Nicky Case](https://ncase.me/): Aralıklı tekrar, Nevrotik Nöronlar and Kaygı Kurdu. Licences and credits are in each repository. The tools are for education and do not replace clinical assessment.
 
 ## Selected work
 
@@ -71,6 +90,8 @@ Plain-language articles for families on my website (in Turkish):
 Academic correspondence: miracbaris.usta@omu.edu.tr. This address is not used for clinical consultations.
 
 [Website](https://miracbarisusta.com) · [LinkedIn](https://www.linkedin.com/in/miracbarisusta) · [ResearchGate](https://www.researchgate.net/profile/Mirac_Usta2) · [Avesis](https://avesis.omu.edu.tr/miracbaris.usta)
+
+<a id="turkce"></a>
 
 <details>
 <summary>Türkçe</summary>

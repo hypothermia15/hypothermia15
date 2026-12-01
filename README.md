@@ -47,6 +47,7 @@ Free, browser-based resources in Turkish for residents, medical students and fam
 
 | Tool | What it is | Source |
 | --- | --- | --- |
+| [neurarium](https://hypothermia15.github.io/neurarium/) | 3D brain anatomy, circuits, receptors and psychopharmacology explorer in Turkish, with child psychiatry training tours and drug map | [repo](https://github.com/hypothermia15/neurarium) |
 | [DEHB’nin Katmanları](https://hypothermia15.github.io/dehb-katmanlari/) | ADHD in four layers, from genes to behaviour, with a risk-factor game built on published ratios | [repo](https://github.com/hypothermia15/dehb-katmanlari) |
 | [Bipolar Manzarası](https://hypothermia15.github.io/bipolar/) | Bipolar disorder as a dynamic energy landscape | [repo](https://github.com/hypothermia15/bipolar) |
 | [Dopamin Simülatörü](https://hypothermia15.github.io/dopamin-simulatoru/) | Interactive model of a dopamine synapse | [repo](https://github.com/hypothermia15/dopamin-simulatoru) |
@@ -62,7 +63,7 @@ Free, browser-based resources in Turkish for residents, medical students and fam
 | [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/) | Essay on anxiety as a guard dog for your needs, with nine habits | [repo](https://github.com/hypothermia15/kaygi-kurdu) |
 | [Brain Rot mu?](https://miracbarisusta.com/brain-rot-mu/) | Guide to digital media use in children and adolescents | [repo](https://github.com/hypothermia15/brain-rot-mu) |
 
-Several of these are Turkish adaptations of other people's open work: Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), and three public-domain works by [Nicky Case](https://ncase.me/): Aralıklı tekrar, Nevrotik Nöronlar and Kaygı Kurdu. Licences and credits are in each repository. The tools are for education and do not replace clinical assessment.
+Several of these are Turkish adaptations of other people's open work: neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), and three public-domain works by [Nicky Case](https://ncase.me/): Aralıklı tekrar, Nevrotik Nöronlar and Kaygı Kurdu. Licences and credits are in each repository. The tools are for education and do not replace clinical assessment.
 
 ## Selected work
 

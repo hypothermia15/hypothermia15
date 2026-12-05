@@ -37,8 +37,8 @@ Free, browser-based resources in Turkish for residents, medical students and fam
 
 | Tool | What it is | Source |
 | --- | --- | --- |
-| [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/) | Quiz with a pool of 1,500 questions, weighted towards child and adolescent psychiatry | [repo](https://github.com/hypothermia15/kendini-test-et) |
-| [ÇRS Soru Bankası](https://hypothermia15.github.io/crs-soru-bankasi/) | Active-recall and SM-2 spaced-repetition platform with 60 interactive clinical boards and 1,056 referenced items | [repo](https://github.com/hypothermia15/crs-soru-bankasi) |
+| [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/) | Quiz with a pool of 1,500 questions, 9-domain SVG competency radar, pool coverage chart and 3 reading themes | [repo](https://github.com/hypothermia15/kendini-test-et) |
+| [ÇRS Soru Bankası](https://hypothermia15.github.io/crs-soru-bankasi/) | Active-recall and SM-2 spaced-repetition platform with 60 clinical boards, 1,056 items, 7-day load forecast and 3-panel SVG analytics | [repo](https://github.com/hypothermia15/crs-soru-bankasi) |
 | [Hickam’ın Düsturu](https://hickam-dusturu.vercel.app/) | Daily seven-question game on child and adolescent psychiatry; less obvious correct answers score more | private |
 | [Ruhsal Gelişim Atlası](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 developmental theories compared on a single age axis, with 22 theorist portraits, CDC milestones and resident self-test | [repo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
 | [OSB Erken Müdahale Atlası](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 13 early autism intervention models on an age axis, 7-dimension evidence heatmap, clinical matching wizard and Türkiye RAM/BEP pathways | [repo](https://github.com/hypothermia15/osb-erken-mudahale-atlasi) |
@@ -54,22 +54,22 @@ Free, browser-based resources in Turkish for residents, medical students and fam
 | [DEHB’nin Katmanları](https://hypothermia15.github.io/dehb-katmanlari/) | ADHD in four layers, from genes to behaviour, with statistical overlap charts, myth-vs-evidence cards and a 20-factor risk-ratio game | [repo](https://github.com/hypothermia15/dehb-katmanlari) |
 | [Bipolar Manzarası](https://hypothermia15.github.io/bipolar/) | Bipolar disorder as a dynamic energy landscape | [repo](https://github.com/hypothermia15/bipolar) |
 | [Dopamin Simülatörü](https://hypothermia15.github.io/dopamin-simulatoru/) | Interactive model of a dopamine synapse | [repo](https://github.com/hypothermia15/dopamin-simulatoru) |
-| [Dikkat ve İnhibisyon Görevleri](https://hypothermia15.github.io/dikkat-gorevleri/) | Stroop, N-back and Go/No-Go in the browser | [repo](https://github.com/hypothermia15/dikkat-gorevleri) |
+| [Dikkat ve İnhibisyon Görevleri](https://hypothermia15.github.io/dikkat-gorevleri/) | Stroop, N-back and Go/No-Go in the browser with live progress bars, SVG result charts and calibrated themes | [repo](https://github.com/hypothermia15/dikkat-gorevleri) |
 | [Aralıklı tekrar: Nasıl Hatırlarsın?](https://hypothermia15.github.io/aralikli-tekrar/) | Interactive comic on spaced repetition and the forgetting curve | [repo](https://github.com/hypothermia15/aralikli-tekrar) |
-| [Nevrotik Nöronlar](https://hypothermia15.github.io/norotik-noronlar/) | Narrated explainer on neurons, learning and anxiety, with Turkish captions | [repo](https://github.com/hypothermia15/norotik-noronlar) |
+| [Nevrotik Nöronlar](https://hypothermia15.github.io/norotik-noronlar/) | Narrated explainer on neurons, learning and anxiety, with Turkish captions and mobile-responsive scaled stage | [repo](https://github.com/hypothermia15/norotik-noronlar) |
 | [Güvenin Evrimi](https://hypothermia15.github.io/guvenin-evrimi/) | Interactive game-theory guide to how trust, cooperation and distrust evolve | [repo](https://github.com/hypothermia15/guvenin-evrimi) |
 
 ### For families & youth
 
 | Tool | What it is | Source |
 | --- | --- | --- |
-| [DEHB'de Bir Sonraki Adım](https://hypothermia15.github.io/dehb-sonraki-adim/) | Situation guide for parents of a child with ADHD | [repo](https://github.com/hypothermia15/dehb-sonraki-adim) |
-| [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/) | Essay on anxiety as a guard dog for your needs, with nine habits | [repo](https://github.com/hypothermia15/kaygi-kurdu) |
+| [DEHB'de Bir Sonraki Adım](https://hypothermia15.github.io/dehb-sonraki-adim/) | Situation guide for parents of a child with ADHD, interactive 4-step Türkiye RAM/IEP pathway and printable weekly card | [repo](https://github.com/hypothermia15/dehb-sonraki-adim) |
+| [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/) | Essay on anxiety as a guard dog for your needs, with 3 themes and an interactive 9-habit & 7-day planner | [repo](https://github.com/hypothermia15/kaygi-kurdu) |
 | [Kaygıyla Serüvenler!](https://hypothermia15.github.io/kaygi-seruveni/) | Interactive story-game about anxiety where you play as the anxiety wolf (companion to Kaygı Kurdu) | [repo](https://github.com/hypothermia15/kaygi-seruveni) |
-| [Nöroçeşitlilik Rehberi](https://hypothermia15.github.io/neurodiversity/) | Plain-language guide to ADHD, autism, dyslexia, OCD, anxiety and other neurological differences | [repo](https://github.com/hypothermia15/neurodiversity) |
+| [Nöroçeşitlilik Rehberi](https://hypothermia15.github.io/neurodiversity/) | Plain-language guide to 9 neurodevelopmental & mental health conditions with instant search, filters and 3 themes | [repo](https://github.com/hypothermia15/neurodiversity) |
 | [Brain Rot mu?](https://miracbarisusta.com/brain-rot-mu/) | Guide to digital media use in children and adolescents, with an age-band evidence chart and family media-plan builder | [repo](https://github.com/hypothermia15/brain-rot-mu) |
-| [Biyolojik Yaş Hesaplayıcı](https://hypothermia15.github.io/biyolojik-yas/) | PhenoAge biological-age calculator from nine routine blood values and age, run entirely in the browser | [repo](https://github.com/hypothermia15/biyolojik-yas) |
-| [Uzun Ömür Rehberi](https://hypothermia15.github.io/uzun-yasam-rehberi/) | Evidence atlas for a longer, healthier life, with notes on licensing and reimbursement in Türkiye | [repo](https://github.com/hypothermia15/uzun-yasam-rehberi) |
+| [Biyolojik Yaş Hesaplayıcı](https://hypothermia15.github.io/biyolojik-yas/) | PhenoAge biological-age calculator with twin-arc SVG chronometer gauge, 9-biomarker contribution chart and 3 themes | [repo](https://github.com/hypothermia15/biyolojik-yas) |
+| [Uzun Ömür Rehberi](https://hypothermia15.github.io/uzun-yasam-rehberi/) | Evidence atlas of 64 longevity studies with clickable A–D evidence & category ribbons and 3 reading themes | [repo](https://github.com/hypothermia15/uzun-yasam-rehberi) |
 
 Several of these are Turkish adaptations of other people's open work: Biyolojik Yaş Hesaplayıcı ([The Longevity Initiative](https://github.com/ajsteele/bioage)), Uzun Ömür Rehberi ([geekan](https://github.com/geekan/HowToLiveLonger)), neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Nöroçeşitlilik Rehberi ([Alvar Lagerlöf](https://github.com/alvarlagerlof/neurodiversity)), Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), and five public-domain works by [Nicky Case](https://ncase.me/): Aralıklı tekrar, Nevrotik Nöronlar, Kaygı Kurdu, Kaygıyla Serüvenler! and Güvenin Evrimi. Licences and credits are in each repository. The tools are for education and do not replace clinical assessment.
 

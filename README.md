@@ -37,8 +37,8 @@ Free, browser-based resources in Turkish for residents, medical students and fam
 
 | Tool | What it is | Source |
 | --- | --- | --- |
-| [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/) | Quiz with a pool of 1,500 questions, 9-domain SVG competency radar, pool coverage chart and 3 reading themes | [repo](https://github.com/hypothermia15/kendini-test-et) |
-| [ÇRS Soru Bankası](https://hypothermia15.github.io/crs-soru-bankasi/) | Active-recall and SM-2 spaced-repetition platform with 60 clinical boards, 1,056 items, 7-day load forecast and 3-panel SVG analytics | [repo](https://github.com/hypothermia15/crs-soru-bankasi) |
+| [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/) | Quiz with a pool of 1,500 questions, untimed domain practice & mistake-drill notebook, 9-domain SVG competency radar, pool coverage chart and 3 reading themes | [repo](https://github.com/hypothermia15/kendini-test-et) |
+| [ÇRS Soru Bankası](https://hypothermia15.github.io/crs-soru-bankasi/) | Active-recall and SM-2 spaced-repetition platform with 7 clinical modules, 90 boards, 1,536 verified items, 7-day load forecast and 3-panel SVG analytics | [repo](https://github.com/hypothermia15/crs-soru-bankasi) |
 | [Hickam’ın Düsturu](https://hickam-dusturu.vercel.app/) | Daily seven-question game on child and adolescent psychiatry; less obvious correct answers score more | private |
 | [Ruhsal Gelişim Atlası](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 developmental theories compared on a single age axis, with 22 theorist portraits, CDC milestones and resident self-test | [repo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
 | [OSB Erken Müdahale Atlası](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 13 early autism intervention models on an age axis, 7-dimension evidence heatmap, clinical matching wizard and Türkiye RAM/BEP pathways | [repo](https://github.com/hypothermia15/osb-erken-mudahale-atlasi) |

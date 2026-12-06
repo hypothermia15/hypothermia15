@@ -157,6 +157,7 @@
 ---
 
 <a id="klinik-araclar"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-klinik-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-klinik-light.svg">
@@ -171,6 +172,7 @@
 | <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, 3 katmanlı güvenlik çıpası, **gelişmiş yerel KVKK anonimleştirici (ad/okul/kurum/T.C.)** ve HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | [depo](https://github.com/hypothermia15/crs-ai-prompt-rehberi) |
 
 <a id="asistan-egitimi"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-asistan-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-asistan-light.svg">
@@ -189,6 +191,7 @@
 | <a href="https://hypothermia15.github.io/davranisin-biyolojisi/"><img src="assets/thumbs/davranisin-biyolojisi.jpg" width="96" alt="Davranışın Biyolojisi"></a> | [**Davranışın Biyolojisi**](https://hypothermia15.github.io/davranisin-biyolojisi/) | Sapolsky’nin Stanford dersleri ÇRS gözüyle: 11 oturum, 29 şekil, 5 simülasyon, 7 Zaman Ölçeği halkası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/davranisin-biyolojisi/) | [depo](https://github.com/hypothermia15/davranisin-biyolojisi) |
 
 <a id="modeller-ve-gorevler"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-modeller-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-modeller-light.svg">
@@ -207,6 +210,7 @@
 | <a href="https://hypothermia15.github.io/guvenin-evrimi/"><img src="assets/thumbs/guvenin-evrimi.jpg" width="96" alt="Güvenin Evrimi"></a> | [**Güvenin Evrimi**](https://hypothermia15.github.io/guvenin-evrimi/) | Güven, iş birliği ve güvensizliğin oyun kuramıyla evrimini gösteren etkileşimli rehber | [Aç&nbsp;→](https://hypothermia15.github.io/guvenin-evrimi/) | [depo](https://github.com/hypothermia15/guvenin-evrimi) |
 
 <a id="aileler-icin"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-aile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-aile-light.svg">
@@ -237,6 +241,7 @@
 ---
 
 <a id="research"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-research-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-research-light.svg">

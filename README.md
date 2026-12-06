@@ -1,101 +1,284 @@
-# Doç. Dr. Miraç Barış Usta
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero-light.svg" alt="Doç. Dr. Miraç Barış Usta — Çocuk ve Ergen Ruh Sağlığı Dijital Eğitim ve Klinik Karar Destek Ekosistemi" width="100%">
+  </picture>
 
-**Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları Anabilim Dalı** · Ondokuz Mayıs Üniversitesi Tıp Fakültesi, Samsun  
-<sub>Associate Professor of Child and Adolescent Psychiatry · [Research & English bio ↓](#research) · [miracbarisusta.com](https://miracbarisusta.com)</sub>
+  <p>
+    <a href="#rehberler"><strong>🧭 Hızlı Başlangıç</strong></a> ·
+    <a href="#one-cikanlar"><strong>⭐ Öne Çıkan Vitrin (6)</strong></a> ·
+    <a href="#klinik-araclar"><strong>🩺 Klinik Araçlar (4)</strong></a> ·
+    <a href="#asistan-egitimi"><strong>🎓 Asistan Eğitimi (8)</strong></a> ·
+    <a href="#modeller-ve-gorevler"><strong>🧠 Modeller &amp; Görevler (8)</strong></a> ·
+    <a href="#aileler-icin"><strong>👨‍👩‍👧 Aileler &amp; Gençler (7)</strong></a> ·
+    <a href="#research"><strong>🔬 Research &amp; Bio (EN)</strong></a>
+  </p>
+
+  <p>
+    <sub>
+      🌐 <a href="https://miracbarisusta.com">miracbarisusta.com</a> ·
+      🆔 <a href="https://orcid.org/0000-0002-1573-3165">ORCID</a> ·
+      📚 <a href="https://scholar.google.com/citations?user=wby2lUwAAAAJ">Google Scholar</a> ·
+      🏛️ <a href="https://avesis.omu.edu.tr/miracbaris.usta">OMÜ AVESİS</a> ·
+      🔬 <a href="https://www.researchgate.net/profile/Mirac_Usta2">ResearchGate</a> ·
+      💼 <a href="https://www.linkedin.com/in/miracbarisusta">LinkedIn</a>
+    </sub>
+  </p>
+</div>
 
 > [!NOTE]
-> **Etkileşimli ÇRS Eğitim Rehberleri (27 Ücretsiz Web Aracı)**  
-> Tüm rehberler **12 Aralık 2026** itibarıyla [miracbarisusta.com/rehberler](https://miracbarisusta.com/rehberler/) adresinde canlıya alınacaktır. O tarihe kadar **27 aracın tamamına doğrudan aşağıdaki GitHub bağlantılarından** (tarayıcıda, ücretsiz ve üyeliksiz) giriş yapabilirsiniz.
+> **Etkileşimli ÇRS Eğitim Rehberleri — 27 Ücretsiz Web Aracı**  
+> Tüm rehberler **12 Aralık 2026** itibarıyla [miracbarisusta.com/rehberler](https://miracbarisusta.com/rehberler/) adresinde de yayına alınacaktır. O tarihe kadar **27 aracın tamamına doğrudan aşağıdaki görsel vitrin ve tablolardan** (tarayıcıda, ücretsiz, reklamsız ve üyeliksiz) anında giriş yapabilirsiniz.
 
 <a id="rehberler"></a>
 
-**Hızlı geçiş:** [Klinik Araçlar (4)](#klinik-araclar) · [Asistan Eğitimi & Okuma (8)](#asistan-egitimi) · [Modeller & Görevler (8)](#modeller-ve-gorevler) · [Aileler & Genel Okur (7)](#aileler-icin)
+### 🧭 Nereden Başlamalıyım? — Rol Odaklı Hızlı Rotalar
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🩺 Poliklinikte / Konsültasyondayım</strong><br>
+      <sub>Hızlı doz-etkileşim, ölçek puanlama ve konsültasyon notu</sub><br><br>
+      • <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi</strong></a> — 71 ilaç, CYP450, yan etki radarı<br>
+      • <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Ölçek Puanlama</strong></a> — 51 ölçek, birleşik poliklinik rapor sepeti<br>
+      • <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><strong>Ameliyat Sabahı</strong></a> — 39 ilaçta preop yönetim &amp; not üretici<br>
+      • <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>ÇRS YZ Prompt Rehberi</strong></a> — 149 XML prompt &amp; yerel KVKK maskeleme
+    </td>
+    <td width="50%" valign="top">
+      <strong>🎓 Asistanım / Uzmanlık Sınavına Çalışıyorum</strong><br>
+      <sub>Aralıklı tekrar, ayırıcı tanı vinyetleri ve sınav pratiği</sub><br><br>
+      • <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.0</strong></a> — 24 modül, 260 pano, 3.776 madde<br>
+      • <a href="https://hypothermia15.github.io/kendini-test-et/"><strong>Kendini Test Et</strong></a> — 1.500 soruluk konu aramalı bilgi yarışı<br>
+      • <a href="https://hickam-dusturu.vercel.app/"><strong>Hickam’ın Düsturu</strong></a> — Günlük 7 soruluk nadir ayırıcı tanı oyunu<br>
+      • <a href="https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/"><strong>Çocuk Psikiyatrisinin Sanatı</strong></a> — 4P formülasyon &amp; vaka dalları
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🏫 Seminer / Tıp Eğitimi / Ders Hazırlıyorum</strong><br>
+      <sub>Görsel simülasyonlar, 3B nöroanatomi ve kuramsal atlaslar</sub><br><br>
+      • <a href="https://hypothermia15.github.io/neurarium/"><strong>neurarium</strong></a> — Türkçe ÇRS turlarıyla 3B beyin ve devre haritası<br>
+      • <a href="https://hypothermia15.github.io/ruhsal-gelisim-atlasi/"><strong>Ruhsal Gelişim Atlası</strong></a> — 42 gelişim kuramı &amp; CDC basamakları<br>
+      • <a href="https://hypothermia15.github.io/davranisin-biyolojisi/"><strong>Davranışın Biyolojisi</strong></a> — Sapolsky dersleri &amp; 7 zaman ölçeği<br>
+      • <a href="https://hypothermia15.github.io/dopamin-simulatoru/"><strong>Dopamin Simülatörü</strong></a> &amp; <a href="https://hypothermia15.github.io/bipolar/"><strong>Bipolar Manzarası</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>👨‍👩‍👧 Ebeveynim / Öğretmenim / Genç Okurum</strong><br>
+      <sub>Yargısız psikoeğitim, okul/RAM-BEP yolu ve günlük rutin planları</sub><br><br>
+      • <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası</strong></a> — 13 model, kırmızı bayraklar &amp; BEP<br>
+      • <a href="https://hypothermia15.github.io/dehb-sonraki-adim/"><strong>DEHB’de Bir Sonraki Adım</strong></a> — 8 günlük adım &amp; Türkiye okul yolu<br>
+      • <a href="https://hypothermia15.github.io/brain-rot-mu/"><strong>Brain Rot mu?</strong></a> — Ekran dengesi &amp; Aile Medya Planı üretici<br>
+      • <a href="https://hypothermia15.github.io/kaygi-kurdu/"><strong>Kaygı Kurdu</strong></a> &amp; <a href="https://hypothermia15.github.io/neurodiversity/"><strong>Nöroçeşitlilik Rehberi</strong></a>
+    </td>
+  </tr>
+</table>
+
+<a id="one-cikanlar"></a>
+
+### ⭐ Öne Çıkan 6 Amiral Gemisi Rehber
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://hypothermia15.github.io/crs-soru-bankasi/">
+        <img src="assets/thumbs/crs-soru-bankasi.jpg" alt="ÇRS Soru Bankası ve Aralıklı Tekrar" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.0</strong></a><br>
+      <code>24 Modül · 260 Pano · 3.776 Madde</code><br>
+      <sub>DOI/PMID/mevzuat kaynaklı SM-2 aralıklı tekrar, Önce Çalış → Sonra Sına, Hızlı Özet tablosu ve Uzmanlık Denemesi.</sub><br>
+      <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://hypothermia15.github.io/psikofarmarehber/">
+        <img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" alt="Psikofarmakoloji Rehberi" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi</strong></a><br>
+      <code>71 İlaç · CYP450 · Yan Etki Radarı</code><br>
+      <sub>Başlama, titrasyon, kesme, çapraz geçiş matrisi, 0–18 pediatrik onay yaşı çizelgesi ve tek tıkla klinik özet kopyalama.</sub><br>
+      <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://hypothermia15.github.io/olcek-puanlama/">
+        <img src="assets/thumbs/olcek-puanlama.jpg" alt="Ölçek Puanlama" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Ölçek Puanlama</strong></a><br>
+      <code>51 Ölçek · 344 Çıktı · Excel Eşlenik</code><br>
+      <sub>Türkçe geçerlik kesmeleriyle canlı SVG çubuk/radar profili, çoklu ölçek birleşik poliklinik rapor sepeti ve SPSS satırı.</sub><br>
+      <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/">
+        <img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" alt="OSB Erken Müdahale Atlası" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v3.6</strong></a><br>
+      <code>13 Model · 17 Kırmızı Bayrak · BEP</code><br>
+      <sub>Hazır hasta profilli eşleştirme sihirbazı, ilk tanı görüşmesi iletişim rehberi, TEACCH/PECS stüdyosu ve ÇÖZGER/RAM yolu.</sub><br>
+      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://hypothermia15.github.io/ameliyat-sabahi/">
+        <img src="assets/thumbs/ameliyat-sabahi.jpg" alt="Ameliyat Sabahı" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><strong>Ameliyat Sabahı</strong></a><br>
+      <code>39 Psikotrop · SPAQI 2022 · 10 Vaka</code><br>
+      <sub>Perioperatif 72 saat şeması, anestezi etkileşim tepsisi, 1 dk hızlı kritik tur ve hazır konsültasyon notu oluşturucu.</sub><br>
+      <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/">
+        <img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" alt="ÇRS Yapay Zekâ Prompt Rehberi" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>ÇRS Yapay Zekâ Prompt Rehberi</strong></a><br>
+      <code>25 Bölüm · 149 XML Prompt · KVKK</code><br>
+      <sub>3 katmanlı güvenlik çıpası, tarayıcı içi otomatik ad/okul/T.C. maskeleyici ve insan denetimli (HITL) klinik şablonlar.</sub><br>
+      <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>🗂️ ÇRS Soru Bankası v7.0 — 24 Çekirdek Modüle Doğrudan Geçiş Haritası (260 Pano · 3.776 Madde)</strong></summary>
+<br>
+
+| Nörogelişimsel & Okul Ekseni | İçselleştirme, Duygudurum & Psikoz | Akut, Liyezon, Psikofarma & Ölçek | Gelişim, Aile, Terapi & Adli ÇRS |
+| :--- | :--- | :--- | :--- |
+| [Otizm Spektrum Bozukluğu (15p · 267m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/osb-1) | [Depresyon & İntihar Riski (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/dep-1) | [Pediatrik Psikofarmakoloji (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/psikofarma-1) | [Bebeklik Ruh Sağlığı & DC:0-5 (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/gelisim-1) |
+| [DEHB (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/dehb-1) | [Bipolar & YDDDB (15p · 262m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/bp-1) | [Pediatrik Psikiyatrik Aciller & Kriz (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/acil_kriz-1) | [Aile Sistemleri, Ebeveynlik & Kayıp (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/aile_sistem-1) |
+| [Zihinsel Yetersizlik / EGB (15p · 264m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/zy-1) | [Kaygı, OKB & Tik Bozuklukları (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/kaygi-1) | [ÇRS Ölçekleri, Nöropsikoloji & Psikometri (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/psikometri-1) | [Psikoterapiler, Görüşme & Kanıta Dayalı ÇRS (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/terapi_ebm-1) |
+| [Özgül Öğrenme & Dil-Konuşma (15p · 263m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/oob-1) | [Travma, TSSB & Bağlanma (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/travma-1) | [Pediatrik K-L & Kronik Hastalıklar (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/pediatrik_kl-1) | [Adli ÇRS, Çocuk Koruma & Klinik Etik (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/etik_adli-1) |
+| [Okul Ruh Sağlığı, RAM & BEP (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/okul_bep-1) | [Psikoz & Erken Başlangıçlı Şizofreni (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/psikoz-1) | [Uyku, Eliminasyon & K-L (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/kl_uyku-1) | [Ergenlik, NSSI, Kişilik & OKB Spektrumu (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/ergen_kimlik-1) |
+| [Gelişimsel Nörobilim & Nörogenetik (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/norobiyoloji-1) | [Yeme Bozuklukları (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/yeme-1) | [Davranım, KOKGB & Madde (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/davranim-1) | [Entegre Klinik Vinyetler & Ayırıcı Tanı (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/klinik_vaka-1) |
+
+</details>
 
 ---
 
 <a id="klinik-araclar"></a>
-### Klinik Araçlar & Karar Destek (4)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-klinik-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-klinik-light.svg">
+  <img src="assets/section-klinik-light.svg" alt="Klinik Araçlar ve Karar Destek (4)" width="100%">
+</picture>
 
-| Rehber | Ne sunar? | Giriş | Kod |
-| :--- | :--- | :---: | :---: |
-| [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaçta başlama, titrasyon, kesme, çapraz geçiş, 3 ilaçlı yan etki radarı, CYP450 etkileşim ağı, 0–18 onay yaşı çizelgesi ve **tek tıkla klinik özet kopyalama** | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
-| [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı, canlı SVG kesme puanı grafikleri, **çoklu ölçek birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | [depo](https://github.com/hypothermia15/olcek-puanlama) |
-| [**Ameliyat Sabahı**](https://hypothermia15.github.io/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://hypothermia15.github.io/ameliyat-sabahi/) | [depo](https://github.com/hypothermia15/ameliyat-sabahi) |
-| [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, 3 katmanlı güvenlik çıpası, **gelişmiş yerel KVKK anonimleştirici (ad/okul/kurum/T.C.)** ve HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | [depo](https://github.com/hypothermia15/crs-ai-prompt-rehberi) |
+| Kapak | Rehber | Ne sunar? | Giriş | Kod |
+| :---: | :--- | :--- | :---: | :---: |
+| <a href="https://hypothermia15.github.io/psikofarmarehber/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaçta başlama, titrasyon, kesme, çapraz geçiş, 3 ilaçlı yan etki radarı, CYP450 etkileşim ağı, 0–18 onay yaşı çizelgesi ve **tek tıkla klinik özet kopyalama** | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
+| <a href="https://hypothermia15.github.io/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı, canlı SVG kesme puanı grafikleri, **çoklu ölçek birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | [depo](https://github.com/hypothermia15/olcek-puanlama) |
+| <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://hypothermia15.github.io/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://hypothermia15.github.io/ameliyat-sabahi/) | [depo](https://github.com/hypothermia15/ameliyat-sabahi) |
+| <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, 3 katmanlı güvenlik çıpası, **gelişmiş yerel KVKK anonimleştirici (ad/okul/kurum/T.C.)** ve HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | [depo](https://github.com/hypothermia15/crs-ai-prompt-rehberi) |
 
 <a id="asistan-egitimi"></a>
-### Asistan Eğitimi & Okuma Rehberleri (8)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-asistan-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-asistan-light.svg">
+  <img src="assets/section-asistan-light.svg" alt="Asistan Eğitimi ve Okuma Rehberleri (8)" width="100%">
+</picture>
 
-| Rehber | Ne sunar? | Giriş | Kod |
-| :--- | :--- | :---: | :---: |
-| [**ÇRS Soru Bankası & Aralıklı Tekrar**](https://hypothermia15.github.io/crs-soru-bankasi/) | **24 çekirdek modül**, **260 pano**, **3.776 DOI/PMID kaynaklı madde**, **Önce Çalış → Sonra Sına**, **Kalanlara Odaklan & Hızlı Özet tablosu**, **esnek kısa yazım**, Uzmanlık Denemesi, Seminer Modu, Anki (`.tsv`), SM-2 & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/crs-soru-bankasi/) | [depo](https://github.com/hypothermia15/crs-soru-bankasi) |
-| [**Kendini Test Et**](https://hypothermia15.github.io/kendini-test-et/) | 1.500 soruluk bilgi yarışı, **konu aramalı pratik**, **50/50 öğrenme ipucu**, yanlış tekrar defteri, **Anki (`.tsv`) dışa aktarım**, SVG yetkinlik radarı & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/kendini-test-et/) | [depo](https://github.com/hypothermia15/kendini-test-et) |
-| [**Hickam’ın Düsturu**](https://hickam-dusturu.vercel.app/) | ÇRS günlük 7 soruluk oyun: doğru ama az akla gelen yanıt daha çok puan getirir (atı bilen 10, zebrayı bilen 100 puan) | [Aç&nbsp;↗](https://hickam-dusturu.vercel.app/) | özel |
-| [**Ruhsal Gelişim Atlası**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | 42 gelişim kuramı tek yaş ekseninde: 22 kuramcı portresi, CDC 2022 basamakları, Gray's Anatomy beyin olgunlaşması, 12 vaka, 132 çalışma & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | [depo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
-| [**OSB Erken Müdahale Atlası**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 13 erken müdahale modeli tek yaş ekseninde: 7 boyutlu kanıt ısı haritası, **hazır profilli klinik eşleştirme sihirbazı**, **ilk tanı görüşmesi iletişim rehberi**, 12 vaka, Türkiye RAM/BEP yolu & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | [depo](https://github.com/hypothermia15/osb-erken-mudahale-atlasi) |
-| [**Çocuk Psikiyatrisinin Sanatı**](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/) | Williams & Hill kitabına 22 oturumluk etkileşimli okuma rehberi, dallanan vaka simülasyonları, 4P Formülasyon Atölyesi ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/) | [depo](https://github.com/hypothermia15/cocuk-psikiyatrisi-sanati) |
-| [**Psikodinamik Psikiyatri Okuma Rehberi**](https://hypothermia15.github.io/psikodinamik-okuma-rehberi/) | Gabbard (5. baskı) kitabına ÇRS gözüyle 15 bölümlük okuma rehberi, 17 kuramcı, Vaillant 4 Düzey Savunma Haritası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/psikodinamik-okuma-rehberi/) | [depo](https://github.com/hypothermia15/psikodinamik-okuma-rehberi) |
-| [**Davranışın Biyolojisi**](https://hypothermia15.github.io/davranisin-biyolojisi/) | Sapolsky’nin Stanford dersleri ÇRS gözüyle: 11 oturum, 29 şekil, 5 simülasyon, 7 Zaman Ölçeği halkası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/davranisin-biyolojisi/) | [depo](https://github.com/hypothermia15/davranisin-biyolojisi) |
+| Kapak | Rehber | Ne sunar? | Giriş | Kod |
+| :---: | :--- | :--- | :---: | :---: |
+| <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><img src="assets/thumbs/crs-soru-bankasi.jpg" width="96" alt="ÇRS Soru Bankası"></a> | [**ÇRS Soru Bankası & Aralıklı Tekrar**](https://hypothermia15.github.io/crs-soru-bankasi/) | **24 çekirdek modül**, **260 pano**, **3.776 DOI/PMID kaynaklı madde**, **Önce Çalış → Sonra Sına**, **Kalanlara Odaklan & Hızlı Özet tablosu**, **esnek kısa yazım**, Uzmanlık Denemesi, Seminer Modu, Anki (`.tsv`), SM-2 & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/crs-soru-bankasi/) | [depo](https://github.com/hypothermia15/crs-soru-bankasi) |
+| <a href="https://hypothermia15.github.io/kendini-test-et/"><img src="assets/thumbs/kendini-test-et.jpg" width="96" alt="Kendini Test Et"></a> | [**Kendini Test Et**](https://hypothermia15.github.io/kendini-test-et/) | 1.500 soruluk bilgi yarışı, **konu aramalı pratik**, **50/50 öğrenme ipucu**, yanlış tekrar defteri, **Anki (`.tsv`) dışa aktarım**, SVG yetkinlik radarı & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/kendini-test-et/) | [depo](https://github.com/hypothermia15/kendini-test-et) |
+| <a href="https://hickam-dusturu.vercel.app/"><img src="assets/thumbs/hickam-dusturu.jpg" width="96" alt="Hickam'ın Düsturu"></a> | [**Hickam’ın Düsturu**](https://hickam-dusturu.vercel.app/) | ÇRS günlük 7 soruluk oyun: doğru ama az akla gelen yanıt daha çok puan getirir (atı bilen 10, zebrayı bilen 100 puan) | [Aç&nbsp;↗](https://hickam-dusturu.vercel.app/) | özel |
+| <a href="https://hypothermia15.github.io/ruhsal-gelisim-atlasi/"><img src="assets/thumbs/ruhsal-gelisim-atlasi.jpg" width="96" alt="Ruhsal Gelişim Atlası"></a> | [**Ruhsal Gelişim Atlası**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | 42 gelişim kuramı tek yaş ekseninde: 22 kuramcı portresi, CDC 2022 basamakları, Gray's Anatomy beyin olgunlaşması, 12 vaka, 132 çalışma & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | [depo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
+| <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" width="96" alt="OSB Erken Müdahale Atlası"></a> | [**OSB Erken Müdahale Atlası**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 13 erken müdahale modeli tek yaş ekseninde: 7 boyutlu kanıt ısı haritası, **hazır profilli klinik eşleştirme sihirbazı**, **ilk tanı görüşmesi iletişim rehberi**, 12 vaka, Türkiye RAM/BEP yolu & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | [depo](https://github.com/hypothermia15/osb-erken-mudahale-atlasi) |
+| <a href="https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/"><img src="assets/thumbs/cocuk-psikiyatrisi-sanati.jpg" width="96" alt="Çocuk Psikiyatrisinin Sanatı"></a> | [**Çocuk Psikiyatrisinin Sanatı**](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/) | Williams & Hill kitabına 22 oturumluk etkileşimli okuma rehberi, dallanan vaka simülasyonları, 4P Formülasyon Atölyesi ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/) | [depo](https://github.com/hypothermia15/cocuk-psikiyatrisi-sanati) |
+| <a href="https://hypothermia15.github.io/psikodinamik-okuma-rehberi/"><img src="assets/thumbs/psikodinamik-okuma-rehberi.jpg" width="96" alt="Psikodinamik Psikiyatri Okuma Rehberi"></a> | [**Psikodinamik Psikiyatri Okuma Rehberi**](https://hypothermia15.github.io/psikodinamik-okuma-rehberi/) | Gabbard (5. baskı) kitabına ÇRS gözüyle 15 bölümlük okuma rehberi, 17 kuramcı, Vaillant 4 Düzey Savunma Haritası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/psikodinamik-okuma-rehberi/) | [depo](https://github.com/hypothermia15/psikodinamik-okuma-rehberi) |
+| <a href="https://hypothermia15.github.io/davranisin-biyolojisi/"><img src="assets/thumbs/davranisin-biyolojisi.jpg" width="96" alt="Davranışın Biyolojisi"></a> | [**Davranışın Biyolojisi**](https://hypothermia15.github.io/davranisin-biyolojisi/) | Sapolsky’nin Stanford dersleri ÇRS gözüyle: 11 oturum, 29 şekil, 5 simülasyon, 7 Zaman Ölçeği halkası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://hypothermia15.github.io/davranisin-biyolojisi/) | [depo](https://github.com/hypothermia15/davranisin-biyolojisi) |
 
 <a id="modeller-ve-gorevler"></a>
-### Etkileşimli Modeller & Bilişsel Görevler (8)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-modeller-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-modeller-light.svg">
+  <img src="assets/section-modeller-light.svg" alt="Etkileşimli Modeller ve Bilişsel Görevler (8)" width="100%">
+</picture>
 
-| Rehber | Ne sunar? | Giriş | Kod |
-| :--- | :--- | :---: | :---: |
-| [**neurarium**](https://hypothermia15.github.io/neurarium/) | 3B beyin anatomisi, devreler, reseptörler ve psikofarmakoloji haritası; Türkçe ÇRS eğitim turlarıyla | [Aç&nbsp;→](https://hypothermia15.github.io/neurarium/) | [depo](https://github.com/hypothermia15/neurarium) |
-| [**DEHB’nin Katmanları**](https://hypothermia15.github.io/dehb-katmanlari/) | Genden davranışa 4 katmanda DEHB, istatistiksel örtüşme grafikleri, efsane/kanıt kartları ve 20 faktörlü risk oyunu | [Aç&nbsp;→](https://hypothermia15.github.io/dehb-katmanlari/) | [depo](https://github.com/hypothermia15/dehb-katmanlari) |
-| [**Bipolar Duygudurum Manzarası**](https://hypothermia15.github.io/bipolar/) | Mani, ötimi ve depresyon çukurları arasında 25 ilaç, madde ve tetikleyiciyle şekillenen dinamik enerji manzarası | [Aç&nbsp;→](https://hypothermia15.github.io/bipolar/) | [depo](https://github.com/hypothermia15/bipolar) |
-| [**Dopamin Simülatörü**](https://hypothermia15.github.io/dopamin-simulatoru/) | Molekül molekül dopamin sinapsı: DEHB/nörotipik beyin, uyku, kafein, ilaç, egzersiz ve kolay ödüller | [Aç&nbsp;→](https://hypothermia15.github.io/dopamin-simulatoru/) | [depo](https://github.com/hypothermia15/dopamin-simulatoru) |
-| [**Dikkat ve İnhibisyon Görevleri**](https://hypothermia15.github.io/dikkat-gorevleri/) | Tarayıcıda Stroop, N-back ve Go/No-Go bilişsel görevleri, canlı ilerleme ve SVG sonuç grafikleri | [Aç&nbsp;→](https://hypothermia15.github.io/dikkat-gorevleri/) | [depo](https://github.com/hypothermia15/dikkat-gorevleri) |
-| [**Aralıklı Tekrar: Nasıl Hatırlarsın?**](https://hypothermia15.github.io/aralikli-tekrar/) | Unutma eğrisi ve aralıklı tekrar üzerine etkileşimli çizgi anlatı | [Aç&nbsp;→](https://hypothermia15.github.io/aralikli-tekrar/) | [depo](https://github.com/hypothermia15/aralikli-tekrar) |
-| [**Nevrotik Nöronlar**](https://hypothermia15.github.io/norotik-noronlar/) | Nöronlar, öğrenme ve kaygı döngüsü üzerine Türkçe altyazılı etkileşimli anlatı | [Aç&nbsp;→](https://hypothermia15.github.io/norotik-noronlar/) | [depo](https://github.com/hypothermia15/norotik-noronlar) |
-| [**Güvenin Evrimi**](https://hypothermia15.github.io/guvenin-evrimi/) | Güven, iş birliği ve güvensizliğin oyun kuramıyla evrimini gösteren etkileşimli rehber | [Aç&nbsp;→](https://hypothermia15.github.io/guvenin-evrimi/) | [depo](https://github.com/hypothermia15/guvenin-evrimi) |
+| Kapak | Rehber | Ne sunar? | Giriş | Kod |
+| :---: | :--- | :--- | :---: | :---: |
+| <a href="https://hypothermia15.github.io/neurarium/"><img src="assets/thumbs/neurarium.jpg" width="96" alt="neurarium"></a> | [**neurarium**](https://hypothermia15.github.io/neurarium/) | 3B beyin anatomisi, devreler, reseptörler ve psikofarmakoloji haritası; Türkçe ÇRS eğitim turlarıyla | [Aç&nbsp;→](https://hypothermia15.github.io/neurarium/) | [depo](https://github.com/hypothermia15/neurarium) |
+| <a href="https://hypothermia15.github.io/dehb-katmanlari/"><img src="assets/thumbs/dehb-katmanlari.jpg" width="96" alt="DEHB'nin Katmanları"></a> | [**DEHB’nin Katmanları**](https://hypothermia15.github.io/dehb-katmanlari/) | Genden davranışa 4 katmanda DEHB, istatistiksel örtüşme grafikleri, efsane/kanıt kartları ve 20 faktörlü risk oyunu | [Aç&nbsp;→](https://hypothermia15.github.io/dehb-katmanlari/) | [depo](https://github.com/hypothermia15/dehb-katmanlari) |
+| <a href="https://hypothermia15.github.io/bipolar/"><img src="assets/thumbs/bipolar-manzarasi.jpg" width="96" alt="Bipolar Duygudurum Manzarası"></a> | [**Bipolar Duygudurum Manzarası**](https://hypothermia15.github.io/bipolar/) | Mani, ötimi ve depresyon çukurları arasında 25 ilaç, madde ve tetikleyiciyle şekillenen dinamik enerji manzarası | [Aç&nbsp;→](https://hypothermia15.github.io/bipolar/) | [depo](https://github.com/hypothermia15/bipolar) |
+| <a href="https://hypothermia15.github.io/dopamin-simulatoru/"><img src="assets/thumbs/dopamin-simulatoru.jpg" width="96" alt="Dopamin Simülatörü"></a> | [**Dopamin Simülatörü**](https://hypothermia15.github.io/dopamin-simulatoru/) | Molekül molekül dopamin sinapsı: DEHB/nörotipik beyin, uyku, kafein, ilaç, egzersiz ve kolay ödüller | [Aç&nbsp;→](https://hypothermia15.github.io/dopamin-simulatoru/) | [depo](https://github.com/hypothermia15/dopamin-simulatoru) |
+| <a href="https://hypothermia15.github.io/dikkat-gorevleri/"><img src="assets/thumbs/dikkat-gorevleri.jpg" width="96" alt="Dikkat ve İnhibisyon Görevleri"></a> | [**Dikkat ve İnhibisyon Görevleri**](https://hypothermia15.github.io/dikkat-gorevleri/) | Tarayıcıda Stroop, N-back ve Go/No-Go bilişsel görevleri, canlı ilerleme ve SVG sonuç grafikleri | [Aç&nbsp;→](https://hypothermia15.github.io/dikkat-gorevleri/) | [depo](https://github.com/hypothermia15/dikkat-gorevleri) |
+| <a href="https://hypothermia15.github.io/aralikli-tekrar/"><img src="assets/thumbs/aralikli-tekrar.jpg" width="96" alt="Aralıklı Tekrar"></a> | [**Aralıklı Tekrar: Nasıl Hatırlarsın?**](https://hypothermia15.github.io/aralikli-tekrar/) | Unutma eğrisi ve aralıklı tekrar üzerine etkileşimli çizgi anlatı | [Aç&nbsp;→](https://hypothermia15.github.io/aralikli-tekrar/) | [depo](https://github.com/hypothermia15/aralikli-tekrar) |
+| <a href="https://hypothermia15.github.io/norotik-noronlar/"><img src="assets/thumbs/norotik-noronlar.jpg" width="96" alt="Nevrotik Nöronlar"></a> | [**Nevrotik Nöronlar**](https://hypothermia15.github.io/norotik-noronlar/) | Nöronlar, öğrenme ve kaygı döngüsü üzerine Türkçe altyazılı etkileşimli anlatı | [Aç&nbsp;→](https://hypothermia15.github.io/norotik-noronlar/) | [depo](https://github.com/hypothermia15/norotik-noronlar) |
+| <a href="https://hypothermia15.github.io/guvenin-evrimi/"><img src="assets/thumbs/guvenin-evrimi.jpg" width="96" alt="Güvenin Evrimi"></a> | [**Güvenin Evrimi**](https://hypothermia15.github.io/guvenin-evrimi/) | Güven, iş birliği ve güvensizliğin oyun kuramıyla evrimini gösteren etkileşimli rehber | [Aç&nbsp;→](https://hypothermia15.github.io/guvenin-evrimi/) | [depo](https://github.com/hypothermia15/guvenin-evrimi) |
 
 <a id="aileler-icin"></a>
-### Aileler, Gençler & Genel Okur (7)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-aile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-aile-light.svg">
+  <img src="assets/section-aile-light.svg" alt="Aileler, Gençler ve Genel Okur (7)" width="100%">
+</picture>
 
-| Rehber | Ne sunar? | Giriş | Kod |
-| :--- | :--- | :---: | :---: |
-| [**DEHB’de Bir Sonraki Adım**](https://hypothermia15.github.io/dehb-sonraki-adim/) | DEHB’li çocuğun ebeveyni için 8 günlük durum adımı, etkileşimli Türkiye okul/RAM yolu ve yazdırılabilir haftalık kart | [Aç&nbsp;→](https://hypothermia15.github.io/dehb-sonraki-adim/) | [depo](https://github.com/hypothermia15/dehb-sonraki-adim) |
-| [**Brain Rot mu? Dijital Çağda Gençlik**](https://hypothermia15.github.io/brain-rot-mu/) | Sosyal medya, oyun, kısa video ve yapay zekâ sohbet botları üzerine 13 oturum, Aile Medya Planı oluşturucu, **kişisel çalışma notları (`.md`)** ve 2026 mevzuatı | [Aç&nbsp;→](https://hypothermia15.github.io/brain-rot-mu/) | [depo](https://github.com/hypothermia15/brain-rot-mu) |
-| [**Nöroçeşitlilik Rehberi**](https://hypothermia15.github.io/neurodiversity/) | 9 nörogelişimsel ve ruhsal durum hakkında sade Türkçe psikoeğitim, anlık arama ve farkındalık takvimi | [Aç&nbsp;→](https://hypothermia15.github.io/neurodiversity/) | [depo](https://github.com/hypothermia15/neurodiversity) |
-| [**Kaygı Kurdu ile Ruh Sağlığı İpuçları**](https://hypothermia15.github.io/kaygi-kurdu/) | İhtiyaçları koruyan bir bekçi olarak kaygı: etkileşimli 9 alışkanlık ve 7 günlük rutin planlayıcı | [Aç&nbsp;→](https://hypothermia15.github.io/kaygi-kurdu/) | [depo](https://github.com/hypothermia15/kaygi-kurdu) |
-| [**Kaygıyla Serüvenler!**](https://hypothermia15.github.io/kaygi-seruveni/) | Kaygı kurdunu yönettiğiniz etkileşimli hikâye oyunu (*Kaygı Kurdu* eşlikçisi) | [Aç&nbsp;→](https://hypothermia15.github.io/kaygi-seruveni/) | [depo](https://github.com/hypothermia15/kaygi-seruveni) |
-| [**Biyolojik Yaş Hesaplayıcı (PhenoAge)**](https://hypothermia15.github.io/biyolojik-yas/) | 9 biyobelirteçle PhenoAge biyolojik yaş hesaplayıcı, çift yaylı SVG kronometre ve biyobelirteç katkı grafiği | [Aç&nbsp;→](https://hypothermia15.github.io/biyolojik-yas/) | [depo](https://github.com/hypothermia15/biyolojik-yas) |
-| [**Uzun Ömür Rehberi**](https://hypothermia15.github.io/uzun-yasam-rehberi/) | 64 çalışmalık kanıta dayalı uzun yaşam atlası, A–D kanıt düzeyi süzgeçleri ve 3 okuma teması | [Aç&nbsp;→](https://hypothermia15.github.io/uzun-yasam-rehberi/) | [depo](https://github.com/hypothermia15/uzun-yasam-rehberi) |
+| Kapak | Rehber | Ne sunar? | Giriş | Kod |
+| :---: | :--- | :--- | :---: | :---: |
+| <a href="https://hypothermia15.github.io/dehb-sonraki-adim/"><img src="assets/thumbs/dehb-sonraki-adim.jpg" width="96" alt="DEHB'de Bir Sonraki Adım"></a> | [**DEHB’de Bir Sonraki Adım**](https://hypothermia15.github.io/dehb-sonraki-adim/) | DEHB’li çocuğun ebeveyni için 8 günlük durum adımı, etkileşimli Türkiye okul/RAM yolu ve yazdırılabilir haftalık kart | [Aç&nbsp;→](https://hypothermia15.github.io/dehb-sonraki-adim/) | [depo](https://github.com/hypothermia15/dehb-sonraki-adim) |
+| <a href="https://hypothermia15.github.io/brain-rot-mu/"><img src="assets/thumbs/brain-rot-mu.jpg" width="96" alt="Brain Rot mu?"></a> | [**Brain Rot mu? Dijital Çağda Gençlik**](https://hypothermia15.github.io/brain-rot-mu/) | Sosyal medya, oyun, kısa video ve yapay zekâ sohbet botları üzerine 13 oturum, Aile Medya Planı oluşturucu, **kişisel çalışma notları (`.md`)** ve 2026 mevzuatı | [Aç&nbsp;→](https://hypothermia15.github.io/brain-rot-mu/) | [depo](https://github.com/hypothermia15/brain-rot-mu) |
+| <a href="https://hypothermia15.github.io/neurodiversity/"><img src="assets/thumbs/neurodiversity.jpg" width="96" alt="Nöroçeşitlilik Rehberi"></a> | [**Nöroçeşitlilik Rehberi**](https://hypothermia15.github.io/neurodiversity/) | 9 nörogelişimsel ve ruhsal durum hakkında sade Türkçe psikoeğitim, anlık arama ve farkındalık takvimi | [Aç&nbsp;→](https://hypothermia15.github.io/neurodiversity/) | [depo](https://github.com/hypothermia15/neurodiversity) |
+| <a href="https://hypothermia15.github.io/kaygi-kurdu/"><img src="assets/thumbs/kaygi-kurdu.jpg" width="96" alt="Kaygı Kurdu"></a> | [**Kaygı Kurdu ile Ruh Sağlığı İpuçları**](https://hypothermia15.github.io/kaygi-kurdu/) | İhtiyaçları koruyan bir bekçi olarak kaygı: etkileşimli 9 alışkanlık ve 7 günlük rutin planlayıcı | [Aç&nbsp;→](https://hypothermia15.github.io/kaygi-kurdu/) | [depo](https://github.com/hypothermia15/kaygi-kurdu) |
+| <a href="https://hypothermia15.github.io/kaygi-seruveni/"><img src="assets/thumbs/kaygi-seruveni.jpg" width="96" alt="Kaygıyla Serüvenler"></a> | [**Kaygıyla Serüvenler!**](https://hypothermia15.github.io/kaygi-seruveni/) | Kaygı kurdunu yönettiğiniz etkileşimli hikâye oyunu (*Kaygı Kurdu* eşlikçisi) | [Aç&nbsp;→](https://hypothermia15.github.io/kaygi-seruveni/) | [depo](https://github.com/hypothermia15/kaygi-seruveni) |
+| <a href="https://hypothermia15.github.io/biyolojik-yas/"><img src="assets/thumbs/biyolojik-yas.jpg" width="96" alt="Biyolojik Yaş Hesaplayıcı"></a> | [**Biyolojik Yaş Hesaplayıcı (PhenoAge)**](https://hypothermia15.github.io/biyolojik-yas/) | 9 biyobelirteçle PhenoAge biyolojik yaş hesaplayıcı, çift yaylı SVG kronometre ve biyobelirteç katkı grafiği | [Aç&nbsp;→](https://hypothermia15.github.io/biyolojik-yas/) | [depo](https://github.com/hypothermia15/biyolojik-yas) |
+| <a href="https://hypothermia15.github.io/uzun-yasam-rehberi/"><img src="assets/thumbs/uzun-yasam-rehberi.jpg" width="96" alt="Uzun Ömür Rehberi"></a> | [**Uzun Ömür Rehberi**](https://hypothermia15.github.io/uzun-yasam-rehberi/) | 64 çalışmalık kanıta dayalı uzun yaşam atlası, A–D kanıt düzeyi süzgeçleri ve 3 okuma teması | [Aç&nbsp;→](https://hypothermia15.github.io/uzun-yasam-rehberi/) | [depo](https://github.com/hypothermia15/uzun-yasam-rehberi) |
 
-<sub>*© 2026 Doç. Dr. Miraç Barış Usta — Özgün eğitim rehberlerinin, klinik veri setlerinin ve soru bankalarının tüm hakları saklıdır ([LICENSE](LICENSE)); izinsiz kopyalanamaz, yeniden yayınlanamaz ve yapay zekâ (LLM) eğitiminde/kazımasında kullanılamaz (`noai`). Eğitim amaçlıdır; klinik değerlendirme, tanı veya tedavinin yerine geçmez. Açık kaynak uyarlamaların özgün yazarları, lisansları ve yapılan değişiklikler her deponun `UYARLAMA.md` / `LICENSE` / `NOTICE.md` dosyasında yer alır: Biyolojik Yaş Hesaplayıcı ([The Longevity Initiative](https://github.com/ajsteele/bioage)), Uzun Ömür Rehberi ([geekan](https://github.com/geekan/HowToLiveLonger)), neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Nöroçeşitlilik Rehberi ([Alvar Lagerlöf](https://github.com/alvarlagerlof/neurodiversity)), Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), ve [Nicky Case](https://ncase.me/) kamu malı eserleri (Aralıklı tekrar, Nevrotik Nöronlar, Kaygı Kurdu, Kaygıyla Serüvenler!, Güvenin Evrimi).*</sub>
+<details>
+<summary><strong>🛡️ Teknik Mimari, Klinik Doğrulama, Telif ve Açık Kaynak Atıfları</strong></summary>
+<br>
+
+- **%100 İstemci Taraflı ve KVKK Dostu:** Tüm ölçek hesaplamaları, vaka simülasyonları, SM-2 aralıklı tekrar kayıtları ve metin maskeleme işlemleri yalnızca kullanıcının tarayıcısında (`localStorage` / `sessionStorage`) çalışır; hiçbir sunucuya hasta veya kullanıcı verisi iletilmez.
+- **Otomatik Doğrulama & Çevrimdışı PWA:** Ölçek formülleri (`51` ölçek × `344` çıktı hücresi), perioperatif ilaç kuralları (`39` psikotrop) ve soru bankası eşleştiricisi (`3.776` madde) otomatik birim testleriyle denetlenir; çoğu araç Service Worker üzerinden çevrimdışı da çalışır.
+- **Telif & Kullanım Koşulları:** © 2026 Doç. Dr. Miraç Barış Usta — Özgün eğitim rehberlerinin, klinik veri setlerinin ve soru bankalarının tüm hakları saklıdır ([LICENSE](LICENSE)); izinsiz kopyalanamaz, yeniden yayınlanamaz ve yapay zekâ (LLM) eğitiminde/kazımasında kullanılamaz (`noai`). Eğitim amaçlıdır; klinik değerlendirme, tanı veya tedavinin yerine geçmez.
+- **Açık Kaynak Uyarlama Atıfları:** Açık kaynak uyarlamaların özgün yazarları, lisansları ve yapılan değişiklikler her deponun `UYARLAMA.md` / `LICENSE` / `NOTICE.md` dosyasında yer alır: Biyolojik Yaş Hesaplayıcı ([The Longevity Initiative](https://github.com/ajsteele/bioage)), Uzun Ömür Rehberi ([geekan](https://github.com/geekan/HowToLiveLonger)), neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Nöroçeşitlilik Rehberi ([Alvar Lagerlöf](https://github.com/alvarlagerlof/neurodiversity)), Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), ve [Nicky Case](https://ncase.me/) kamu malı eserleri (Aralıklı Tekrar, Nevrotik Nöronlar, Kaygı Kurdu, Kaygıyla Serüvenler!, Güvenin Evrimi).
+
+</details>
 
 ---
 
 <a id="research"></a>
-## About & Research Focus
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-research-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-research-light.svg">
+  <img src="assets/section-research-light.svg" alt="About &amp; Research Focus" width="100%">
+</picture>
 
-I combine clinical work with research at Ondokuz Mayıs University Faculty of Medicine (Samsun, Türkiye), where I see children, adolescents and their families, supervise residents and medical students, and study how artificial intelligence can support the assessment of neurodevelopmental disorders and the training of clinicians.
+I combine clinical work with research at **Ondokuz Mayıs University Faculty of Medicine** (Department of Child and Adolescent Psychiatry, Samsun, Türkiye), where I see children, adolescents and their families, supervise residents and medical students, and study how artificial intelligence can support the assessment of neurodevelopmental disorders and the training of clinicians.
 
-- Artificial intelligence and machine learning in neurodevelopmental disorders (ADHD, autism)
-- AI-supported simulation in medical education: virtual patients and parents for interview training and OSCE assessment
-- Trauma, PTSD and EMDR, including HPA-axis biomarkers
-- Inflammatory and neuroendocrine biomarkers in mood and tic disorders
-- Early childhood and parent–child interaction
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <strong>🔬 Research Pillars</strong><br><br>
+      • <strong>AI &amp; Machine Learning in Neurodevelopmental Disorders</strong> — Computerized behavioral, facial, and neuropsychological phenotyping in ADHD and autism<br>
+      • <strong>AI-Supported Medical Education</strong> — Virtual patients and virtual parents for psychiatric interview training and OSCE assessment<br>
+      • <strong>Trauma, PTSD &amp; EMDR</strong> — Clinical outcomes and HPA-axis neuroendocrine biomarkers<br>
+      • <strong>Neuroimmunology &amp; Mood/Tic Disorders</strong> — Inflammatory and neuroendocrine pathways<br>
+      • <strong>Early Childhood Mental Health</strong> — Parent–child interaction and accessible early intervention
+    </td>
+    <td width="48%" valign="top">
+      <strong>🚀 Current R&amp;D Projects</strong><br><br>
+      • <a href="https://miracbarisusta.com/insightadhd/"><strong>InsightADHD</strong></a> <em>(in development)</em><br>
+      <sub>An AI-supported, automated neuropsychological test battery for objective ADHD assessment. Founder; leading clinical design and validation.</sub><br><br>
+      • <strong>Virtual Parent &amp; Patient OSCE Simulation</strong> <em>(pilot)</em><br>
+      <sub>LLM-powered virtual parent/patient agents with structured clinical rubrics for training residents and medical students in child psychiatric interviewing.</sub><br><br>
+      • <strong>Clinical AI Prompting &amp; Privacy Guardrails</strong><br>
+      <sub>Human-in-the-loop (HITL) XML clinical prompt standards and client-side de-identification workflows for CAMHS clinicians.</sub>
+    </td>
+  </tr>
+</table>
 
-### Current projects
+### 📄 Selected Peer-Reviewed Publications
 
-- **[InsightADHD](https://miracbarisusta.com/insightadhd/)** *(in development)*: an AI-supported, automated neuropsychological test battery for ADHD assessment. Founder; leading clinical design and validation.
-- **Virtual parent interview simulation** *(pilot)*: AI-supported virtual parents and patients for training residents and medical students in clinical interviewing, and for OSCE assessment.
+| Year | Publication | Journal & DOI |
+| :---: | :--- | :--- |
+| **2026** | Kilincel S, Bulut F, Goksel P, **Usta MB**, Mutluer T, Kilincel O. *Effectiveness of AI-enhanced virtual patients for psychiatric interview training in health professions education: a meta-analysis.* | *Front Med (Lausanne)* · [10.3389/fmed.2026.1834636](https://doi.org/10.3389/fmed.2026.1834636) |
+| **2026** | Karabekiroglu K, **Usta MB**, Kesim N, Şahin İ, Ayyıldız M. *Computerized analysis of face emotion recognition skills and facial behaviors in children with attention deficit hyperactivity disorder.* | *Neuropsychiatric Investigation* · [10.5152/neuropsychiatricinvest.2026.25054](https://doi.org/10.5152/neuropsychiatricinvest.2026.25054) |
+| **2025** | Aral A, Gerdan G, **Usta MB**, Aral AE. *From promise to practice: insights into ChatGPT-4o use in child and adolescent mental health from professionals.* | *Front Psychiatry* · [10.3389/fpsyt.2025.1668814](https://doi.org/10.3389/fpsyt.2025.1668814) |
+| **2023** | Dikeç G, Oban V, **Usta MB**. *Qualitative and artificial intelligence-based sentiment analysis of Turkish tweets related to schizophrenia.* | *Turk Psikiyatri Derg* · [10.5080/u26402](https://doi.org/10.5080/u26402) |
 
-### Selected work
+Full publication list: [miracbarisusta.com/yayinlar](https://miracbarisusta.com/yayinlar/) · [ORCID (0000-0002-1573-3165)](https://orcid.org/0000-0002-1573-3165) · [Google Scholar](https://scholar.google.com/citations?user=wby2lUwAAAAJ)
 
-- Kilincel S, Bulut F, Goksel P, **Usta MB**, Mutluer T, Kilincel O. Effectiveness of AI-enhanced virtual patients for psychiatric interview training in health professions education: a meta-analysis. *Front Med (Lausanne)*. 2026;13:1834636. [doi:10.3389/fmed.2026.1834636](https://doi.org/10.3389/fmed.2026.1834636)
-- Karabekiroglu K, **Usta MB**, Kesim N, Şahin İ, Ayyıldız M. Computerized analysis of face emotion recognition skills and facial behaviors in children with attention deficit hyperactivity disorder. *Neuropsychiatric Investigation*. 2026;64:1–9. [doi:10.5152/neuropsychiatricinvest.2026.25054](https://doi.org/10.5152/neuropsychiatricinvest.2026.25054)
-- Aral A, Gerdan G, **Usta MB**, Aral AE. From promise to practice: insights into ChatGPT-4o use in child and adolescent mental health from professionals. *Front Psychiatry*. 2025;16:1668814. [doi:10.3389/fpsyt.2025.1668814](https://doi.org/10.3389/fpsyt.2025.1668814)
-- Dikeç G, Oban V, **Usta MB**. Qualitative and artificial intelligence-based sentiment analysis of Turkish tweets related to schizophrenia. *Turk Psikiyatri Derg*. 2023;34(3):145–153. [doi:10.5080/u26402](https://doi.org/10.5080/u26402)
-
-Full list: [publications](https://miracbarisusta.com/yayinlar/) · [ORCID](https://orcid.org/0000-0002-1573-3165) · [Google Scholar](https://scholar.google.com/citations?user=wby2lUwAAAAJ)
-
-### Latest writing
-
-Plain-language articles for families on my website (in Turkish):
+### ✍️ Aileler İçin Son Yazılar · Latest Writing (`miracbarisusta.com`)
 
 <!-- BLOG-POST-LIST:START -->
 - [Genetikse boşuna mı? DEHB, otizm ve kalıtsallık](https://miracbarisusta.com/yazilar/genetikse-bosuna-mi-kalitsallik/)
@@ -105,8 +288,15 @@ Plain-language articles for families on my website (in Turkish):
 - [Çocuk küçük bir yetişkin değildir: ebeveynler için 5 temel bilgi](https://miracbarisusta.com/yazilar/cocuk-kucuk-bir-yetiskin-degildir/)
 <!-- BLOG-POST-LIST:END -->
 
-### Contact
+---
 
-Academic correspondence: miracbaris.usta@omu.edu.tr. This address is not used for clinical consultations.
-
-[Website](https://miracbarisusta.com) · [LinkedIn](https://www.linkedin.com/in/miracbarisusta) · [ResearchGate](https://www.researchgate.net/profile/Mirac_Usta2) · [Avesis](https://avesis.omu.edu.tr/miracbaris.usta)
+<div align="center">
+  <sub>
+    <strong>Akademik İletişim / Academic Correspondence:</strong> <code>miracbaris.usta@omu.edu.tr</code> <em>(Klinik danışma veya randevu amacıyla kullanılmaz / Not used for clinical consultations)</em><br>
+    <a href="https://miracbarisusta.com">Website</a> ·
+    <a href="https://www.linkedin.com/in/miracbarisusta">LinkedIn</a> ·
+    <a href="https://www.researchgate.net/profile/Mirac_Usta2">ResearchGate</a> ·
+    <a href="https://avesis.omu.edu.tr/miracbaris.usta">OMÜ AVESİS</a> ·
+    <a href="#rehberler">↑ Rehberlerin Başına Dön</a>
+  </sub>
+</div>

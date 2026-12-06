@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Klinik Araçlar ve Karar Destek">
+  <rect x="1.5" y="1.5" width="1197" height="69" rx="14" fill="#101E1D" stroke="#233F3C" stroke-width="1.5"/>
+  <rect x="16" y="14" width="6" height="44" rx="3" fill="#5EEAD4"/>
+  <text x="38" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="22.5" font-weight="700" fill="#F1F7F6">Klinik Araçlar ve Karar Destek</text>
+  <text x="38" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.2" fill="#9AB6B1">Poliklinik ölçek puanlama, psikofarmakoloji, perioperatif konsültasyon ve KVKK uyumlu yapay zekâ</text>
+  <rect x="1064" y="19" width="116" height="34" rx="17" fill="#193230" stroke="#233F3C" stroke-width="1"/>
+  <text x="1122" y="41" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#5EEAD4">4 Araç</text>
+</svg>

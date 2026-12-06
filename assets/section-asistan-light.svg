@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Asistan Eğitimi, Soru Bankaları ve Okuma Rehberleri">
+  <rect x="1.5" y="1.5" width="1197" height="69" rx="14" fill="#F8FAF9" stroke="#D7E3E0" stroke-width="1.5"/>
+  <rect x="16" y="14" width="6" height="44" rx="3" fill="#8C4A15"/>
+  <text x="38" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="22.5" font-weight="700" fill="#102A27">Asistan Eğitimi, Soru Bankaları ve Okuma Rehberleri</text>
+  <text x="38" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.2" fill="#4D6864">Aralıklı tekrar panoları, vaka simülasyonları, gelişim/OSB atlasları ve etkileşimli ders kitapları</text>
+  <rect x="1064" y="19" width="116" height="34" rx="17" fill="#E6F1EE" stroke="#D7E3E0" stroke-width="1"/>
+  <text x="1122" y="41" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#8C4A15">8 Rehber</text>
+</svg>

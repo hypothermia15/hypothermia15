@@ -94,8 +94,8 @@
         <img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" alt="Psikofarmakoloji Rehberi" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi</strong></a><br>
-      <code>71 İlaç · Polifarmasi · Hasta Kartı</code><br>
-      <sub>Başlama, titrasyon, kesme, CYP450 + kümülatif QTc/sedasyon/serotonerjik polifarmasi kontrolörü ve yazdırılabilir hasta bilgi kartı.</sub><br>
+      <code>71 İlaç · Klinik Seçici · PK &amp; Doz</code><br>
+      <sub>Klinik ilaç seçici, pediatrik mg/kg + sıvı ölçek, 5×t½ birikim/arınma simülatörü, tarihli geçiş takvimi, CYP450/polifarmasi ve QTc/MNS hesaplayıcıları.</sub><br>
       <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Uygulamayı Aç →</strong></a>
     </td>
     <td width="33%" valign="top">
@@ -166,7 +166,7 @@
 
 | Kapak | Rehber | Ne sunar? | Giriş | Kod |
 | :---: | :--- | :--- | :---: | :---: |
-| <a href="https://hypothermia15.github.io/psikofarmarehber/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaçta başlama, titrasyon, kesme, çapraz geçiş, 3 ilaçlı yan etki radarı, **CYP450 + kümülatif farmakodinamik (QTc/sedasyon/serotonin) polifarmasi kontrolörü** ve **yazdırılabilir hasta bilgi kartı** | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
+| <a href="https://hypothermia15.github.io/psikofarmarehber/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaç ve 8 depo form: **Klinik İlaç Seçici (yan etkiden kaçınma & sıvı/ODT süzgeci)**, **pediatrik mg/kg ve mL/damla ölçek hesaplayıcı**, **5×t½ kararlı durum/arınma simülatörü**, **tarihli geçiş takvimi**, **CYP450 + polifarmasi yükü**, **EKG QTc / klozapin MNS hesaplayıcıları** ve hasta bilgi kartı | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
 | <a href="https://hypothermia15.github.io/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı, canlı SVG kesme puanı grafikleri, **çoklu ölçek birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | [depo](https://github.com/hypothermia15/olcek-puanlama) |
 | <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://hypothermia15.github.io/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://hypothermia15.github.io/ameliyat-sabahi/) | [depo](https://github.com/hypothermia15/ameliyat-sabahi) |
 | <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, **6 hızlı görev rotası**, **kopyalarken otomatik KVKK maskeleyici (T.C./telefon/okul/kurum)** ve 24 modül HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | [depo](https://github.com/hypothermia15/crs-ai-prompt-rehberi) |

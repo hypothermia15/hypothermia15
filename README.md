@@ -110,7 +110,7 @@
       </a><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Ölçek Puanlama</strong></a><br>
       <code>51 Ölçek · 344 Çıktı · Excel Eşlenik</code><br>
-      <sub>Türkçe geçerlik kesmeleriyle canlı SVG çubuk/radar profili, çoklu ölçek birleşik poliklinik rapor sepeti ve SPSS satırı.</sub><br>
+      <sub>Türkçe geçerlik kesmeleriyle canlı SVG çubuk/radar profili, 7 hazır poliklinik paketi, önceki vizit Δ/% izlem karşılaştırması ve birleşik rapor sepeti.</sub><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Uygulamayı Aç →</strong></a>
     </td>
   </tr>
@@ -173,6 +173,19 @@
 </details>
 
 <details>
+<summary><strong>📊 Ölçek Puanlama (51 Ölçek · 344 Formül) — Sık Kullanılan Poliklinik Ölçeklerine Doğrudan Geçiş</strong></summary>
+<br>
+
+| DEHB, Okul &amp; Yürütücü İşlev | Kaygı, Depresyon &amp; OKB | Geniş Tarama, OSB, Uyku &amp; Yeme | Risk, NSSI, Travma, Aile &amp; Psikoz |
+| :--- | :--- | :--- | :--- |
+| [Conners Öğretmen — CTRS-28](https://hypothermia15.github.io/olcek-puanlama/#conners-ogretmen) | [ÇATÖ / SCARED (41 md.)](https://hypothermia15.github.io/olcek-puanlama/#scared) | [CBCL 6–18 (119 md. · ⚡ Boşlara 0)](https://hypothermia15.github.io/olcek-puanlama/#cbcl) | [ISAS / KZVD İşlevleri (39 md.)](https://hypothermia15.github.io/olcek-puanlama/#isas) |
+| [Conners Ebeveyn — CPRS-48](https://hypothermia15.github.io/olcek-puanlama/#conners-ebeveyn) | [ÇADÖ-Y / RCADS (47 md.)](https://hypothermia15.github.io/olcek-puanlama/#rcads) | [Güçler ve Güçlükler — GGA / SDQ](https://hypothermia15.github.io/olcek-puanlama/#gga) | [Çocukluk Çağı Travmaları — ÇÇTÖ-28](https://hypothermia15.github.io/olcek-puanlama/#ccto) |
+| [BRIEF Ebeveyn](https://hypothermia15.github.io/olcek-puanlama/#brief-ebeveyn) · [BRIEF Öğretmen](https://hypothermia15.github.io/olcek-puanlama/#brief-ogretmen) | [ÇDÖ / CDI Depresyon (27 md.)](https://hypothermia15.github.io/olcek-puanlama/#cdi) | [SRS-2 Sosyal Karşılıklılık (65 md.)](https://hypothermia15.github.io/olcek-puanlama/#srs-2) | [Aile Değerlendirme — ADÖ](https://hypothermia15.github.io/olcek-puanlama/#ado) · [ABTÖ](https://hypothermia15.github.io/olcek-puanlama/#abto) |
+| [Weiss İşlevsellik](https://hypothermia15.github.io/olcek-puanlama/#weiss) · [MOYA](https://hypothermia15.github.io/olcek-puanlama/#moya-ogretmen) | [Maudsley OKB](https://hypothermia15.github.io/olcek-puanlama/#moksl) · [LSAS](https://hypothermia15.github.io/olcek-puanlama/#lsas) · [STAI](https://hypothermia15.github.io/olcek-puanlama/#stai) | [ÇUAA Uyku](https://hypothermia15.github.io/olcek-puanlama/#cuaa) · [Kronotip ÇDKA](https://hypothermia15.github.io/olcek-puanlama/#cdka) | [PSYRATS](https://hypothermia15.github.io/olcek-puanlama/#psyrats) · [TALD](https://hypothermia15.github.io/olcek-puanlama/#tald) · [TEMPS-A](https://hypothermia15.github.io/olcek-puanlama/#temps-a) |
+
+</details>
+
+<details>
 <summary><strong>🎓 ÇRS Asistan Hekim — Kıdeme Göre Önerilen Öğrenme ve Pratik Rotası</strong></summary>
 <br>
 
@@ -198,7 +211,7 @@
 | Kapak | Rehber | Ne sunar? | Giriş | Kod |
 | :---: | :--- | :--- | :---: | :---: |
 | <a href="https://hypothermia15.github.io/psikofarmarehber/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaç ve 8 depo form: **Klinik İlaç Seçici**, **pediatrik mg/kg ve mL/damla ölçek hesaplayıcı**, **5×t½ kararlı durum/arınma simülatörü**, **tarihli geçiş takvimi**, **CYP450 + polifarmasi yükü**, **EKG QTc / klozapin MNS hesaplayıcıları** ve **asistanlar için 35 çocuk-ergen köşe taşı çalışması (3 kademeli rota, 10 sn vizit özeti, karıştırılanlar, ezber kartları, PICO & 15 vaka sınavı)** | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
-| <a href="https://hypothermia15.github.io/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı, canlı SVG kesme puanı grafikleri, **çoklu ölçek birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | [depo](https://github.com/hypothermia15/olcek-puanlama) |
+| <a href="https://hypothermia15.github.io/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı: **7 hazır poliklinik ölçek paketi**, **önceki vizitle Δ / % izlem karşılaştırması + SVG gölge profili**, **⚡ boşlara min atama**, **birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | [depo](https://github.com/hypothermia15/olcek-puanlama) |
 | <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://hypothermia15.github.io/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://hypothermia15.github.io/ameliyat-sabahi/) | [depo](https://github.com/hypothermia15/ameliyat-sabahi) |
 | <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, **6 hızlı görev rotası**, **kopyalarken otomatik KVKK maskeleyici (T.C./telefon/okul/kurum)** ve 24 modül HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | [depo](https://github.com/hypothermia15/crs-ai-prompt-rehberi) |
 
@@ -278,6 +291,19 @@
 | [🧭 Klinik İlaç Seçici (8 Senaryo)](https://hypothermia15.github.io/psikofarmarehber/#/secici) | [🔄 Tarihli İlaç Geçiş Takvimi](https://hypothermia15.github.io/psikofarmarehber/#/degisim) | [💓 EKG QTcB/QTcF &amp; Klozapin MNS](https://hypothermia15.github.io/psikofarmarehber/#/izlem) | [🌱 1. Yıl İlk 10 Temel Çalışma](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10) |
 | [💊 71 İlaç Kartı &amp; mg/kg + Sıvı Ölçek](https://hypothermia15.github.io/psikofarmarehber/#/) | [🧬 CYP450 &amp; Polifarmasi Yükü](https://hypothermia15.github.io/psikofarmarehber/#/cyp) | [🇹🇷 FDA &amp; TİTCK KÜB Pediatrik Onay](https://hypothermia15.github.io/psikofarmarehber/#/onay) | [🔀 Karıştırılan 6 Kısaltma Üçlüsü](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/karistirilanlar) |
 | [📈 5×t½ Kararlı Durum &amp; Arınma PK](https://hypothermia15.github.io/psikofarmarehber/#/ilac/fluoksetin) | [💉 8 Uzun Etkili (Depo) Şeması](https://hypothermia15.github.io/psikofarmarehber/#/depo) | [📘 Pediatrik &amp; Erişkin Genel İlkeler](https://hypothermia15.github.io/psikofarmarehber/#/ilkeler) | [🃏 Çevirmeli Ezber Kartları](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ezber) · [🎯 15 Vaka Sınavı](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/sinav) |
+
+</details>
+
+<details>
+<summary><strong>📊 Ölçek Puanlama (51 Ölçek · 344 Formül) — Sık Kullanılan Poliklinik Ölçeklerine Doğrudan Geçiş</strong></summary>
+<br>
+
+| DEHB, Okul &amp; Yürütücü İşlev | Kaygı, Depresyon &amp; OKB | Geniş Tarama, OSB, Uyku &amp; Yeme | Risk, NSSI, Travma, Aile &amp; Psikoz |
+| :--- | :--- | :--- | :--- |
+| [Conners Öğretmen — CTRS-28](https://hypothermia15.github.io/olcek-puanlama/#conners-ogretmen) | [ÇATÖ / SCARED (41 md.)](https://hypothermia15.github.io/olcek-puanlama/#scared) | [CBCL 6–18 (119 md. · ⚡ Boşlara 0)](https://hypothermia15.github.io/olcek-puanlama/#cbcl) | [ISAS / KZVD İşlevleri (39 md.)](https://hypothermia15.github.io/olcek-puanlama/#isas) |
+| [Conners Ebeveyn — CPRS-48](https://hypothermia15.github.io/olcek-puanlama/#conners-ebeveyn) | [ÇADÖ-Y / RCADS (47 md.)](https://hypothermia15.github.io/olcek-puanlama/#rcads) | [Güçler ve Güçlükler — GGA / SDQ](https://hypothermia15.github.io/olcek-puanlama/#gga) | [Çocukluk Çağı Travmaları — ÇÇTÖ-28](https://hypothermia15.github.io/olcek-puanlama/#ccto) |
+| [BRIEF Ebeveyn](https://hypothermia15.github.io/olcek-puanlama/#brief-ebeveyn) · [BRIEF Öğretmen](https://hypothermia15.github.io/olcek-puanlama/#brief-ogretmen) | [ÇDÖ / CDI Depresyon (27 md.)](https://hypothermia15.github.io/olcek-puanlama/#cdi) | [SRS-2 Sosyal Karşılıklılık (65 md.)](https://hypothermia15.github.io/olcek-puanlama/#srs-2) | [Aile Değerlendirme — ADÖ](https://hypothermia15.github.io/olcek-puanlama/#ado) · [ABTÖ](https://hypothermia15.github.io/olcek-puanlama/#abto) |
+| [Weiss İşlevsellik](https://hypothermia15.github.io/olcek-puanlama/#weiss) · [MOYA](https://hypothermia15.github.io/olcek-puanlama/#moya-ogretmen) | [Maudsley OKB](https://hypothermia15.github.io/olcek-puanlama/#moksl) · [LSAS](https://hypothermia15.github.io/olcek-puanlama/#lsas) · [STAI](https://hypothermia15.github.io/olcek-puanlama/#stai) | [ÇUAA Uyku](https://hypothermia15.github.io/olcek-puanlama/#cuaa) · [Kronotip ÇDKA](https://hypothermia15.github.io/olcek-puanlama/#cdka) | [PSYRATS](https://hypothermia15.github.io/olcek-puanlama/#psyrats) · [TALD](https://hypothermia15.github.io/olcek-puanlama/#tald) · [TEMPS-A](https://hypothermia15.github.io/olcek-puanlama/#temps-a) |
 
 </details>
 

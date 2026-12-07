@@ -48,7 +48,7 @@
     <td width="50%" valign="top">
       <strong>🎓 Asistanım / Uzmanlık Sınavına Çalışıyorum</strong><br>
       <sub>Aralıklı tekrar, ayırıcı tanı vinyetleri ve sınav pratiği</sub><br><br>
-      • <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.0</strong></a> — 24 modül, 260 pano, 3.776 madde<br>
+      • <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.2</strong></a> — 24 modül, 260 pano, 3.776 madde<br>
       • <a href="https://hypothermia15.github.io/kendini-test-et/"><strong>Kendini Test Et</strong></a> — 1.500 soruluk konu aramalı bilgi yarışı<br>
       • <a href="https://hickam-dusturu.vercel.app/"><strong>Hickam’ın Düsturu</strong></a> — Günlük 7 soruluk nadir ayırıcı tanı oyunu<br>
       • <a href="https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/"><strong>Çocuk Psikiyatrisinin Sanatı</strong></a> — 4P formülasyon &amp; vaka dalları
@@ -74,6 +74,12 @@
   </tr>
 </table>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-map-light.svg">
+  <img src="assets/ecosystem-map-light.svg" alt="ÇRS Dijital Eğitim ve Klinik Karar Destek Ekosistemi Mimari Haritası" width="100%">
+</picture>
+
 <a id="one-cikanlar"></a>
 
 ### ⭐ Öne Çıkan 6 Amiral Gemisi Rehber
@@ -84,9 +90,9 @@
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/">
         <img src="assets/thumbs/crs-soru-bankasi.jpg" alt="ÇRS Soru Bankası ve Aralıklı Tekrar" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.0</strong></a><br>
+      <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.2</strong></a><br>
       <code>24 Modül · 260 Pano · 3.776 Madde</code><br>
-      <sub>DOI/PMID/mevzuat kaynaklı SM-2 aralıklı tekrar, Önce Çalış → Sonra Sına, Hızlı Özet tablosu ve Uzmanlık Denemesi.</sub><br>
+      <sub>DOI/PMID/mevzuat kaynaklı SM-2 aralıklı tekrar, Önce Çalış → Sonra Sına, doğrudan kısa <code>***</code> ipucu ve Uzmanlık Denemesi.</sub><br>
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
     <td width="33%" valign="top">
@@ -140,7 +146,7 @@
 </table>
 
 <details>
-<summary><strong>🗂️ ÇRS Soru Bankası v7.0 — 24 Çekirdek Modüle Doğrudan Geçiş Haritası (260 Pano · 3.776 Madde)</strong></summary>
+<summary><strong>🗂️ ÇRS Soru Bankası v7.2 — 24 Çekirdek Modüle Doğrudan Geçiş Haritası (260 Pano · 3.776 Madde)</strong></summary>
 <br>
 
 | Nörogelişimsel & Okul Ekseni | İçselleştirme, Duygudurum & Psikoz | Akut, Liyezon, Psikofarma & Ölçek | Gelişim, Aile, Terapi & Adli ÇRS |
@@ -151,6 +157,31 @@
 | [Özgül Öğrenme & Dil-Konuşma (15p · 263m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/oob-1) | [Travma, TSSB & Bağlanma (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/travma-1) | [Pediatrik K-L & Kronik Hastalıklar (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/pediatrik_kl-1) | [Adli ÇRS, Çocuk Koruma & Klinik Etik (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/etik_adli-1) |
 | [Okul Ruh Sağlığı, RAM & BEP (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/okul_bep-1) | [Psikoz & Erken Başlangıçlı Şizofreni (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/psikoz-1) | [Uyku, Eliminasyon & K-L (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/kl_uyku-1) | [Ergenlik, NSSI, Kişilik & OKB Spektrumu (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/ergen_kimlik-1) |
 | [Gelişimsel Nörobilim & Nörogenetik (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/norobiyoloji-1) | [Yeme Bozuklukları (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/yeme-1) | [Davranım, KOKGB & Madde (10p · 160m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/davranim-1) | [Entegre Klinik Vinyetler & Ayırıcı Tanı (10p · 120m)](https://hypothermia15.github.io/crs-soru-bankasi/#pano/klinik_vaka-1) |
+
+</details>
+
+<details>
+<summary><strong>💊 Psikofarmakoloji Rehberi (v47) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
+<br>
+
+| Poliklinik Karar Destek | Geçiş, Depo &amp; Metabolizma | Güvenlik &amp; Ruhsat İzlemi | Asistan Köşe Taşı Rehberi (35 RKÇ) |
+| :--- | :--- | :--- | :--- |
+| [🧭 Klinik İlaç Seçici (8 Senaryo)](https://hypothermia15.github.io/psikofarmarehber/#/secici) | [🔄 Tarihli İlaç Geçiş Takvimi](https://hypothermia15.github.io/psikofarmarehber/#/degisim) | [💓 EKG QTcB/QTcF &amp; Klozapin MNS](https://hypothermia15.github.io/psikofarmarehber/#/izlem) | [🌱 1. Yıl İlk 10 Temel Çalışma](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10) |
+| [💊 71 İlaç Kartı &amp; mg/kg + Sıvı Ölçek](https://hypothermia15.github.io/psikofarmarehber/#/) | [🧬 CYP450 &amp; Polifarmasi Yükü](https://hypothermia15.github.io/psikofarmarehber/#/cyp) | [🇹🇷 FDA &amp; TİTCK KÜB Pediatrik Onay](https://hypothermia15.github.io/psikofarmarehber/#/onay) | [🔀 Karıştırılan 6 Kısaltma Üçlüsü](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/karistirilanlar) |
+| [📈 5×t½ Kararlı Durum &amp; Arınma PK](https://hypothermia15.github.io/psikofarmarehber/#/ilac/fluoksetin) | [💉 8 Uzun Etkili (Depo) Şeması](https://hypothermia15.github.io/psikofarmarehber/#/depo) | [📘 Pediatrik &amp; Erişkin Genel İlkeler](https://hypothermia15.github.io/psikofarmarehber/#/ilkeler) | [🃏 Çevirmeli Ezber Kartları](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ezber) · [🎯 15 Vaka Sınavı](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/sinav) |
+
+</details>
+
+<details>
+<summary><strong>🎓 ÇRS Asistan Hekim — Kıdeme Göre Önerilen Öğrenme ve Pratik Rotası</strong></summary>
+<br>
+
+| 🌱 1. Yıl (Poliklinik &amp; Nöbet Temeli) | 🩺 2–3. Yıl (Formülasyon, Eş Tanı &amp; Liyezon) | 🎖️ Kıdemli Asistan &amp; Uzmanlık Sınavı |
+| :--- | :--- | :--- |
+| 1. [Psikofarma — 🌱 1. Yıl İlk 10 RKÇ](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10) &amp; [Klinik Seçici](https://hypothermia15.github.io/psikofarmarehber/#/secici) | 1. [Çocuk Psikiyatrisinin Sanatı — 4P Formülasyon](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/#/formulasyon) | 1. [ÇRS Soru Bankası — Karma Uzmanlık Denemesi](https://hypothermia15.github.io/crs-soru-bankasi/) |
+| 2. [Ölçek Puanlama — 51 Ölçek &amp; Poliklinik Sepeti](https://hypothermia15.github.io/olcek-puanlama/) | 2. [Ameliyat Sabahı — 39 İlaç Preop &amp; 1 dk Kritik Tur](https://hypothermia15.github.io/ameliyat-sabahi/) | 2. [Psikofarma — 🔀 Karıştırılanlar](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/karistirilanlar) &amp; [🎯 15 Vaka Sınavı](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/sinav) |
+| 3. [ÇRS Soru Bankası — İntörn/Asistan Kademesi](https://hypothermia15.github.io/crs-soru-bankasi/) | 3. [OSB Erken Müdahale — Eşleştirme Sihirbazı &amp; RAM](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 3. [Kendini Test Et (1.500 Soru)](https://hypothermia15.github.io/kendini-test-et/) &amp; [Hickam’ın Düsturu](https://hickam-dusturu.vercel.app/) |
+| 4. [Ruhsal Gelişim Atlası — CDC 2022 &amp; 42 Kuram](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | 4. [Psikodinamik Okuma — Savunma &amp; Ergenlik](https://hypothermia15.github.io/psikodinamik-okuma-rehberi/) | 4. [ÇRS YZ Prompt Rehberi — HITL &amp; Meta-Analiz](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) |
 
 </details>
 
@@ -181,7 +212,7 @@
 
 | Kapak | Rehber | Ne sunar? | Giriş | Kod |
 | :---: | :--- | :--- | :---: | :---: |
-| <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><img src="assets/thumbs/crs-soru-bankasi.jpg" width="96" alt="ÇRS Soru Bankası"></a> | [**ÇRS Soru Bankası & Aralıklı Tekrar**](https://hypothermia15.github.io/crs-soru-bankasi/) | **24 çekirdek modül**, **260 pano**, **3.776 DOI/PMID kaynaklı madde**, **Önce Çalış → Sonra Sına**, **Kalanlara Odaklan & Hızlı Özet tablosu**, **esnek kısa yazım**, Uzmanlık Denemesi, Seminer Modu, Anki (`.tsv`), SM-2 & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/crs-soru-bankasi/) | [depo](https://github.com/hypothermia15/crs-soru-bankasi) |
+| <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><img src="assets/thumbs/crs-soru-bankasi.jpg" width="96" alt="ÇRS Soru Bankası"></a> | [**ÇRS Soru Bankası & Aralıklı Tekrar**](https://hypothermia15.github.io/crs-soru-bankasi/) | **24 çekirdek modül**, **260 pano**, **3.776 DOI/PMID kaynaklı madde**, **Önce Çalış → Sonra Sına**, **2 adımlı doğrudan kısa `***` ipucu**, **Kalanlara Odaklan & Hızlı Özet**, Uzmanlık Denemesi, Anki (`.tsv`), SM-2 & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/crs-soru-bankasi/) | [depo](https://github.com/hypothermia15/crs-soru-bankasi) |
 | <a href="https://hypothermia15.github.io/kendini-test-et/"><img src="assets/thumbs/kendini-test-et.jpg" width="96" alt="Kendini Test Et"></a> | [**Kendini Test Et**](https://hypothermia15.github.io/kendini-test-et/) | 1.500 soruluk bilgi yarışı, **konu aramalı pratik**, **50/50 öğrenme ipucu**, yanlış tekrar defteri, **Anki (`.tsv`) dışa aktarım**, SVG yetkinlik radarı & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/kendini-test-et/) | [depo](https://github.com/hypothermia15/kendini-test-et) |
 | <a href="https://hickam-dusturu.vercel.app/"><img src="assets/thumbs/hickam-dusturu.jpg" width="96" alt="Hickam'ın Düsturu"></a> | [**Hickam’ın Düsturu**](https://hickam-dusturu.vercel.app/) | ÇRS günlük 7 soruluk oyun: doğru ama az akla gelen yanıt daha çok puan getirir (atı bilen 10, zebrayı bilen 100 puan) | [Aç&nbsp;↗](https://hickam-dusturu.vercel.app/) | özel |
 | <a href="https://hypothermia15.github.io/ruhsal-gelisim-atlasi/"><img src="assets/thumbs/ruhsal-gelisim-atlasi.jpg" width="96" alt="Ruhsal Gelişim Atlası"></a> | [**Ruhsal Gelişim Atlası**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | 42 gelişim kuramı tek yaş ekseninde: **51 kuramcı portresi/gravürü**, CDC 2022 basamakları, Gray's Anatomy beyin olgunlaşması, 12 vaka, 132 çalışma & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | [depo](https://github.com/hypothermia15/ruhsal-gelisim-atlasi) |
@@ -238,6 +269,31 @@
 
 </details>
 
+<details>
+<summary><strong>💊 Psikofarmakoloji Rehberi (v47) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
+<br>
+
+| Poliklinik Karar Destek | Geçiş, Depo &amp; Metabolizma | Güvenlik &amp; Ruhsat İzlemi | Asistan Köşe Taşı Rehberi (35 RKÇ) |
+| :--- | :--- | :--- | :--- |
+| [🧭 Klinik İlaç Seçici (8 Senaryo)](https://hypothermia15.github.io/psikofarmarehber/#/secici) | [🔄 Tarihli İlaç Geçiş Takvimi](https://hypothermia15.github.io/psikofarmarehber/#/degisim) | [💓 EKG QTcB/QTcF &amp; Klozapin MNS](https://hypothermia15.github.io/psikofarmarehber/#/izlem) | [🌱 1. Yıl İlk 10 Temel Çalışma](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10) |
+| [💊 71 İlaç Kartı &amp; mg/kg + Sıvı Ölçek](https://hypothermia15.github.io/psikofarmarehber/#/) | [🧬 CYP450 &amp; Polifarmasi Yükü](https://hypothermia15.github.io/psikofarmarehber/#/cyp) | [🇹🇷 FDA &amp; TİTCK KÜB Pediatrik Onay](https://hypothermia15.github.io/psikofarmarehber/#/onay) | [🔀 Karıştırılan 6 Kısaltma Üçlüsü](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/karistirilanlar) |
+| [📈 5×t½ Kararlı Durum &amp; Arınma PK](https://hypothermia15.github.io/psikofarmarehber/#/ilac/fluoksetin) | [💉 8 Uzun Etkili (Depo) Şeması](https://hypothermia15.github.io/psikofarmarehber/#/depo) | [📘 Pediatrik &amp; Erişkin Genel İlkeler](https://hypothermia15.github.io/psikofarmarehber/#/ilkeler) | [🃏 Çevirmeli Ezber Kartları](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ezber) · [🎯 15 Vaka Sınavı](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/sinav) |
+
+</details>
+
+<details>
+<summary><strong>🎓 ÇRS Asistan Hekim — Kıdeme Göre Önerilen Öğrenme ve Pratik Rotası</strong></summary>
+<br>
+
+| 🌱 1. Yıl (Poliklinik &amp; Nöbet Temeli) | 🩺 2–3. Yıl (Formülasyon, Eş Tanı &amp; Liyezon) | 🎖️ Kıdemli Asistan &amp; Uzmanlık Sınavı |
+| :--- | :--- | :--- |
+| 1. [Psikofarma — 🌱 1. Yıl İlk 10 RKÇ](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10) &amp; [Klinik Seçici](https://hypothermia15.github.io/psikofarmarehber/#/secici) | 1. [Çocuk Psikiyatrisinin Sanatı — 4P Formülasyon](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/#/formulasyon) | 1. [ÇRS Soru Bankası — Karma Uzmanlık Denemesi](https://hypothermia15.github.io/crs-soru-bankasi/) |
+| 2. [Ölçek Puanlama — 51 Ölçek &amp; Poliklinik Sepeti](https://hypothermia15.github.io/olcek-puanlama/) | 2. [Ameliyat Sabahı — 39 İlaç Preop &amp; 1 dk Kritik Tur](https://hypothermia15.github.io/ameliyat-sabahi/) | 2. [Psikofarma — 🔀 Karıştırılanlar](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/karistirilanlar) &amp; [🎯 15 Vaka Sınavı](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/sinav) |
+| 3. [ÇRS Soru Bankası — İntörn/Asistan Kademesi](https://hypothermia15.github.io/crs-soru-bankasi/) | 3. [OSB Erken Müdahale — Eşleştirme Sihirbazı &amp; RAM](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 3. [Kendini Test Et (1.500 Soru)](https://hypothermia15.github.io/kendini-test-et/) &amp; [Hickam’ın Düsturu](https://hickam-dusturu.vercel.app/) |
+| 4. [Ruhsal Gelişim Atlası — CDC 2022 &amp; 42 Kuram](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) | 4. [Psikodinamik Okuma — Savunma &amp; Ergenlik](https://hypothermia15.github.io/psikodinamik-okuma-rehberi/) | 4. [ÇRS YZ Prompt Rehberi — HITL &amp; Meta-Analiz](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) |
+
+</details>
+
 ---
 
 <a id="research"></a>
@@ -271,6 +327,16 @@ I combine clinical work with research at **Ondokuz Mayıs University Faculty of 
     </td>
   </tr>
 </table>
+
+### 🌐 Open-Access Digital Clinical &amp; Medical Education Suite (English Overview)
+
+Alongside my clinical and academic work, I design and maintain **27 zero-server, privacy-preserving (100% client-side, offline-capable PWA) Turkish web applications** for child &amp; adolescent psychiatry clinicians, residents, medical students, and families:
+
+| Pillar | Flagship Open-Access Web Applications | Clinical &amp; Pedagogical Scope |
+| :--- | :--- | :--- |
+| **Clinical Decision Support** | [**Psychopharmacology Guide**](https://hypothermia15.github.io/psikofarmarehber/) · [**Scale Scoring**](https://hypothermia15.github.io/olcek-puanlama/) · [**Surgery Morning**](https://hypothermia15.github.io/ameliyat-sabahi/) · [**CAMHS AI Prompt Library**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 71 psychotropics (`mg/kg` + oral liquid calculators, `5×t½` PK simulator, CYP450/QTc/ANC safety tools, 35 pediatric landmark RCTs), 51 rating scales (344 verified formulas), 39 perioperative SPAQI rules, and 149 XML clinical prompts with client-side PII redaction |
+| **Residency &amp; Board Training** | [**CAMHS Active-Recall Bank v7.2**](https://hypothermia15.github.io/crs-soru-bankasi/) · [**Self-Assessment Quiz**](https://hypothermia15.github.io/kendini-test-et/) · [**Developmental Atlas**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) · [**Autism Early Intervention Atlas**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 3,776 DOI/PMID-referenced active-recall items across 24 core modules with SM-2 &amp; Anki export, 1,500 board MCQs, 42 developmental theories (51 portraits + CDC 2022 milestones), 13 autism EIBI/NDBI models, and 3 interactive textbook companions |
+| **Neuroscience &amp; Psychoeducation** | [**neurarium 3D Brain**](https://hypothermia15.github.io/neurarium/) · [**Layers of ADHD**](https://hypothermia15.github.io/dehb-katmanlari/) · [**Next Step in ADHD**](https://hypothermia15.github.io/dehb-sonraki-adim/) · [**Is It Brain Rot?**](https://hypothermia15.github.io/brain-rot-mu/) | 3D neuroanatomy &amp; receptor tours, dopamine/bipolar dynamical simulations, Stroop/N-back/Go-NoGo cognitive tasks, fillable teacher/RAM school cards, and adolescent digital media family planning |
 
 ### 📄 Selected Peer-Reviewed Publications
 

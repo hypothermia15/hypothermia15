@@ -29,7 +29,7 @@
 
 > [!NOTE]
 > **Etkileşimli ÇRS Eğitim Rehberleri — 27 Ücretsiz Web Aracı**  
-> **7 Aralık 2026** itibarıyla güncellenen **27 etkileşimli rehberin tamamına** doğrudan aşağıdaki görsel vitrin ve tablolardan (tarayıcıda, ücretsiz, reklamsız ve üyeliksiz; ayrıca [miracbarisusta.com/rehberler](https://miracbarisusta.com/rehberler/) üzerinden) anında giriş yapabilirsiniz.
+> **7 Aralık 2026** itibarıyla güncellenen **27 etkileşimli rehberin tamamına** doğrudan aşağıdaki görsel vitrin ve tablolardan (tarayıcıda, ücretsiz, reklamsız ve üyeliksiz) anında giriş yapabilirsiniz.
 
 <a id="rehberler"></a>
 
@@ -161,7 +161,7 @@
 </details>
 
 <details>
-<summary><strong>💊 Psikofarmakoloji Rehberi (v47) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
+<summary><strong>💊 Psikofarmakoloji Rehberi (v52) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
 <br>
 
 | Poliklinik Karar Destek | Geçiş, Depo &amp; Metabolizma | Güvenlik &amp; Ruhsat İzlemi | Asistan Köşe Taşı Rehberi (35 RKÇ) |
@@ -275,8 +275,8 @@
 <summary><strong>🛡️ Teknik Mimari, Klinik Doğrulama, Telif ve Açık Kaynak Atıfları</strong></summary>
 <br>
 
-- **%100 İstemci Taraflı ve KVKK Dostu:** Tüm ölçek hesaplamaları, vaka simülasyonları, SM-2 aralıklı tekrar kayıtları ve metin maskeleme işlemleri yalnızca kullanıcının tarayıcısında (`localStorage` / `sessionStorage`) çalışır; hiçbir sunucuya hasta veya kullanıcı verisi iletilmez.
-- **Otomatik Doğrulama & 17 Çevrimdışı PWA:** Ölçek formülleri (`51` ölçek × `344` çıktı hücresi), perioperatif ilaç kuralları (`39` psikotrop) ve soru bankası eşleştiricisi (`3.776` madde) otomatik birim testleriyle denetlenir; **17 etkileşimli rehber** güçlendirilmiş Service Worker mimarisi üzerinden çevrimdışı (offline PWA) olarak da çalışır.
+- **%100 İstemci Taraflı, Veri Kaydetmeme ve KVKK Güvencesi:** Tüm hesaplama ve simülasyonlar tarayıcı içinde çalışır; klinik ve kişisel sağlık girdi araçları (*Ölçek Puanlama*, *Ameliyat Sabahı*, *Biyolojik Yaş Hesaplayıcı*, *DEHB Öğretmen Görüşme Kartı*) hasta yanıtlarını veya kan tahlili değerlerini tarayıcı depolamasına da kaydetmez (sekme kapatıldığında sıfırlanır) ve hiçbir sunucuya veri iletilmez.
+- **Otomatik Doğrulama & 24 Çevrimdışı PWA:** Ölçek formülleri (`51` ölçek × `344` çıktı hücresi), perioperatif ilaç kuralları (`39` psikotrop) ve soru bankası eşleştiricisi (`3.776` madde) otomatik birim testleriyle denetlenir; **24 etkileşimli rehber** güçlendirilmiş Service Worker mimarisi üzerinden çevrimdışı (offline PWA) olarak da çalışır.
 - **Telif & Kullanım Koşulları:** © 2026 Doç. Dr. Miraç Barış Usta — Özgün eğitim rehberlerinin, klinik veri setlerinin ve soru bankalarının tüm hakları saklıdır ([LICENSE](LICENSE)); izinsiz kopyalanamaz, yeniden yayınlanamaz ve yapay zekâ (LLM) eğitiminde/kazımasında kullanılamaz (`noai`). Eğitim amaçlıdır; klinik değerlendirme, tanı veya tedavinin yerine geçmez.
 - **Açık Kaynak Uyarlama Atıfları:** Açık kaynak uyarlamaların özgün yazarları, lisansları ve yapılan değişiklikler her deponun `UYARLAMA.md` / `LICENSE` / `NOTICE.md` dosyasında yer alır: Biyolojik Yaş Hesaplayıcı ([The Longevity Initiative](https://github.com/ajsteele/bioage)), Uzun Ömür Rehberi ([geekan](https://github.com/geekan/HowToLiveLonger)), neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Nöroçeşitlilik Rehberi ([Alvar Lagerlöf](https://github.com/alvarlagerlof/neurodiversity)), Psikofarmakoloji Rehberi ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar Manzarası ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin Simülatörü ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat ve İnhibisyon Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan's How to ADHD](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden), ve [Nicky Case](https://ncase.me/) kamu malı eserleri (Aralıklı Tekrar, Nevrotik Nöronlar, Kaygı Kurdu, Kaygıyla Serüvenler!, Güvenin Evrimi).
 
@@ -318,7 +318,7 @@ I combine clinical work with research at **Ondokuz Mayıs University Faculty of 
 
 ### 🌐 Open-Access Digital Clinical &amp; Medical Education Suite (English Overview)
 
-Alongside my clinical and academic work, I design and maintain **27 zero-server, privacy-preserving (100% client-side, offline-capable PWA) Turkish web applications** for child &amp; adolescent psychiatry clinicians, residents, medical students, and families:
+Alongside my clinical and academic work, I design and maintain **27 zero-server, privacy-preserving (100% client-side; 24 offline-capable PWA) Turkish web applications** for child &amp; adolescent psychiatry clinicians, residents, medical students, and families:
 
 | Pillar | Flagship Open-Access Web Applications | Clinical &amp; Pedagogical Scope |
 | :--- | :--- | :--- |

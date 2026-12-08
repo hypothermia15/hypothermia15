@@ -86,59 +86,61 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/">
         <img src="assets/thumbs/crs-soru-bankasi.jpg" alt="ÇRS Soru Bankası ve Aralıklı Tekrar" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.3</strong></a><br>
-      <code>24 Modül · 260 Pano · 3.776 Madde</code><br>
+      <sub><strong>24 Modül · 260 Pano · 3.776 Madde</strong></sub><br>
       <sub>DOI/PMID/mevzuat kaynaklı SM-2 aralıklı tekrar, Önce Çalış → Sonra Sına, doğrudan kısa <code>***</code> ipucu ve Uzmanlık Denemesi.</sub><br>
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/psikofarmarehber/">
         <img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" alt="Psikofarmakoloji Rehberi" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi v53</strong></a><br>
-      <code>71 İlaç · Klinik Seçici · 35 Köşe Taşı RKÇ</code><br>
+      <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi v54</strong></a><br>
+      <sub><strong>71 İlaç · Klinik Seçici · 35 Köşe Taşı RKÇ</strong></sub><br>
       <sub>Klinik ilaç seçici, pediatrik mg/kg + sıvı ölçek, 5×t½ simülatörü, tarihli geçiş takvimi, QTc/MNS hesaplayıcıları ve asistanlar için 35 köşe taşı çalışma (10 sn vizit özeti, PICO, ezber kartı &amp; 15 vaka sınavı).</sub><br>
       <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Uygulamayı Aç →</strong></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/olcek-puanlama/">
         <img src="assets/thumbs/olcek-puanlama.jpg" alt="Ölçek Puanlama" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Ölçek Puanlama</strong></a><br>
-      <code>51 Ölçek · 344 Çıktı · Excel Eşlenik</code><br>
+      <sub><strong>51 Ölçek · 344 Çıktı · Excel Eşlenik</strong></sub><br>
       <sub>GGA/SDQ çok boyutlu açılış, Türkçe geçerlik kesmeleriyle canlı çift satırlı SVG çubuk/radar profili, 7 hazır poliklinik paketi, önceki vizit Δ/% izlem karşılaştırması ve birleşik rapor sepeti.</sub><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Uygulamayı Aç →</strong></a>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/">
         <img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" alt="OSB Erken Müdahale Atlası" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v4.2</strong></a><br>
-      <code>13 Model · 17 Kırmızı Bayrak · BEP</code><br>
+      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v4.3</strong></a><br>
+      <sub><strong>13 Model · 17 Kırmızı Bayrak · BEP</strong></sub><br>
       <sub>Hazır hasta profilli eşleştirme sihirbazı, ilk tanı görüşmesi iletişim rehberi, TEACCH/PECS stüdyosu ve ÇÖZGER/RAM yolu.</sub><br>
       <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/ameliyat-sabahi/">
         <img src="assets/thumbs/ameliyat-sabahi.jpg" alt="Ameliyat Sabahı" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><strong>Ameliyat Sabahı</strong></a><br>
-      <code>39 Psikotrop · SPAQI 2022 · 10 Vaka</code><br>
+      <sub><strong>39 Psikotrop · SPAQI 2022 · 10 Vaka</strong></sub><br>
       <sub>Perioperatif 72 saat şeması, anestezi etkileşim tepsisi, 1 dk hızlı kritik tur ve hazır konsültasyon notu oluşturucu.</sub><br>
       <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/">
         <img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" alt="ÇRS Yapay Zekâ Prompt Rehberi" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>ÇRS Yapay Zekâ Prompt Rehberi</strong></a><br>
-      <code>25 Bölüm · 149 XML Prompt · KVKK</code><br>
+      <sub><strong>25 Bölüm · 149 XML Prompt · KVKK</strong></sub><br>
       <sub>6 hızlı klinik/akademik görev rotası, kopyalarken otomatik T.C./okul/kurum maskeleyici, 3 katmanlı güvenlik çıpası ve 24 modül HITL köprüleri.</sub><br>
       <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
@@ -161,7 +163,7 @@
 </details>
 
 <details>
-<summary><strong>💊 Psikofarmakoloji Rehberi (v53) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
+<summary><strong>💊 Psikofarmakoloji Rehberi (v54) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
 <br>
 
 | Poliklinik Karar Destek | Geçiş, Depo &amp; Metabolizma | Güvenlik &amp; Ruhsat İzlemi | Asistan Köşe Taşı Rehberi (35 RKÇ) |

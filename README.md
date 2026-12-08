@@ -29,7 +29,7 @@
 
 > [!NOTE]
 > **Etkileşimli ÇRS Eğitim Rehberleri — 27 Ücretsiz Web Aracı**  
-> **7 Aralık 2026** itibarıyla güncellenen **27 etkileşimli rehberin tamamına** doğrudan aşağıdaki görsel vitrin ve tablolardan (tarayıcıda, ücretsiz, reklamsız ve üyeliksiz) anında giriş yapabilirsiniz.
+> **8 Aralık 2026** itibarıyla güncellenen **27 etkileşimli rehberin tamamına** doğrudan aşağıdaki yenilenmiş editoryal görsel vitrin ve tablolardan (tarayıcıda, ücretsiz, reklamsız ve üyeliksiz) anında giriş yapabilirsiniz.
 
 <a id="rehberler"></a>
 
@@ -48,7 +48,7 @@
     <td width="50%" valign="top">
       <strong>🎓 Asistanım / Uzmanlık Sınavına Çalışıyorum</strong><br>
       <sub>Aralıklı tekrar, ayırıcı tanı vinyetleri ve sınav pratiği</sub><br><br>
-      • <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.2</strong></a> — 24 modül, 260 pano, 3.776 madde<br>
+      • <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.3</strong></a> — 24 modül, 260 pano, 3.776 madde<br>
       • <a href="https://hypothermia15.github.io/kendini-test-et/"><strong>Kendini Test Et</strong></a> — 1.500 soruluk konu aramalı bilgi yarışı<br>
       • <a href="https://hickam-dusturu.vercel.app/"><strong>Hickam’ın Düsturu</strong></a> — Günlük 7 soruluk nadir ayırıcı tanı oyunu<br>
       • <a href="https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/"><strong>Çocuk Psikiyatrisinin Sanatı</strong></a> — 4P formülasyon &amp; vaka dalları
@@ -90,7 +90,7 @@
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/">
         <img src="assets/thumbs/crs-soru-bankasi.jpg" alt="ÇRS Soru Bankası ve Aralıklı Tekrar" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.2</strong></a><br>
+      <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>ÇRS Soru Bankası v7.3</strong></a><br>
       <code>24 Modül · 260 Pano · 3.776 Madde</code><br>
       <sub>DOI/PMID/mevzuat kaynaklı SM-2 aralıklı tekrar, Önce Çalış → Sonra Sına, doğrudan kısa <code>***</code> ipucu ve Uzmanlık Denemesi.</sub><br>
       <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><strong>Uygulamayı Aç →</strong></a>
@@ -99,7 +99,7 @@
       <a href="https://hypothermia15.github.io/psikofarmarehber/">
         <img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" alt="Psikofarmakoloji Rehberi" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi</strong></a><br>
+      <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Psikofarmakoloji Rehberi v53</strong></a><br>
       <code>71 İlaç · Klinik Seçici · 35 Köşe Taşı RKÇ</code><br>
       <sub>Klinik ilaç seçici, pediatrik mg/kg + sıvı ölçek, 5×t½ simülatörü, tarihli geçiş takvimi, QTc/MNS hesaplayıcıları ve asistanlar için 35 köşe taşı çalışma (10 sn vizit özeti, PICO, ezber kartı &amp; 15 vaka sınavı).</sub><br>
       <a href="https://hypothermia15.github.io/psikofarmarehber/"><strong>Uygulamayı Aç →</strong></a>
@@ -110,7 +110,7 @@
       </a><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Ölçek Puanlama</strong></a><br>
       <code>51 Ölçek · 344 Çıktı · Excel Eşlenik</code><br>
-      <sub>Türkçe geçerlik kesmeleriyle canlı SVG çubuk/radar profili, 7 hazır poliklinik paketi, önceki vizit Δ/% izlem karşılaştırması ve birleşik rapor sepeti.</sub><br>
+      <sub>GGA/SDQ çok boyutlu açılış, Türkçe geçerlik kesmeleriyle canlı çift satırlı SVG çubuk/radar profili, 7 hazır poliklinik paketi, önceki vizit Δ/% izlem karşılaştırması ve birleşik rapor sepeti.</sub><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Uygulamayı Aç →</strong></a>
     </td>
   </tr>
@@ -119,7 +119,7 @@
       <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/">
         <img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" alt="OSB Erken Müdahale Atlası" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v3.6</strong></a><br>
+      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v4.2</strong></a><br>
       <code>13 Model · 17 Kırmızı Bayrak · BEP</code><br>
       <sub>Hazır hasta profilli eşleştirme sihirbazı, ilk tanı görüşmesi iletişim rehberi, TEACCH/PECS stüdyosu ve ÇÖZGER/RAM yolu.</sub><br>
       <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>Uygulamayı Aç →</strong></a>
@@ -146,7 +146,7 @@
 </table>
 
 <details>
-<summary><strong>🗂️ ÇRS Soru Bankası v7.2 — 24 Çekirdek Modüle Doğrudan Geçiş Haritası (260 Pano · 3.776 Madde)</strong></summary>
+<summary><strong>🗂️ ÇRS Soru Bankası v7.3 — 24 Çekirdek Modüle Doğrudan Geçiş Haritası (260 Pano · 3.776 Madde)</strong></summary>
 <br>
 
 | Nörogelişimsel & Okul Ekseni | İçselleştirme, Duygudurum & Psikoz | Akut, Liyezon, Psikofarma & Ölçek | Gelişim, Aile, Terapi & Adli ÇRS |
@@ -161,7 +161,7 @@
 </details>
 
 <details>
-<summary><strong>💊 Psikofarmakoloji Rehberi (v52) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
+<summary><strong>💊 Psikofarmakoloji Rehberi (v53) — Poliklinik Araçları &amp; Asistan Köşe Taşı Modlarına Doğrudan Geçiş</strong></summary>
 <br>
 
 | Poliklinik Karar Destek | Geçiş, Depo &amp; Metabolizma | Güvenlik &amp; Ruhsat İzlemi | Asistan Köşe Taşı Rehberi (35 RKÇ) |
@@ -323,7 +323,7 @@ Alongside my clinical and academic work, I design and maintain **27 zero-server,
 | Pillar | Flagship Open-Access Web Applications | Clinical &amp; Pedagogical Scope |
 | :--- | :--- | :--- |
 | **Clinical Decision Support** | [**Psychopharmacology Guide**](https://hypothermia15.github.io/psikofarmarehber/) · [**Scale Scoring**](https://hypothermia15.github.io/olcek-puanlama/) · [**Surgery Morning**](https://hypothermia15.github.io/ameliyat-sabahi/) · [**CAMHS AI Prompt Library**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 71 psychotropics (`mg/kg` + oral liquid calculators, `5×t½` PK simulator, CYP450/QTc/ANC safety tools, 35 pediatric landmark RCTs), 51 rating scales (344 verified formulas), 39 perioperative SPAQI rules, and 149 XML clinical prompts with client-side PII redaction |
-| **Residency &amp; Board Training** | [**CAMHS Active-Recall Bank v7.2**](https://hypothermia15.github.io/crs-soru-bankasi/) · [**Self-Assessment Quiz**](https://hypothermia15.github.io/kendini-test-et/) · [**Developmental Atlas**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) · [**Autism Early Intervention Atlas**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 3,776 DOI/PMID-referenced active-recall items across 24 core modules with SM-2 &amp; Anki export, 1,500 board MCQs, 42 developmental theories (51 portraits + CDC 2022 milestones), 13 autism EIBI/NDBI models, and 3 interactive textbook companions |
+| **Residency &amp; Board Training** | [**CAMHS Active-Recall Bank v7.3**](https://hypothermia15.github.io/crs-soru-bankasi/) · [**Self-Assessment Quiz**](https://hypothermia15.github.io/kendini-test-et/) · [**Developmental Atlas**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) · [**Autism Early Intervention Atlas**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 3,776 DOI/PMID-referenced active-recall items across 24 core modules with SM-2 &amp; Anki export, 1,500 board MCQs, 42 developmental theories (51 portraits + CDC 2022 milestones), 13 autism EIBI/NDBI models, and 3 interactive textbook companions |
 | **Neuroscience &amp; Psychoeducation** | [**neurarium 3D Brain**](https://hypothermia15.github.io/neurarium/) · [**Attention &amp; Inhibition Tasks**](https://hypothermia15.github.io/dikkat-gorevleri/) · [**Layers of ADHD**](https://hypothermia15.github.io/dehb-katmanlari/) · [**Next Step in ADHD**](https://hypothermia15.github.io/dehb-sonraki-adim/) · [**Is It Brain Rot?**](https://hypothermia15.github.io/brain-rot-mu/) | 3D neuroanatomy &amp; receptor tours, Stroop/N-back/Go-NoGo cognitive paradigms with intra-individual RTV &amp; signal detection (`d'`, `c`), dopamine/bipolar dynamical simulations, fillable teacher/RAM school cards, and adolescent digital media family planning |
 
 ### 📄 Selected Peer-Reviewed Publications

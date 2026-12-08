@@ -18,7 +18,7 @@
     <rect x="0" y="0" width="270" height="182" rx="14" fill="#132523" stroke="#254843" stroke-width="1.5"/>
     <rect x="0" y="0" width="270" height="6" rx="3" fill="#5EEAD4"/>
     <text x="16" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#6EE7D2">1 · Klinik Karar Destek (4)</text>
-    <text x="16" y="57" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• Psikofarma (71 ilaç, Seçici, 35 RKÇ)</text>
+    <text x="16" y="57" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• Psikofarma v53 (71 ilaç, Seçici, 35 RKÇ)</text>
     <text x="16" y="80" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• Ölçek Puanlama (51 ölçek, 344 çıktı)</text>
     <text x="16" y="103" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• Ameliyat Sabahı (39 ilaç, SPAQI)</text>
     <text x="16" y="126" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• ÇRS YZ Prompt + KVKK (149 XML)</text>
@@ -31,10 +31,10 @@
     <rect x="0" y="0" width="270" height="182" rx="14" fill="#132523" stroke="#264059" stroke-width="1.5"/>
     <rect x="0" y="0" width="270" height="6" rx="3" fill="#60A5FA"/>
     <text x="16" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#93C5FD">2 · Asistan &amp; Uzmanlık (8)</text>
-    <text x="16" y="57" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• ÇRS Soru Bankası v7.2 (3.776 madde)</text>
+    <text x="16" y="57" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• ÇRS Soru Bankası v7.3 (3.776 madde)</text>
     <text x="16" y="80" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• Kendini Test Et (1.500 soru) &amp; Hickam</text>
     <text x="16" y="103" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• Ruhsal Gelişim (42 kuram, 51 portre)</text>
-    <text x="16" y="126" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• OSB Atlası (13 model) + 3 Kitap/Ders</text>
+    <text x="16" y="126" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#DAEBE8">• OSB Atlası v4.2 (13 model) + 3 Kitap/Ders</text>
     <line x1="16" y1="145" x2="254" y2="145" stroke="#23423E" stroke-width="1"/>
     <text x="16" y="166" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#9BB8DB">SM-2 Tekrar · Anki · 4P Formülasyon</text>
   </g>

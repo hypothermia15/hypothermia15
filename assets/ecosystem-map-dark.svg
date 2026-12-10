@@ -63,5 +63,5 @@
   <rect x="26" y="370" width="868" height="42" rx="11" fill="#16302D" stroke="#29524D" stroke-width="1.3"/>
   <text x="172" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">%100 Tarayıcı İçi &amp; KVKK Uyumlu</text>
   <text x="460" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">DOI / PMID / KÜB / Mevzuat Kaynaklı</text>
-  <text x="748" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">25 Çevrimdışı PWA &amp; Birim Testli</text>
+  <text x="748" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">26 Çevrimdışı PWA &amp; Birim Testli</text>
 </svg>

@@ -9,7 +9,7 @@
   <rect x="2" y="2" width="916" height="424" rx="18" fill="url(#ebg)" stroke="#D1E1DD" stroke-width="1.8"/>
 
   <!-- Header -->
-  <text x="26" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#0F2926">ÇRS Dijital Ekosistem Mimarisi — 4 Sütunda 28 Araç</text>
+  <text x="26" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#0F2926">ÇRS Dijital Ekosistem Mimarisi — 4 Sütunda 29 Araç</text>
   <rect x="652" y="16" width="242" height="30" rx="15" fill="#E3F0EC" stroke="#B7D4CD" stroke-width="1.2"/>
   <text x="773" y="36" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0B4F4A">Ücretsiz · Üyeliksiz · Reklamsız</text>
 
@@ -17,12 +17,12 @@
   <g transform="translate(26, 58)">
     <rect x="0" y="0" width="426" height="144" rx="13" fill="#FFFFFF" stroke="#C7DCD7" stroke-width="1.5"/>
     <rect x="0" y="0" width="426" height="5.5" rx="3" fill="#0B4F4A"/>
-    <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#0B4F4A">1 · Klinik Karar Destek (4)</text>
-    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#4D6B66">Poliklinik · Vizit · Konsültasyon</text>
+    <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#0B4F4A">1 · Klinik Karar Destek (5)</text>
+    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#4D6B66">Poliklinik · Acil · Konsültasyon · Çocuk Koruma</text>
     <line x1="16" y1="53" x2="410" y2="53" stroke="#E4EEEB" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Psikofarmakoloji v54 (71 ilaç, Seçici, 35 RKÇ)</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Ölçek Puanlama (51 ölçek, 344 çıktı, SVG profil)</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Ameliyat Sabahı (39 ilaç) &amp; ÇRS YZ Prompt (149 XML)</text>
+    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Psikofarmakoloji v54 (71 ilaç, 35 RKÇ) &amp; Ölçek (51)</text>
+    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Çocuk İstismarı Bildirim Akışı (TCK 280 · ÇİM · Poster)</text>
+    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Ameliyat Sabahı (39 ilaç) &amp; ÇRS YZ Prompt (149 XML)</text>
   </g>
 
   <g transform="translate(468, 58)">

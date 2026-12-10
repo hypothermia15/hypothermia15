@@ -7,7 +7,7 @@
 
   <p>
     <a href="#rehberler"><strong>🧭 Hızlı Başlangıç</strong></a> ·
-    <a href="#one-cikanlar"><strong>⭐ Öne Çıkan Vitrin (6)</strong></a> ·
+    <a href="#one-cikanlar"><strong>⭐ Öne Çıkan Vitrin (8)</strong></a> ·
     <a href="#klinik-araclar"><strong>🩺 Klinik Araçlar (5)</strong></a> ·
     <a href="#asistan-egitimi"><strong>🎓 Asistan Eğitimi (8)</strong></a> ·
     <a href="#modeller-ve-gorevler"><strong>🧠 Modeller &amp; Görevler (9)</strong></a> ·
@@ -83,7 +83,7 @@
 
 <a id="one-cikanlar"></a>
 
-### ⭐ Öne Çıkan 6 Amiral Gemisi Rehber
+### ⭐ Öne Çıkan 8 Amiral Gemisi Rehber
 
 <table>
   <tr>
@@ -144,6 +144,27 @@
       <sub><strong>25 Bölüm · 149 XML Prompt · KVKK</strong></sub><br>
       <sub>6 hızlı klinik/akademik görev rotası, kopyalarken otomatik T.C./okul/kurum maskeleyici, 3 katmanlı güvenlik çıpası ve 24 modül HITL köprüleri.</sub><br>
       <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>Uygulamayı Aç →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">
+        <img src="assets/thumbs/cocuk-istismari-bildirim.jpg" alt="Çocuk İstismarı ve İhmali Bildirim Akışı" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><strong>Çocuk İstismarı ve İhmali Bildirim Akışı</strong></a><br>
+      <sub><strong>TCK m. 280/279 · 5395 ÇKK · CMK m. 236 · 7 DOI</strong></sub><br>
+      <sub>Senaryo ve birim/rol filtreli 8 adımlı hastane içi protokol, yaş/zaman pencereli tıbbi inceleme, HBYS/e&#8209;Nabız gizlilik kalkanı, kopyalanabilir boş şablonlar ve tek sayfa A4/A3 duvar posteri.</sub><br>
+      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><strong>Uygulamayı Aç →</strong></a> ·
+      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf"><strong>Duvar Posteri (A4 PDF) ↓</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hypothermia15.github.io/ocy-katmanlari/">
+        <img src="assets/thumbs/ocy-katmanlari.jpg" alt="Olumsuz ve Olumlu Çocukluk Yaşantılarının Katmanları" width="100%">
+      </a><br>
+      <a href="https://hypothermia15.github.io/ocy-katmanlari/"><strong>Olumsuz ve Olumlu Çocukluk Yaşantılarının Katmanları</strong></a><br>
+      <sub><strong>24 DOI · Olay Seçici · Olumlu Yaşantı aOR’leri</strong></sub><br>
+      <sub>8 olumsuz ve 7 olumlu çocukluk yaşantısı seçicisiyle canlı risk/koruma özeti, 4 katmanlı nörobiyolojik şema, toplum düzeyi düzeltilmiş olasılık oranları ve kanıta dayalı müdahale matrisi.</sub><br>
+      <a href="https://hypothermia15.github.io/ocy-katmanlari/"><strong>Uygulamayı Aç →</strong></a>
     </td>
   </tr>
 </table>
@@ -215,7 +236,7 @@
 | :---: | :--- | :--- | :---: | :---: |
 | <a href="https://hypothermia15.github.io/psikofarmarehber/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaç ve 8 depo form: **Klinik İlaç Seçici**, **pediatrik mg/kg ve mL/damla ölçek hesaplayıcı**, **5×t½ kararlı durum/arınma simülatörü**, **tarihli geçiş takvimi**, **CYP450 + polifarmasi yükü**, **EKG QTc / klozapin MNS hesaplayıcıları** ve **asistanlar için 35 çocuk-ergen köşe taşı çalışması (3 kademeli rota, 10 sn vizit özeti, karıştırılanlar, ezber kartları, PICO & 15 vaka sınavı)** | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
 | <a href="https://hypothermia15.github.io/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı: **7 hazır poliklinik ölçek paketi**, **önceki vizitle Δ / % izlem karşılaştırması + SVG gölge profili**, **⚡ boşlara min atama**, **birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | özel |
-| <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><img src="assets/thumbs/cocuk-istismari-bildirim.jpg" width="96" alt="Çocuk İstismarı ve İhmali Bildirim Akışı"></a> | [**Çocuk İstismarı ve İhmali Bildirim Akışı**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | Türkiye’de hastane içi çocuk istismarı ve ihmali şüphesinde **senaryo ve birim/rol filtreli 8 adımlı akış (TCK m. 280/279 · 5395 ÇKK · CMK m. 236 · 6284 · ÇİM)**, **yaş/zaman pencereli tıbbi inceleme (7 DOI)**, **HBYS/e-Nabız gizlilik kalkanı &amp; kopyalanabilir boş şablonlar**, **18 maddelik kontrol listesi**, **A4/A3 duvar posteri (PDF)** &amp; çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | özel |
+| <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><img src="assets/thumbs/cocuk-istismari-bildirim.jpg" width="96" alt="Çocuk İstismarı ve İhmali Bildirim Akışı"></a> | [**Çocuk İstismarı ve İhmali Bildirim Akışı**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | Türkiye’de hastane içi çocuk istismarı ve ihmali şüphesinde **senaryo ve birim/rol filtreli 8 adımlı akış (TCK m. 280/279 · 5395 ÇKK · CMK m. 236 · 6284 · ÇİM)**, **yaş/zaman pencereli tıbbi inceleme (7 DOI)**, **HBYS/e-Nabız gizlilik kalkanı &amp; kopyalanabilir boş şablonlar**, **18 maddelik kontrol listesi**, **A4/A3 duvar posteri ([PDF ↓](https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf))** &amp; çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | özel |
 | <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://hypothermia15.github.io/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://hypothermia15.github.io/ameliyat-sabahi/) | özel |
 | <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, **6 hızlı görev rotası**, **kopyalarken otomatik KVKK maskeleyici (T.C./telefon/okul/kurum)** ve 24 modül HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | özel |
 

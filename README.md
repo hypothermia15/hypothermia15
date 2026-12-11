@@ -366,11 +366,11 @@ Full publication list: [miracbarisusta.com/yayinlar](https://miracbarisusta.com/
 ### ✍️ Aileler İçin Son Yazılar · Latest Writing (`miracbarisusta.com`)
 
 <!-- BLOG-POST-LIST:START -->
+- [Çocukta ilaç &quot;onaylı&quot; ne demek? Onay yaşı, endikasyon dışı kullanım ve reçete rengi](https://miracbarisusta.com/yazilar/cocukta-ilac-onayli-ne-demek/)
+- [DEHB&#39;de yüz ifadelerini tanımak ve okumak: bilgisayarlı mimik analizi ne gösterdi?](https://miracbarisusta.com/yazilar/dehbde-yuz-duygu-tanima-ve-mimik-analizi/)
 - [Genetikse boşuna mı? DEHB, otizm ve kalıtsallık](https://miracbarisusta.com/yazilar/genetikse-bosuna-mi-kalitsallik/)
 - [Sınıfın en küçüğü: doğum ayı, kesme puanı ve DEHB tanısı](https://miracbarisusta.com/yazilar/sinifin-en-kucugu-dogum-ayi-ve-dehb/)
 - [Bildirim, dopamin ve ergen: ekran ne kadar zararlı, ne zaman sorun?](https://miracbarisusta.com/yazilar/bildirim-dopamin-ve-ergen/)
-- [Otizmli çocuklarda rutin değişikliklerine bağlı yıkıcı davranışlar: erişilebilir müdahaleler](https://miracbarisusta.com/yazilar/otizmde-rutin-degisikligi-ve-yikici-davranis/)
-- [Çocuk küçük bir yetişkin değildir: ebeveynler için 5 temel bilgi](https://miracbarisusta.com/yazilar/cocuk-kucuk-bir-yetiskin-degildir/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

@@ -53,7 +53,7 @@
     <rect x="0" y="0" width="266" height="4" rx="2" fill="#5EEAD4"/>
     <text x="20" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#6EE7D2">29 Web Aracı</text>
     <text x="20" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#EAF4F2">Ücretsiz &amp; Üyeliksiz Erişim</text>
-    <text x="20" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#93B3AE">26 çevrimdışı PWA · Ortak görsel dil</text>
+    <text x="20" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#93B3AE">27 çevrimdışı PWA · Ortak görsel dil</text>
 
     <rect x="283" y="0" width="266" height="94" rx="14" fill="#122321" stroke="#254440" stroke-width="1.5"/>
     <rect x="283" y="0" width="266" height="4" rx="2" fill="#60A5FA"/>

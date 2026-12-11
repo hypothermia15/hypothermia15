@@ -44,7 +44,7 @@
 
   <rect x="976" y="32" width="182" height="30" rx="15" fill="#FBF6EA" stroke="#DFC9A3" stroke-width="1.2"/>
   <circle cx="995" cy="47" r="4" fill="#C27828"/>
-  <text x="1008" y="51.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A4B13">Güncel · Aralık 2026</text>
+  <text x="1008" y="51.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A4B13">Güncel · 11 Aralık 2026</text>
 
   <text x="42" y="110" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#0F2926">Doç. Dr. Miraç Barış Usta</text>
   <text x="42" y="144" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#35524E">Klinik Karar Destek Araçları · Asistan Eğitim Ekosistemi · Nörogelişimsel Yapay Zekâ</text>
@@ -55,7 +55,7 @@
     <rect x="0" y="0" width="266" height="4" rx="2" fill="#0B4F4A"/>
     <text x="20" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#0B4F4A">29 Web Aracı</text>
     <text x="20" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">Ücretsiz &amp; Üyeliksiz Erişim</text>
-    <text x="20" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">28 çevrimdışı PWA · Ortak görsel dil</text>
+    <text x="20" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">28 çevrimdışı PWA · 28/28 GitHub Pro CI</text>
 
     <rect x="283" y="0" width="266" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
     <rect x="283" y="0" width="266" height="4" rx="2" fill="#2B6CB0"/>
@@ -65,14 +65,14 @@
 
     <rect x="566" y="0" width="266" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
     <rect x="566" y="0" width="266" height="4" rx="2" fill="#C27828"/>
-    <text x="586" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0B4F4A">71 İlaç · 35 RKÇ</text>
-    <text x="586" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">51 Ölçek · 39 Preop İlaç</text>
-    <text x="586" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">Psikofarma v54 · 5×t½ PK · 344 formül</text>
+    <text x="586" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0B4F4A">71 İlaç · 42 DOI</text>
+    <text x="586" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">51 Ölçek · 39 Preop · 35 RKÇ</text>
+    <text x="586" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">Psikofarma v54 · İstismar v3.0 · Atlas Eki</text>
 
     <rect x="849" y="0" width="267" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
     <rect x="849" y="0" width="267" height="4" rx="2" fill="#0F6B5E"/>
     <text x="867" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="26.5" font-weight="700" fill="#0B4F4A">%100 İstemci İçi</text>
     <text x="867" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">KVKK &amp; Hasta Gizliliği Dostu</text>
-    <text x="867" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">Sunucuya hiçbir hasta verisi gitmez</text>
+    <text x="867" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">Sıfır hasta verisi · Ortak Atlas standardı</text>
   </g>
 </svg>

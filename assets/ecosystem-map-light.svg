@@ -21,7 +21,7 @@
     <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#4D6B66">Poliklinik · Acil · Konsültasyon · Çocuk Koruma</text>
     <line x1="16" y1="53" x2="410" y2="53" stroke="#E4EEEB" stroke-width="1"/>
     <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Psikofarmakoloji v54 (71 ilaç, 35 RKÇ) &amp; Ölçek (51)</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Çocuk İstismarı Bildirim Akışı (TCK 280 · ÇİM · Poster)</text>
+    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Çocuk İstismarı Bildirim v3.0 (42 DOI · OCSEA · Poster)</text>
     <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Ameliyat Sabahı (39 ilaç) &amp; ÇRS YZ Prompt (149 XML)</text>
   </g>
 
@@ -44,8 +44,8 @@
     <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#594787">Seminer · Tıp Eğitimi · Dinamik Simülasyon</text>
     <line x1="16" y1="53" x2="410" y2="53" stroke="#ECE7F5" stroke-width="1"/>
     <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• neurarium 3B Beyin, Devre &amp; Reseptör Atlası</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• DEHB &amp; Çocukluk Yaşantıları (4 Katman), Dopamin &amp; Bipolar</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Stroop / N-Geri / Go-NoGo, Aralıklı Tekrar &amp; Nöronlar</text>
+    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• DEHB &amp; Yaşantılar (4 Katman), Dopamin v4.0 &amp; Bipolar</text>
+    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Stroop/N-Geri/Go-NoGo, Aralıklı Tekrar &amp; 7 Atlas Eki</text>
   </g>
 
   <g transform="translate(468, 214)">
@@ -54,8 +54,8 @@
     <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#9E5E18">4 · Aile, Okul &amp; Gençlik Rehberleri (7)</text>
     <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#8C5B23">Psikoeğitim · RAM / BEP Yolu · Ev Planı</text>
     <line x1="16" y1="53" x2="410" y2="53" stroke="#F2E9DB" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• DEHB Sonraki Adım + Doldurulabilir Öğretmen Kartı</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Brain Rot mu? (13 oturum) &amp; Nöroçeşitlilik Rehberi</text>
+    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• DEHB Eylem Atlası v3.0 (22 DOI) &amp; Öğretmen Kartı</text>
+    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Brain Rot mu? (13 oturum) &amp; Nöroçeşitlilik v2.1 (40 DOI)</text>
     <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Kaygı Kurdu, Kaygı Serüveni, PhenoAge &amp; Uzun Ömür</text>
   </g>
 
@@ -63,5 +63,5 @@
   <rect x="26" y="370" width="868" height="42" rx="11" fill="#E6F1EE" stroke="#BED6D0" stroke-width="1.3"/>
   <text x="172" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#0F3531">%100 Tarayıcı İçi &amp; KVKK Uyumlu</text>
   <text x="460" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#0F3531">DOI / PMID / KÜB / Mevzuat Kaynaklı</text>
-  <text x="748" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#0F3531">26 Çevrimdışı PWA &amp; Birim Testli</text>
+  <text x="748" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#0F3531">28 Çevrimdışı PWA &amp; 28/28 GitHub Pro CI</text>
 </svg>

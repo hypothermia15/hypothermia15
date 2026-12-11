@@ -29,7 +29,34 @@
 
 > [!NOTE]
 > **Etkileşimli ÇRS Eğitim Rehberleri — 29 Ücretsiz Web Aracı**  
-> **11 Aralık 2026** itibarıyla güncellenen **29 etkileşimli rehberin tamamına** (28 çevrimdışı PWA + 28/28 GitHub Pro otomatik bütünlük CI + ortak **Ruhsal Gelişim Atlası** bilimsel okuma standardı) doğrudan aşağıdaki yenilenmiş editoryal görsel vitrin ve tablolardan ücretsiz, reklamsız ve üyeliksiz giriş yapabilirsiniz.
+> **11 Aralık 2026** itibarıyla güncellenen **29 etkileşimli rehberin tamamına** (28 çevrimdışı PWA · 28/28 GitHub Pro otomatik bütünlük CI · ortak **Ruhsal Gelişim Atlası** bilimsel okuma standardı) doğrudan aşağıdaki editoryal vitrin ve tablolardan ücretsiz, reklamsız ve üyeliksiz erişebilirsiniz.
+
+#### ✨ Aralık 2026 Öne Çıkan Güncellemeler
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <strong>🛡️ İstismar Bildirim v3.0</strong><br>
+      <sub><strong>42 PubMed DOI</strong> (27’si 2024–2026) · OCSEA/AI-CSAM · Barnahus/NICHD · <code>/</code> arama &amp; A4 Poster</sub><br>
+      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><strong>Aç →</strong></a>
+    </td>
+    <td width="25%" valign="top">
+      <strong>🌈 Nöroçeşitlilik v2.1</strong><br>
+      <sub><strong>40 PubMed DOI</strong> (24’ü 2025–2026) · 8 profil · etkileşimli Türkiye ÇÖZGER/RAM/BEP &amp; LGS/YKS yolu</sub><br>
+      <a href="https://hypothermia15.github.io/neurodiversity/"><strong>Aç →</strong></a>
+    </td>
+    <td width="25%" valign="top">
+      <strong>🧭 DEHB v3.0 &amp; Dopamin v4.0</strong><br>
+      <sub>DEHB Eylem Atlası (<strong>22 DOI</strong> · 5 yaş dönemi · Öğretmen Kartı) &amp; Dopamin Atlası (<strong>26 DOI</strong> · 6 vaka)</sub><br>
+      <a href="https://hypothermia15.github.io/dehb-sonraki-adim/"><strong>DEHB →</strong></a> · <a href="https://hypothermia15.github.io/dopamin-simulatoru/"><strong>Dopamin →</strong></a>
+    </td>
+    <td width="25%" valign="top">
+      <strong>📚 7 Rehberde Atlas Eki</strong><br>
+      <sub>28/28 GitHub Pro CI + 7 etkileşimli rehberde <strong>124 PubMed DOI</strong>, 3 tema, 21 vaka &amp; <code>/</code> arama</sub><br>
+      <a href="#modeller-ve-gorevler"><strong>İncele ↓</strong></a>
+    </td>
+  </tr>
+</table>
 
 <a id="rehberler"></a>
 
@@ -151,9 +178,9 @@
       <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">
         <img src="assets/thumbs/cocuk-istismari-bildirim.jpg" alt="Çocuk İstismarı ve İhmali Bildirim Akışı" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><strong>Çocuk İstismarı ve İhmali Bildirim Akışı</strong></a><br>
-      <sub><strong>TCK m. 280/279 · 5395 ÇKK · CMK m. 236 · 15 DOI</strong></sub><br>
-      <sub>Senaryo ve birim/rol filtreli 8 adımlı hastane içi protokol, aramalı geniş <strong>Kırmızı Bayraklar &amp; Tıbbi Taklitçiler</strong> sekmesi, yaş/zaman pencereli tıbbi inceleme, HBYS/e&#8209;Nabız gizlilik kalkanı, kopyalanabilir şablonlar ve A4/A3 duvar posteri.</sub><br>
+      <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><strong>Çocuk İstismarı ve İhmali Bildirim Akışı v3.0</strong></a><br>
+      <sub><strong>TCK m. 280/279/226 · 5395 ÇKK · CMK m. 236 · 42 PubMed DOI</strong></sub><br>
+      <sub>Senaryo (OCSEA/sextortion dâhil) ve rol filtreli 8 adımlı akış, <strong>9 alanlı Kırmızı Bayraklar &amp; Tıbbi Taklitçiler</strong> (2025 tek morluk, AAP 2025 AHT, AI-CSAM, OMÜ 2025 CTLA-4/FII), Barnahus/NICHD ilkeleri, <code>/</code> anlık arama, 4 şablon, 20 maddelik kontrol listesi &amp; duvar posteri.</sub><br>
       <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><strong>Uygulamayı Aç →</strong></a> ·
       <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf"><strong>Duvar Posteri (A4 PDF) ↓</strong></a>
     </td>
@@ -236,7 +263,7 @@
 | :---: | :--- | :--- | :---: | :---: |
 | <a href="https://hypothermia15.github.io/psikofarmarehber/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://hypothermia15.github.io/psikofarmarehber/) | 71 psikiyatrik ilaç ve 8 depo form: **Klinik İlaç Seçici**, **pediatrik mg/kg ve mL/damla ölçek hesaplayıcı**, **5×t½ kararlı durum/arınma simülatörü**, **tarihli geçiş takvimi**, **CYP450 + polifarmasi yükü**, **EKG QTc / klozapin MNS hesaplayıcıları** ve **asistanlar için 35 çocuk-ergen köşe taşı çalışması (3 kademeli rota, 10 sn vizit özeti, karıştırılanlar, ezber kartları, PICO & 15 vaka sınavı)** | [Aç&nbsp;→](https://hypothermia15.github.io/psikofarmarehber/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
 | <a href="https://hypothermia15.github.io/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://hypothermia15.github.io/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı: **7 hazır poliklinik ölçek paketi**, **önceki vizitle Δ / % izlem karşılaştırması + SVG gölge profili**, **⚡ boşlara min atama**, **birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://hypothermia15.github.io/olcek-puanlama/) | özel |
-| <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><img src="assets/thumbs/cocuk-istismari-bildirim.jpg" width="96" alt="Çocuk İstismarı ve İhmali Bildirim Akışı"></a> | [**Çocuk İstismarı ve İhmali Bildirim Akışı**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | Türkiye’de hastane içi çocuk istismarı ve ihmali şüphesinde **senaryo ve birim/rol filtreli 8 adımlı akış (TCK m. 280/279 · 5395 ÇKK · CMK m. 236 · 6284 · ÇİM)**, **aramalı geniş Kırmızı Bayraklar &amp; Tıbbi Taklitçiler sekmesi (TEN-4-FACESp, AHT, FII · 15 DOI)**, **yaş/zaman pencereli tıbbi inceleme**, **HBYS/e-Nabız gizlilik kalkanı &amp; şablonlar**, **18 maddelik kontrol listesi**, **A4/A3 duvar posteri ([PDF ↓](https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf))** &amp; çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | özel |
+| <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><img src="assets/thumbs/cocuk-istismari-bildirim.jpg" width="96" alt="Çocuk İstismarı ve İhmali Bildirim Akışı"></a> | [**Çocuk İstismarı ve İhmali Bildirim Akışı v3.0**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | Türkiye’de hastane içi çocuk istismarı ve ihmali şüphesinde **senaryo (Dijital/OCSEA dâhil) ve rol filtreli 8 adımlı akış (TCK m. 280/279/226 · 5395 ÇKK · CMK m. 236 · 6284 · ÇİM)**, **9 alanlı Kırmızı Bayraklar &amp; Tıbbi Taklitçiler**, **42 PubMed DOI (27’si 2024–2026: AAP 2025 AHT, 2025 tek morluk, AI-CSAM, Barnahus/NICHD, TF-CBT/CFTSI &amp; OMÜ 2025 FII)**, `/` küresel arama, 4 boş şablon, 20 maddelik kontrol listesi, **A4/A3 duvar posteri ([PDF ↓](https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf))** &amp; çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | özel |
 | <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://hypothermia15.github.io/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://hypothermia15.github.io/ameliyat-sabahi/) | özel |
 | <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, **6 hızlı görev rotası**, **kopyalarken otomatik KVKK maskeleyici (T.C./telefon/okul/kurum)** ve 24 modül HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | özel |
 
@@ -348,18 +375,25 @@ Alongside my clinical and academic work, I design and maintain **29 zero-server,
 
 | Pillar | Flagship Open-Access Web Applications | Clinical &amp; Pedagogical Scope |
 | :--- | :--- | :--- |
-| **Clinical Decision Support** | [**Psychopharmacology Guide**](https://hypothermia15.github.io/psikofarmarehber/) · [**Scale Scoring**](https://hypothermia15.github.io/olcek-puanlama/) · [**Child Abuse Reporting Workflow**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) · [**Surgery Morning**](https://hypothermia15.github.io/ameliyat-sabahi/) · [**CAMHS AI Prompt Library**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 71 psychotropics (`mg/kg` + oral liquid calculators, `5×t½` PK simulator, CYP450/QTc/ANC safety tools, 35 pediatric landmark RCTs), 51 rating scales (344 verified formulas), Turkish hospital child abuse &amp; neglect reporting workflow (TCK Art. 280 / Law No. 5395 / ÇİM / HBYS privacy + printable wall poster), 39 perioperative SPAQI rules, and 149 XML clinical prompts with client-side PII redaction |
+| **Clinical Decision Support** | [**Psychopharmacology Guide**](https://hypothermia15.github.io/psikofarmarehber/) · [**Scale Scoring**](https://hypothermia15.github.io/olcek-puanlama/) · [**Child Abuse Reporting Workflow v3.0**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) · [**Surgery Morning**](https://hypothermia15.github.io/ameliyat-sabahi/) · [**CAMHS AI Prompt Library**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 71 psychotropics (`mg/kg` + oral liquid calculators, `5×t½` PK simulator, CYP450/QTc/ANC safety tools, 35 pediatric landmark RCTs), 51 rating scales (344 verified formulas), Turkish hospital child abuse &amp; neglect reporting workflow (**42 PubMed DOIs**, 2024–2026 OCSEA/AI-CSAM/Barnahus/NICHD/CFTSI updates, TCK Art. 280/226 / Law No. 5395 / ÇİM + printable wall poster), 39 perioperative SPAQI rules, and 149 XML clinical prompts with client-side PII redaction |
 | **Residency &amp; Board Training** | [**CAMHS Active-Recall Bank v7.3**](https://hypothermia15.github.io/crs-soru-bankasi/) · [**Self-Assessment Quiz**](https://hypothermia15.github.io/kendini-test-et/) · [**Developmental Atlas**](https://hypothermia15.github.io/ruhsal-gelisim-atlasi/) · [**Autism Early Intervention Atlas**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 3,776 DOI/PMID-referenced active-recall items across 24 core modules with SM-2 &amp; Anki export, 1,500 board MCQs, 42 developmental theories (51 portraits + CDC 2022 milestones), 13 autism EIBI/NDBI models, and 3 interactive textbook companions |
 | **Neuroscience &amp; Psychoeducation** | [**neurarium 3D Brain**](https://hypothermia15.github.io/neurarium/) · [**Attention &amp; Inhibition Tasks**](https://hypothermia15.github.io/dikkat-gorevleri/) · [**Layers of ADHD**](https://hypothermia15.github.io/dehb-katmanlari/) · [**Layers of ACEs &amp; Resilience**](https://hypothermia15.github.io/ocy-katmanlari/) · [**Next Step in ADHD**](https://hypothermia15.github.io/dehb-sonraki-adim/) · [**Is It Brain Rot?**](https://hypothermia15.github.io/brain-rot-mu/) | 3D neuroanatomy &amp; receptor tours, Stroop/N-back/Go-NoGo cognitive paradigms with intra-individual RTV &amp; signal detection (`d'`, `c`), 4-layer ADHD &amp; ACEs/resilience developmental neuroscience schemas, dopamine/bipolar dynamical simulations, fillable teacher/RAM school cards, and adolescent digital media family planning |
 
-### 📄 Selected Peer-Reviewed Publications
+### 📄 Selected Peer-Reviewed Publications (PubMed-Verified · 2025–2026)
 
-| Year | Publication | Journal & DOI |
+| Year | Publication | Journal &amp; Verified Links |
 | :---: | :--- | :--- |
-| **2026** | Kilincel S, Bulut F, Goksel P, **Usta MB**, Mutluer T, Kilincel O. *Effectiveness of AI-enhanced virtual patients for psychiatric interview training in health professions education: a meta-analysis.* | *Front Med (Lausanne)* · [10.3389/fmed.2026.1834636](https://doi.org/10.3389/fmed.2026.1834636) |
+| **2026** | Şenel ME, **Usta MB**, Avcı B, Taflan FB. *Evaluation of Blood-Brain Barrier-Related Tight Junction Proteins in Children Diagnosed with Attention-Deficit/Hyperactivity Disorder.* | *Int J Mol Sci* · [DOI](https://doi.org/10.3390/ijms272210332) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43091954/) |
+| **2026** | Mutluer T, Tiryaki E, Bekhan M, Konakçı B, Kukul D, **Usta MB**, Erzin E. *Automated annotation of verbal communication skills in objective structured clinical examinations using a retrieval-augmented large language model: a pilot comparison against human coders.* | *Front Med (Lausanne)* · [DOI](https://doi.org/10.3389/fmed.2026.2017024) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43156655/) |
+| **2026** | **Usta MB**, Şenel ME, Aker Ş, Efe MM, et al. *Patterns of Complementary and Alternative Medicine Use Among Children and Young Adults with Autism Spectrum Disorder.* | *Psychiatry Clin Psychopharmacol* · [DOI](https://doi.org/10.65801/pcp.3476) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42964943/) |
+| **2026** | Kılıncel S, Bulut F, Goksel P, **Usta MB**, Kilincel O. *Module-specific diagnostic accuracy of ADOS-2 in real-world clinical referral populations: an updated systematic review and HSROC meta-analysis.* | *Front Psychiatry* · [DOI](https://doi.org/10.3389/fpsyt.2026.1840734) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42433213/) |
+| **2026** | **Usta MB**, Aker Ş, Şenel ME, Macit Efe M, et al. *Predictors of Burnout in Parents of Children with Autism: The Importance of Physical Space.* | *Behav Sci (Basel)* · [DOI](https://doi.org/10.3390/bs16060964) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42352797/) |
+| **2026** | Kilincel S, Bulut F, Goksel P, **Usta MB**, Mutluer T, Kilincel O. *Effectiveness of AI-enhanced virtual patients for psychiatric interview training in health professions education: a meta-analysis.* | *Front Med (Lausanne)* · [DOI](https://doi.org/10.3389/fmed.2026.1834636) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42221128/) |
+| **2026** | Kılınçel Ş, Bulut F, Göksel P, **Usta MB**, Kılınçel O. *Preliminary efficacy of pharmacological treatments on sluggish cognitive tempo (cognitive disengagement syndrome): a systematic review and meta-analysis.* | *Front Psychiatry* · [DOI](https://doi.org/10.3389/fpsyt.2026.1787612) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41908134/) |
+| **2026** | Gülşen H, Karabekiroğlu K, Yazgı EP, **Usta MB**, Dinçer TA. *Multiaxial evaluation of mother-child interaction in toddlers with feeding problems.* | *Infant Behav Dev* · [DOI](https://doi.org/10.1016/j.infbeh.2026.102179) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41671831/) |
 | **2026** | Karabekiroglu K, **Usta MB**, Kesim N, Şahin İ, Ayyıldız M. *Computerized analysis of face emotion recognition skills and facial behaviors in children with attention deficit hyperactivity disorder.* | *Neuropsychiatric Investigation* · [10.5152/neuropsychiatricinvest.2026.25054](https://doi.org/10.5152/neuropsychiatricinvest.2026.25054) |
-| **2025** | Aral A, Gerdan G, **Usta MB**, Aral AE. *From promise to practice: insights into ChatGPT-4o use in child and adolescent mental health from professionals.* | *Front Psychiatry* · [10.3389/fpsyt.2025.1668814](https://doi.org/10.3389/fpsyt.2025.1668814) |
-| **2023** | Dikeç G, Oban V, **Usta MB**. *Qualitative and artificial intelligence-based sentiment analysis of Turkish tweets related to schizophrenia.* | *Turk Psikiyatri Derg* · [10.5080/u26402](https://doi.org/10.5080/u26402) |
+| **2025** | Kökcü Karadağ Şİ, **Usta MB**, Karabekiroğlu K, Yıldıran A. *When Immunodeficiency Isn't the Whole Story: CTLA-4 Haploinsufficiency and Munchausen by Proxy Syndrome.* | *Klin Padiatr* · [DOI](https://doi.org/10.1055/a-2684-7920) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40983091/) |
+| **2025** | Aral A, Gerdan G, **Usta MB**, Aral AE. *From promise to practice: insights into ChatGPT-4o use in child and adolescent mental health from professionals.* | *Front Psychiatry* · [DOI](https://doi.org/10.3389/fpsyt.2025.1668814) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41080775/) |
 
 Full publication list: [miracbarisusta.com/yayinlar](https://miracbarisusta.com/yayinlar/) · [ORCID (0000-0002-1573-3165)](https://orcid.org/0000-0002-1573-3165) · [Google Scholar](https://scholar.google.com/citations?user=wby2lUwAAAAJ)
 

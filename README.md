@@ -42,7 +42,7 @@
     <td width="50%" valign="top">
       <strong>Asistanlık &amp; Uzmanlık Eğitimi</strong><br><br>
       · <a href="https://hypothermia15.github.io/crs-soru-bankasi/">ÇRS Soru Bankası</a> — 24 modül, 3.776 madde, SM-2<br>
-      · <a href="https://hypothermia15.github.io/crs-makale-kulubu/">ÇRS Makale Kulübü</a> — Haftalık yeni sayı, 5 boyutlu puanlama<br>
+      · <a href="https://hypothermia15.github.io/crs-makale-kulubu/">ÇRS Makale Kulübü</a> — Haftalık sayı, 5 boyutlu puan<br>
       · <a href="https://miracbarisusta.com/kendini-test-et/">Kendini Test Et</a> — 1.500 soruluk sınav pratiği<br>
       · <a href="https://hickam-dusturu.vercel.app/">Hickam’ın Düsturu</a> · <a href="https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/">Çocuk Psikiyatrisinin Sanatı</a>
     </td>

@@ -35,8 +35,8 @@
     <td width="50%" valign="top">
       <strong>Poliklinik &amp; Konsültasyon</strong><br><br>
       · <a href="https://miracbarisusta.com/psikofarmakoloji-rehberi/">Psikofarmakoloji Rehberi</a> — 71 ilaç, mg/kg ve CYP450<br>
-      · <a href="https://miracbarisusta.com/olcek-puanlama/">Ölçek Puanlama</a> — 51 ölçek, canlı profil ve rapor sepeti<br>
-      · <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">Çocuk İstismarı Bildirim Akışı</a> — TCK 280 / ÇİM &amp; duvar posteri<br>
+      · <a href="https://miracbarisusta.com/olcek-puanlama/">Ölçek Puanlama</a> — 51 ölçek ve rapor sepeti<br>
+      · <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">İstismar Bildirim Akışı</a> — TCK 280 / ÇİM &amp; poster<br>
       · <a href="https://miracbarisusta.com/ameliyat-sabahi/">Ameliyat Sabahı</a> · <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/">ÇRS YZ Prompt Rehberi</a>
     </td>
     <td width="50%" valign="top">
@@ -51,15 +51,15 @@
     <td width="50%" valign="top">
       <strong>Ders, Seminer &amp; Nörobilim</strong><br><br>
       · <a href="https://hypothermia15.github.io/neurarium/">neurarium</a> — 3B beyin anatomisi ve reseptör turları<br>
-      · <a href="https://miracbarisusta.com/ruhsal-gelisim-atlasi/">Ruhsal Gelişim Atlası</a> — 42 gelişim kuramı ve CDC basamakları<br>
+      · <a href="https://miracbarisusta.com/ruhsal-gelisim-atlasi/">Ruhsal Gelişim Atlası</a> — 42 kuram ve CDC ekseni<br>
       · <a href="https://miracbarisusta.com/dopamin-simulatoru/">Dopamin Simülatörü</a> · <a href="https://miracbarisusta.com/bipolar-manzarasi/">Bipolar Manzarası</a><br>
-      · <a href="https://hypothermia15.github.io/ocy-katmanlari/">Olumsuz &amp; Olumlu Çocukluk Yaşantıları</a> · <a href="https://miracbarisusta.com/davranisin-biyolojisi/">Davranışın Biyolojisi</a>
+      · <a href="https://hypothermia15.github.io/ocy-katmanlari/">Çocukluk Yaşantıları</a> · <a href="https://miracbarisusta.com/davranisin-biyolojisi/">Davranışın Biyolojisi</a>
     </td>
     <td width="50%" valign="top">
       <strong>Aile, Öğretmen &amp; Genç Okur</strong><br><br>
-      · <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/">OSB Erken Müdahale Atlası</a> — 13 model, kırmızı bayrak ve BEP<br>
-      · <a href="https://miracbarisusta.com/dehb-sonraki-adim/">DEHB’de Bir Sonraki Adım</a> — Günlük rutinler ve öğretmen kartı<br>
-      · <a href="https://hypothermia15.github.io/neurodiversity/">Nöroçeşitlilik Rehberi</a> — 8 profil ve Türkiye ÇÖZGER/RAM yolu<br>
+      · <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/">OSB Erken Müdahale Atlası</a> — 13 model ve BEP<br>
+      · <a href="https://miracbarisusta.com/dehb-sonraki-adim/">DEHB’de Bir Sonraki Adım</a> — Rutin ve öğretmen kartı<br>
+      · <a href="https://hypothermia15.github.io/neurodiversity/">Nöroçeşitlilik Rehberi</a> — 8 profil ve RAM/ÇÖZGER<br>
       · <a href="https://miracbarisusta.com/brain-rot-mu/">Brain Rot mu?</a> · <a href="https://miracbarisusta.com/kaygi-kurdu/">Kaygı Kurdu</a>
     </td>
   </tr>

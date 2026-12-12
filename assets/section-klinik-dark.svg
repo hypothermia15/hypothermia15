@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="Klinik Araçlar ve Karar Destek">
-  <rect x="0" y="10" width="3.5" height="30" rx="2" fill="#6EE7D2"/>
-  <text x="16" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#F2F7F6">Klinik Araçlar ve Karar Destek</text>
-  <text x="16" y="43" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#8FA5A0">Psikofarmakoloji, ölçek puanlama, çocuk koruma bildirimi, perioperatif konsültasyon ve KVKK uyumlu yapay zekâ</text>
-  <text x="1196" y="28" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#6EE7D2">5 araç</text>
-  <line x1="0" y1="53" x2="1200" y2="53" stroke="#243532" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Klinik Araçlar ve Karar Destek">
+  <rect x="0" y="9" width="3.5" height="34" rx="2" fill="#6EE7D2"/>
+  <text x="16" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#F4F9F8">Klinik Araçlar ve Karar Destek</text>
+  <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#B5C9C4">Psikofarmakoloji, ölçek puanlama, çocuk koruma bildirimi, perioperatif konsültasyon ve KVKK uyumlu yapay zekâ</text>
+  <text x="916" y="27" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#6EE7D2">5 araç</text>
+  <line x1="0" y1="55" x2="920" y2="55" stroke="#283A36" stroke-width="1"/>
 </svg>

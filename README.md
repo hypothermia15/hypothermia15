@@ -29,7 +29,7 @@
 
 > [!NOTE]
 > **Etkileşimli ÇRS Eğitim Rehberleri — 29 Ücretsiz Web Aracı**  
-> **11 Aralık 2026** itibarıyla güncellenen **29 etkileşimli rehberin tamamına** (28 çevrimdışı PWA · 28/28 GitHub Pro otomatik bütünlük CI · ortak **Ruhsal Gelişim Atlası** bilimsel okuma standardı) doğrudan aşağıdaki editoryal vitrin ve tablolardan ücretsiz, reklamsız ve üyeliksiz erişebilirsiniz.
+> **12 Aralık 2026** itibarıyla güncellenen **29 etkileşimli rehberin tamamına** (28 çevrimdışı PWA · 28/28 GitHub Pro otomatik bütünlük CI · ortak **Ruhsal Gelişim Atlası** bilimsel okuma standardı) doğrudan aşağıdaki editoryal vitrin ve tablolardan ücretsiz, reklamsız ve üyeliksiz erişebilirsiniz.
 
 #### ✨ Aralık 2026 Öne Çıkan Güncellemeler
 
@@ -51,9 +51,9 @@
       <a href="https://miracbarisusta.com/dehb-sonraki-adim/"><strong>DEHB →</strong></a> · <a href="https://miracbarisusta.com/dopamin-simulatoru/"><strong>Dopamin →</strong></a>
     </td>
     <td width="25%" valign="top">
-      <strong>📚 7 Rehberde Atlas Eki</strong><br>
-      <sub>28/28 GitHub Pro CI + 7 etkileşimli rehberde <strong>124 PubMed DOI</strong>, 3 tema, 21 vaka &amp; <code>/</code> arama</sub><br>
-      <a href="#modeller-ve-gorevler"><strong>İncele ↓</strong></a>
+      <strong>🩺 4 Amiral Gemisi + 7 Atlas Eki</strong><br>
+      <sub>OSB v4.5 (<strong>40 DOI</strong>), Prompt (<strong>34 DOI</strong>), Ölçek (<strong>32 DOI</strong>), Ameliyat (<strong>31 DOI</strong>) + 7 rehberde <strong>124 DOI</strong></sub><br>
+      <a href="#one-cikanlar"><strong>Vitrin ↓</strong></a>
     </td>
   </tr>
 </table>
@@ -139,17 +139,17 @@
         <img src="assets/thumbs/olcek-puanlama.jpg" alt="Ölçek Puanlama" width="100%">
       </a><br>
       <a href="https://miracbarisusta.com/olcek-puanlama/"><strong>Ölçek Puanlama</strong></a><br>
-      <sub><strong>51 Ölçek · 344 Çıktı · Excel Eşlenik</strong></sub><br>
-      <sub>GGA/SDQ çok boyutlu açılış, Türkçe geçerlik kesmeleriyle canlı çift satırlı SVG çubuk/radar profili, 7 hazır poliklinik paketi, önceki vizit Δ/% izlem karşılaştırması ve birleşik rapor sepeti.</sub><br>
+      <sub><strong>51 Ölçek · 344 Çıktı · 32 PubMed DOI · Excel Eşlenik</strong></sub><br>
+      <sub>GGA/SDQ çok boyutlu açılış, Türkçe geçerlik kesmeleriyle canlı çift satırlı SVG çubuk/radar profili, 7 hazır poliklinik paketi, önceki vizit Δ/% izlem karşılaştırması, birleşik rapor sepeti ve <strong>Ölçüme Dayalı Bakım (MBC) Kanıt Atlası</strong>.</sub><br>
       <a href="https://hypothermia15.github.io/olcek-puanlama/"><strong>Uygulamayı Aç →</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/">
         <img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" alt="OSB Erken Müdahale Atlası" width="100%">
       </a><br>
-      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v4.3</strong></a><br>
-      <sub><strong>13 Model · 17 Kırmızı Bayrak · BEP</strong></sub><br>
-      <sub>Hazır hasta profilli eşleştirme sihirbazı, ilk tanı görüşmesi iletişim rehberi, TEACCH/PECS stüdyosu ve ÇÖZGER/RAM yolu.</sub><br>
+      <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>OSB Erken Müdahale Atlası v4.5</strong></a><br>
+      <sub><strong>13 Model · 17 Kırmızı Bayrak · 46 Kaynak (40 DOI) · BEP</strong></sub><br>
+      <sub>Hazır hasta profilli eşleştirme sihirbazı, ilk tanı görüşmesi iletişim rehberi, TEACCH/PECS stüdyosu, 2024–2026 NDBI/ADİ/ADOS-2 HSROC/tükenmişlik/CAM kanıtları, <code>/</code> hızlı arama ve ÇÖZGER/RAM yolu.</sub><br>
       <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
   </tr>
@@ -159,8 +159,8 @@
         <img src="assets/thumbs/ameliyat-sabahi.jpg" alt="Ameliyat Sabahı" width="100%">
       </a><br>
       <a href="https://miracbarisusta.com/ameliyat-sabahi/"><strong>Ameliyat Sabahı</strong></a><br>
-      <sub><strong>39 Psikotrop · SPAQI 2022 · 10 Vaka</strong></sub><br>
-      <sub>Perioperatif 72 saat şeması, anestezi etkileşim tepsisi, 1 dk hızlı kritik tur ve hazır konsültasyon notu oluşturucu.</sub><br>
+      <sub><strong>39 Psikotrop · SPAQI 2022 · 6 ÇRS Kartı · 31 PubMed DOI</strong></sub><br>
+      <sub>Perioperatif 72 saat şeması, anestezi etkileşim tepsisi, 1 dk hızlı kritik tur, hazır konsültasyon notu oluşturucu ve pediatrik/nöroçeşitlilik perioperatif kanıt sekmesi.</sub><br>
       <a href="https://hypothermia15.github.io/ameliyat-sabahi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
     <td width="50%" valign="top">
@@ -168,8 +168,8 @@
         <img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" alt="ÇRS Yapay Zekâ Prompt Rehberi" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>ÇRS Yapay Zekâ Prompt Rehberi</strong></a><br>
-      <sub><strong>25 Bölüm · 149 XML Prompt · KVKK</strong></sub><br>
-      <sub>6 hızlı klinik/akademik görev rotası, kopyalarken otomatik T.C./okul/kurum maskeleyici, 3 katmanlı güvenlik çıpası ve 24 modül HITL köprüleri.</sub><br>
+      <sub><strong>25 Bölüm · 149 XML Prompt · 34 PubMed DOI · KVKK</strong></sub><br>
+      <sub>6 hızlı klinik/akademik görev rotası, kopyalarken otomatik T.C./okul/kurum maskeleyici, 3 katmanlı güvenlik çıpası, 2024–2026 klinik YZ kanıt kütüphanesi ve 24 modül HITL köprüleri.</sub><br>
       <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><strong>Uygulamayı Aç →</strong></a>
     </td>
   </tr>
@@ -262,10 +262,10 @@
 | Kapak | Rehber | Ne sunar? | Giriş | Kod |
 | :---: | :--- | :--- | :---: | :---: |
 | <a href="https://miracbarisusta.com/psikofarmakoloji-rehberi/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="96" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://miracbarisusta.com/psikofarmakoloji-rehberi/) | 71 psikiyatrik ilaç ve 8 depo form: **Klinik İlaç Seçici**, **pediatrik mg/kg ve mL/damla ölçek hesaplayıcı**, **5×t½ kararlı durum/arınma simülatörü**, **tarihli geçiş takvimi**, **CYP450 + polifarmasi yükü**, **EKG QTc / klozapin MNS hesaplayıcıları** ve **asistanlar için 35 çocuk-ergen köşe taşı çalışması (3 kademeli rota, 10 sn vizit özeti, karıştırılanlar, ezber kartları, PICO & 15 vaka sınavı)** | [Aç&nbsp;→](https://miracbarisusta.com/psikofarmakoloji-rehberi/) | [depo](https://github.com/hypothermia15/psikofarmarehber) |
-| <a href="https://miracbarisusta.com/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://miracbarisusta.com/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı: **7 hazır poliklinik ölçek paketi**, **önceki vizitle Δ / % izlem karşılaştırması + SVG gölge profili**, **⚡ boşlara min atama**, **birleşik poliklinik rapor sepeti** ve Excel çalışma kitabı | [Aç&nbsp;→](https://miracbarisusta.com/olcek-puanlama/) | özel |
+| <a href="https://miracbarisusta.com/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="96" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://miracbarisusta.com/olcek-puanlama/) | 51 ÇRS ölçeği (344 çıktı) için tarayıcıda ham puan hesaplayıcı: **7 hazır poliklinik ölçek paketi**, **önceki vizitle Δ / % izlem karşılaştırması + SVG gölge profili**, **⚡ boşlara min atama**, **birleşik poliklinik rapor sepeti**, **Ölçüme Dayalı Bakım (MBC) İlkeleri & 32 PubMed DOI** ve Excel çalışma kitabı | [Aç&nbsp;→](https://miracbarisusta.com/olcek-puanlama/) | özel |
 | <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><img src="assets/thumbs/cocuk-istismari-bildirim.jpg" width="96" alt="Çocuk İstismarı ve İhmali Bildirim Akışı"></a> | [**Çocuk İstismarı ve İhmali Bildirim Akışı v3.0**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | Türkiye’de hastane içi çocuk istismarı ve ihmali şüphesinde **senaryo (Dijital/OCSEA dâhil) ve rol filtreli 8 adımlı akış (TCK m. 280/279/226 · 5395 ÇKK · CMK m. 236 · 6284 · ÇİM)**, **9 alanlı Kırmızı Bayraklar &amp; Tıbbi Taklitçiler**, **42 PubMed DOI (27’si 2024–2026: AAP 2025 AHT, 2025 tek morluk, AI-CSAM, Barnahus/NICHD, TF-CBT/CFTSI &amp; OMÜ 2025 FII)**, `/` küresel arama, 4 boş şablon, 20 maddelik kontrol listesi, **A4/A3 duvar posteri ([PDF ↓](https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf))** &amp; çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | özel |
-| <a href="https://miracbarisusta.com/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://miracbarisusta.com/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://miracbarisusta.com/ameliyat-sabahi/) | özel |
-| <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, **6 hızlı görev rotası**, **kopyalarken otomatik KVKK maskeleyici (T.C./telefon/okul/kurum)** ve 24 modül HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | özel |
+| <a href="https://miracbarisusta.com/ameliyat-sabahi/"><img src="assets/thumbs/ameliyat-sabahi.jpg" width="96" alt="Ameliyat Sabahı"></a> | [**Ameliyat Sabahı**](https://miracbarisusta.com/ameliyat-sabahi/) | 39 psikotrop için perioperatif yönetim (SPAQI 2022): 72 saat şeması, **10 ÇRS/erişkin vaka**, **1 dk hızlı kritik tur & yanlış tekrarı**, **8 klinik şablon**, **6 ÇRS pediatrik/nöroçeşitlilik karar kartı & 31 PubMed DOI** ve konsültasyon notu oluşturucu | [Aç&nbsp;→](https://miracbarisusta.com/ameliyat-sabahi/) | özel |
+| <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/"><img src="assets/thumbs/crs-ai-prompt-rehberi.jpg" width="96" alt="ÇRS Yapay Zekâ Prompt Rehberi"></a> | [**ÇRS Yapay Zekâ Prompt Rehberi**](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | 25 bölümde 149 yapılandırılmış XML klinik prompt, **6 hızlı görev rotası**, **kopyalarken otomatik KVKK maskeleyici (T.C./telefon/okul/kurum)**, **2024–2026 Klinik YZ Kanıt Kütüphanesi (62 APA 7 kaynak · 34 PubMed DOI)** ve 24 modül HITL doğrulama köprüleri *(Doç. Dr. Tuba Mutluer ile)* | [Aç&nbsp;→](https://hypothermia15.github.io/crs-ai-prompt-rehberi/) | özel |
 
 <a id="asistan-egitimi"></a>
 
@@ -281,7 +281,7 @@
 | <a href="https://miracbarisusta.com/kendini-test-et/"><img src="assets/thumbs/kendini-test-et.jpg" width="96" alt="Kendini Test Et"></a> | [**Kendini Test Et**](https://miracbarisusta.com/kendini-test-et/) | 1.500 soruluk bilgi yarışı, **konu aramalı pratik**, **50/50 öğrenme ipucu**, yanlış tekrar defteri, **Anki (`.tsv`) dışa aktarım**, SVG yetkinlik radarı & çevrimdışı PWA | [Aç&nbsp;→](https://miracbarisusta.com/kendini-test-et/) | özel |
 | <a href="https://hickam-dusturu.vercel.app/"><img src="assets/thumbs/hickam-dusturu.jpg" width="96" alt="Hickam'ın Düsturu"></a> | [**Hickam’ın Düsturu**](https://hickam-dusturu.vercel.app/) | ÇRS günlük 7 soruluk oyun: doğru ama az akla gelen yanıt daha çok puan getirir (atı bilen 10, zebrayı bilen 100 puan) | [Aç&nbsp;↗](https://hickam-dusturu.vercel.app/) | özel |
 | <a href="https://miracbarisusta.com/ruhsal-gelisim-atlasi/"><img src="assets/thumbs/ruhsal-gelisim-atlasi.jpg" width="96" alt="Ruhsal Gelişim Atlası"></a> | [**Ruhsal Gelişim Atlası**](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 gelişim kuramı tek yaş ekseninde: **51 kuramcı portresi/gravürü**, CDC 2022 basamakları, Gray's Anatomy beyin olgunlaşması, 12 vaka, 132 çalışma & çevrimdışı PWA | [Aç&nbsp;→](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | özel |
-| <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" width="96" alt="OSB Erken Müdahale Atlası"></a> | [**OSB Erken Müdahale Atlası**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 13 erken müdahale modeli tek yaş ekseninde: 7 boyutlu kanıt ısı haritası, **hazır profilli klinik eşleştirme sihirbazı**, **ilk tanı görüşmesi iletişim rehberi**, 12 vaka, Türkiye RAM/BEP yolu & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | özel |
+| <a href="https://hypothermia15.github.io/osb-erken-mudahale-atlasi/"><img src="assets/thumbs/osb-erken-mudahale-atlasi.jpg" width="96" alt="OSB Erken Müdahale Atlası"></a> | [**OSB Erken Müdahale Atlası v4.5**](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | 13 erken müdahale modeli tek yaş ekseninde: 7 boyutlu kanıt ısı haritası, **hazır profilli klinik eşleştirme sihirbazı**, **ilk tanı görüşmesi iletişim rehberi**, 12 vaka, **46 doğrulanmış kaynak (40 PubMed/Crossref DOI · 2024–2026 NDBI/ADOS-2 HSROC/CAM)**, `/` arama, Türkiye RAM/BEP yolu & çevrimdışı PWA | [Aç&nbsp;→](https://hypothermia15.github.io/osb-erken-mudahale-atlasi/) | özel |
 | <a href="https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/"><img src="assets/thumbs/cocuk-psikiyatrisi-sanati.jpg" width="96" alt="Çocuk Psikiyatrisinin Sanatı"></a> | [**Çocuk Psikiyatrisinin Sanatı**](https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/) | Williams & Hill kitabına 22 oturumluk etkileşimli okuma rehberi, dallanan vaka simülasyonları, 4P Formülasyon Atölyesi ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/) | özel |
 | <a href="https://miracbarisusta.com/psikodinamik-okuma-rehberi/"><img src="assets/thumbs/psikodinamik-okuma-rehberi.jpg" width="96" alt="Psikodinamik Psikiyatri Okuma Rehberi"></a> | [**Psikodinamik Psikiyatri Okuma Rehberi**](https://miracbarisusta.com/psikodinamik-okuma-rehberi/) | Gabbard (5. baskı) kitabına ÇRS gözüyle 15 bölümlük okuma rehberi, 17 kuramcı, Vaillant 4 Düzey Savunma Haritası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://miracbarisusta.com/psikodinamik-okuma-rehberi/) | özel |
 | <a href="https://miracbarisusta.com/davranisin-biyolojisi/"><img src="assets/thumbs/davranisin-biyolojisi.jpg" width="96" alt="Davranışın Biyolojisi"></a> | [**Davranışın Biyolojisi**](https://miracbarisusta.com/davranisin-biyolojisi/) | Sapolsky’nin Stanford dersleri ÇRS gözüyle: 11 oturum, 29 şekil, 5 simülasyon, 7 Zaman Ölçeği halkası ve **kişisel çalışma notları (`.md`)** | [Aç&nbsp;→](https://miracbarisusta.com/davranisin-biyolojisi/) | özel |

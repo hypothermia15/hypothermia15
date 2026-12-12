@@ -20,9 +20,9 @@
     <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#0B4F4A">1 · Klinik Karar Destek (5)</text>
     <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#4D6B66">Poliklinik · Acil · Konsültasyon · Çocuk Koruma</text>
     <line x1="16" y1="53" x2="410" y2="53" stroke="#E4EEEB" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Psikofarmakoloji v54 (71 ilaç, 35 RKÇ) &amp; Ölçek (51)</text>
+    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Psikofarmakoloji v54 (71 ilaç, 35 RKÇ) &amp; Ölçek (51 · 32 DOI)</text>
     <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Çocuk İstismarı Bildirim v3.0 (42 DOI · OCSEA · Poster)</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Ameliyat Sabahı (39 ilaç) &amp; ÇRS YZ Prompt (149 XML)</text>
+    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#1B3632">• Ameliyat Sabahı (31 DOI) &amp; ÇRS YZ Prompt (149 XML · 34 DOI)</text>
   </g>
 
   <g transform="translate(468, 58)">
@@ -33,7 +33,7 @@
     <line x1="16" y1="53" x2="410" y2="53" stroke="#E4ECF4" stroke-width="1"/>
     <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• ÇRS Soru Bankası v7.3 (24 modül, 3.776 madde)</text>
     <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Kendini Test Et (1.500 soru) &amp; Hickam’ın Düsturu</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Ruhsal Gelişim (51 portre), OSB v4.3 &amp; 3 Kitap/Ders</text>
+    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#1B3632">• Ruhsal Gelişim (51 portre), OSB v4.5 (40 DOI) &amp; 3 Kitap</text>
   </g>
 
   <!-- Row 2: Pillar 3 & Pillar 4 -->

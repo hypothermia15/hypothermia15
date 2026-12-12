@@ -1,78 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Doç. Dr. Miraç Barış Usta — Çocuk ve Ergen Ruh Sağlığı Dijital Eğitim ve Klinik Karar Destek Ekosistemi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 224" width="1200" height="224" role="img" aria-label="Doç. Dr. Miraç Barış Usta — Çocuk ve Ergen Ruh Sağlığı Dijital Kütüphanesi">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FCF9F2"/>
-      <stop offset="55%" stop-color="#F7F4EC"/>
-      <stop offset="100%" stop-color="#EEF5F2"/>
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="100%" stop-color="#F5F7F5"/>
     </linearGradient>
-    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B4F4A"/>
-      <stop offset="52%" stop-color="#C27828"/>
-      <stop offset="100%" stop-color="#2B6CB0"/>
-    </linearGradient>
-    <g id="leaf">
-      <path d="M0,0 C9,-10 25,-10 35,0 C25,10 9,10 0,0 Z" fill="#7D9B82" fill-opacity="0.34" stroke="#0B4F4A" stroke-width="1.2"/>
-    </g>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#bg)" stroke="#D4E0DA" stroke-width="2"/>
-  <rect x="10" y="10" width="1180" height="300" rx="15" fill="none" stroke="#E4DECFE0" stroke-width="1"/>
-  <path d="M22 2 H1178 A20 20 0 0 1 1198 22 V26 H2 V22 A20 20 0 0 1 22 2 Z" fill="url(#topBar)" opacity="0.92"/>
-  <rect x="2" y="8" width="1196" height="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="222" rx="16" fill="url(#bg)" stroke="#E3E8E5" stroke-width="1.2"/>
 
-  <!-- Botanical-neural editorial emblem on top right -->
-  <g transform="translate(880, 12)" opacity="0.32">
-    <circle cx="195" cy="96" r="108" fill="none" stroke="#0B4F4A" stroke-width="1.3" stroke-dasharray="5 6"/>
-    <circle cx="195" cy="96" r="72" fill="none" stroke="#C27828" stroke-width="1.2"/>
-    <path d="M52 156 C105 78, 175 52, 286 44" fill="none" stroke="#C27828" stroke-width="2.2"/>
-    <path d="M74 176 C132 122, 198 104, 294 98" fill="none" stroke="#0B4F4A" stroke-width="2"/>
-    <path d="M98 48 L158 88 L230 62 L276 116 L192 146 L124 134 Z" fill="none" stroke="#0B4F4A" stroke-width="1.3"/>
-    <use href="#leaf" transform="translate(238,24) rotate(22)"/>
-    <use href="#leaf" transform="translate(264,46) rotate(48)"/>
-    <use href="#leaf" transform="translate(274,78) rotate(74)"/>
-    <circle cx="98" cy="48" r="5.5" fill="#0B4F4A"/>
-    <circle cx="158" cy="88" r="7" fill="#C27828"/>
-    <circle cx="230" cy="62" r="6" fill="#2B6CB0"/>
-    <circle cx="276" cy="116" r="5.5" fill="#0B4F4A"/>
-    <circle cx="192" cy="146" r="6.5" fill="#C27828"/>
-    <circle cx="124" cy="134" r="5" fill="#2B6CB0"/>
+  <!-- Subtle minimal editorial emblem on right -->
+  <g transform="translate(955, 22)" opacity="0.22">
+    <circle cx="110" cy="78" r="68" fill="none" stroke="#174D3D" stroke-width="1.1"/>
+    <circle cx="110" cy="78" r="42" fill="none" stroke="#8C5A2B" stroke-width="1" stroke-dasharray="3 5"/>
+    <path d="M26 112 C68 62, 126 46, 186 42" fill="none" stroke="#174D3D" stroke-width="1.4"/>
+    <path d="M44 128 C88 94, 134 86, 192 84" fill="none" stroke="#8C5A2B" stroke-width="1.2"/>
+    <circle cx="68" cy="76" r="3.5" fill="#174D3D"/>
+    <circle cx="118" cy="54" r="4" fill="#8C5A2B"/>
+    <circle cx="158" cy="86" r="3.5" fill="#174D3D"/>
   </g>
 
-  <rect x="42" y="32" width="628" height="30" rx="15" fill="#E3F0EC" stroke="#B7D4CD" stroke-width="1.2"/>
-  <circle cx="60" cy="47" r="4.5" fill="#0B4F4A"/>
-  <text x="74" y="52" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.7" fill="#0B4F4A">ONDOKUZ MAYIS ÜNİVERSİTESİ TIP FAKÜLTESİ · ÇOCUK VE ERGEN PSİKİYATRİSİ</text>
+  <text x="48" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#174D3D">ONDOKUZ MAYIS ÜNİVERSİTESİ TIP FAKÜLTESİ · ÇOCUK VE ERGEN PSİKİYATRİSİ</text>
 
-  <rect x="976" y="32" width="182" height="30" rx="15" fill="#FBF6EA" stroke="#DFC9A3" stroke-width="1.2"/>
-  <circle cx="995" cy="47" r="4" fill="#C27828"/>
-  <text x="1008" y="51.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A4B13">Güncel · 12 Aralık 2026</text>
+  <text x="48" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#142220">Doç. Dr. Miraç Barış Usta</text>
 
-  <text x="42" y="110" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#0F2926">Doç. Dr. Miraç Barış Usta</text>
-  <text x="42" y="144" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#35524E">Klinik Karar Destek Araçları · Asistan Eğitim Ekosistemi · Nörogelişimsel Yapay Zekâ</text>
-  <text x="42" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15.5" fill="#56736E">Hekimler, ÇRS asistanları, tıp öğrencileri ve aileler için açık erişimli, kanıta dayalı etkileşimli dijital kütüphane</text>
+  <text x="48" y="136" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#465A56">Hekimler, asistanlar ve aileler için açık erişimli, kanıta dayalı klinik karar destek ve eğitim kütüphanesi.</text>
 
-  <g transform="translate(42, 198)">
-    <rect x="0" y="0" width="266" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
-    <rect x="0" y="0" width="266" height="4" rx="2" fill="#0B4F4A"/>
-    <text x="20" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#0B4F4A">30 Web Aracı</text>
-    <text x="20" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">Ücretsiz &amp; Üyeliksiz Erişim</text>
-    <text x="20" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">29 çevrimdışı PWA · 29/29 GitHub Pro CI</text>
+  <line x1="48" y1="164" x2="1152" y2="164" stroke="#E5EAE7" stroke-width="1"/>
 
-    <rect x="283" y="0" width="266" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
-    <rect x="283" y="0" width="266" height="4" rx="2" fill="#2B6CB0"/>
-    <text x="303" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#0B4F4A">5.276+ Madde</text>
-    <text x="303" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">DOI / PMID / Mevzuat Kaynaklı</text>
-    <text x="303" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">3.776 ÇRS Pano (v7.3) + 1.500 Test</text>
-
-    <rect x="566" y="0" width="266" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
-    <rect x="566" y="0" width="266" height="4" rx="2" fill="#C27828"/>
-    <text x="586" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0B4F4A">71 İlaç · 42 DOI</text>
-    <text x="586" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">51 Ölçek · 39 Preop · 35 RKÇ</text>
-    <text x="586" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">Psikofarma v54 · İstismar v3.0 · Atlas Eki</text>
-
-    <rect x="849" y="0" width="267" height="94" rx="14" fill="#FFFFFF" stroke="#D5E3DF" stroke-width="1.5"/>
-    <rect x="849" y="0" width="267" height="4" rx="2" fill="#0F6B5E"/>
-    <text x="867" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="26.5" font-weight="700" fill="#0B4F4A">%100 İstemci İçi</text>
-    <text x="867" y="61" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#183632">KVKK &amp; Hasta Gizliliği Dostu</text>
-    <text x="867" y="81" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#58736E">Sıfır hasta verisi · Ortak Atlas standardı</text>
-  </g>
+  <text x="48" y="194" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#687C78"><tspan font-weight="600" fill="#174D3D">30 ücretsiz web aracı</tspan>   ·   29 çevrimdışı PWA   ·   %100 tarayıcı içi &amp; KVKK uyumlu   ·   PubMed / Crossref DOI kaynaklı</text>
+  <text x="1152" y="194" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#7D8E8A">Aralık 2026</text>
 </svg>

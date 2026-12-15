@@ -13,7 +13,9 @@ Kullanim:  python3 doi_kontrol.py [depo_koku]
   bilerek haric tutulacak DOI'leri listeler.
 """
 import concurrent.futures as cf
+import csv
 import html
+import io
 import json
 import pathlib
 import re
@@ -26,10 +28,9 @@ import urllib.request
 
 UZANTILAR = {'.html', '.htm', '.js', '.mjs', '.cjs', '.ts', '.mts', '.tsx', '.jsx',
              '.json', '.md', '.cff', '.txt', '.yml', '.yaml', '.csv', '.bib', '.xml', '.svg'}
-# Onek ile sonek arasinda "/" yerine JSON kacisi (ters bolu + "/") ya da URL kodu
-# ("%2F") bulunabilir; bunlar da aday sayilir ve temizle() icinde cozulur.
-ADAY = re.compile(r'(?:(?<![A-Za-z0-9.])|(?<=%2[Ff]))10\.\d{4,9}(?:/|\\/|%2[Ff])[^\s"\'\`|]+')
-BITISIK = re.compile(r'(?<=[,;])(?=10\.\d{4,9}/)')  # "10.x/a,10.y/b" -> iki ayri aday
+AYIRAC = r'(?:/|\\/|%2[Ff]|\\u002[fF])'
+ADAY = re.compile(r'(?:(?<![A-Za-z0-9.])|(?<=%2[Ff]))10\.\d{4,9}' + AYIRAC + r'[^\s"\'\`|]+')
+BITISIK = re.compile(r'(?<=[,;])(?=10\.\d{4,9}' + AYIRAC + ')')
 JS_U = re.compile(r'\\u([0-9a-fA-F]{4})')  # JS/JSON unicode kacisi
 # DOI icinde beklenmeyen karakterler: bosluk/denetim, ASCII disi (tipografik tirnak,
 # uzun tire, NBSP, sifir genislikli bosluk...), tirnaklar, dikey cizgi, ters bolu.
@@ -38,7 +39,7 @@ SICI = re.compile(r'<[^<>\s]*::[^<>\s]*>')  # ornek: <167::AID-CNE1>3.0.CO;2-Z
 BELIRSIZ_ESIK = 0.10  # dogrulanamayan DOI orani bunu asarsa cikis kodu 2
 
 
-def temizle(d):
+def temizle(d, alanin_tamami=False):
     d = html.unescape(d)
     if '%' in d:
         d = urllib.parse.unquote(d)
@@ -80,7 +81,8 @@ def temizle(d):
         for a, k in (('[', ']'), ('{', '}')):
             while d.endswith(k) and d.count(k) > d.count(a):
                 d = d[:-1]
-        d = d.rstrip('.,;:!?*_~-=/')
+        if not alanin_tamami:
+            d = d.rstrip('.,;:!?*_~-=/')
     return d
 
 
@@ -97,12 +99,63 @@ def dosyalar(kok):
             yield a, p
 
 
-def adaylar(metin):
+def adaylar(metin, yapilandirilmis=False):
     """Metindeki temizlenmis DOI adaylarini verir."""
-    for m in ADAY.finditer(BITISIK.sub(' ', metin)):
-        d = temizle(m.group(0))
-        if '/' in d and len(d.split('/', 1)[1]) >= 2:
+    metin = BITISIK.sub(' ', metin)
+    for m in ADAY.finditer(metin):
+        onek = metin[:m.start()].strip().lower()
+        tam = (yapilandirilmis and not metin[m.end():].strip()
+               and onek in ('', 'https://doi.org/', 'http://doi.org/',
+                            'https://dx.doi.org/', 'http://dx.doi.org/', 'doi:'))
+        d = temizle(m.group(0), tam)
+        if '/' in d and d.split('/', 1)[1]:
             yield d
+
+
+def bib_degerleri(metin):
+    """BibTeX alan degerlerini ic ice suslu parantezleri koruyarak verir."""
+    alan = re.compile(r'\b[\w:-]+\s*=')
+    konum = 0
+    while m := alan.search(metin, konum):
+        konum = m.end()
+        parcalar = []
+        while True:
+            while konum < len(metin) and metin[konum].isspace():
+                konum += 1
+            if konum >= len(metin):
+                break
+            bas = konum
+            if metin[konum] in '{"':
+                acilis = metin[konum]
+                konum += 1
+                bas = konum
+                derinlik = 1 if acilis == '{' else 0
+                while konum < len(metin):
+                    c = metin[konum]
+                    if c == '\\' and konum + 1 < len(metin):
+                        konum += 2
+                        continue
+                    if c == '{':
+                        derinlik += 1
+                    elif c == '}':
+                        derinlik -= 1
+                        if acilis == '{' and derinlik == 0:
+                            break
+                    elif c == '"' and acilis == '"' and derinlik == 0:
+                        break
+                    konum += 1
+                parcalar.append(metin[bas:konum])
+                konum += konum < len(metin)
+            else:
+                while konum < len(metin) and metin[konum] not in ',}#\r\n':
+                    konum += 1
+                parcalar.append(metin[bas:konum].strip())
+            while konum < len(metin) and metin[konum].isspace():
+                konum += 1
+            if konum >= len(metin) or metin[konum] != '#':
+                break
+            konum += 1
+        yield ''.join(parcalar)
 
 
 def topla(kok):
@@ -112,8 +165,15 @@ def topla(kok):
             metin = p.read_text(encoding='utf-8', errors='ignore')
         except OSError:
             continue
-        for d in adaylar(metin):
-            bulunan.setdefault(d.lower(), (d, set()))[1].add(ad)
+        if p.suffix.lower() == '.csv':
+            metinler = (hucre for satir in csv.reader(io.StringIO(metin, newline='')) for hucre in satir)
+        elif p.suffix.lower() == '.bib':
+            metinler = bib_degerleri(metin)
+        else:
+            metinler = (metin,)
+        for parca in metinler:
+            for d in adaylar(parca, p.suffix.lower() in ('.csv', '.bib')):
+                bulunan.setdefault(d.lower(), (d, set()))[1].add(ad)
     return bulunan
 
 

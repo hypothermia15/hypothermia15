@@ -76,7 +76,7 @@
         <img src="assets/thumbs/crs-makale-kulubu.jpg" alt="ÇRS Makale Kulübü" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/crs-makale-kulubu/"><strong>ÇRS Makale Kulübü</strong></a><br>
-      <sub>9 sayı · 27 makale · 5 boyutlu (/25) liderlik listesi, beşgen radar ve haftalık yeni sayı.</sub>
+      <sub>12 sayı · 36 makale · 5 boyutlu (/25) liderlik listesi, İngilizce başlık &amp; DOI, 5 levha ve haftalık sayı.</sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">
@@ -169,7 +169,7 @@
 | Kapak | Rehber | Özet | Kod |
 | :---: | :--- | :--- | :---: |
 | <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><img src="assets/thumbs/crs-soru-bankasi.jpg" width="84" alt="ÇRS Soru Bankası"></a> | [**ÇRS Soru Bankası &amp; Aralıklı Tekrar**](https://hypothermia15.github.io/crs-soru-bankasi/) | 24 modülde 3.776 DOI/PMID kaynaklı maddeyle SM-2 aralıklı tekrar, uzmanlık denemesi ve Anki (`.tsv`) aktarımı. | özel |
-| <a href="https://hypothermia15.github.io/crs-makale-kulubu/"><img src="assets/thumbs/crs-makale-kulubu.jpg" width="84" alt="ÇRS Makale Kulübü"></a> | [**ÇRS Makale Kulübü**](https://hypothermia15.github.io/crs-makale-kulubu/) | Haftalık güncellenen 9 sayıda 27 makale (28 DOI): 5 boyutlu (`/25`) liderlik listesi, beşgen radar, PICO ve seminer kâğıdı. | özel |
+| <a href="https://hypothermia15.github.io/crs-makale-kulubu/"><img src="assets/thumbs/crs-makale-kulubu.jpg" width="84" alt="ÇRS Makale Kulübü"></a> | [**ÇRS Makale Kulübü**](https://hypothermia15.github.io/crs-makale-kulubu/) | Haftalık güncellenen 12 sayıda 36 makale (37 DOI): 5 boyutlu (`/25`) liderlik listesi, özgün İngilizce başlık &amp; tıklanabilir DOI, 5 editoryal kapak levhası, PICO ve seminer kâğıdı. | özel |
 | <a href="https://miracbarisusta.com/kendini-test-et/"><img src="assets/thumbs/kendini-test-et.jpg" width="84" alt="Kendini Test Et"></a> | [**Kendini Test Et**](https://miracbarisusta.com/kendini-test-et/) | 1.500 soruluk ÇRS bilgi yarışı, konu aramalı pratik, yanlış tekrar defteri, yetkinlik radarı ve Anki dışa aktarımı. | özel |
 | <a href="https://hickam-dusturu.vercel.app/"><img src="assets/thumbs/hickam-dusturu.jpg" width="84" alt="Hickam'ın Düsturu"></a> | [**Hickam’ın Düsturu**](https://hickam-dusturu.vercel.app/) | Günlük 7 soruluk nadir ayırıcı tanı oyunu: doğru ama az akla gelen yanıtlar daha yüksek puan kazandırır. | özel |
 | <a href="https://miracbarisusta.com/ruhsal-gelisim-atlasi/"><img src="assets/thumbs/ruhsal-gelisim-atlasi.jpg" width="84" alt="Ruhsal Gelişim Atlası"></a> | [**Ruhsal Gelişim Atlası**](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 gelişim kuramı tek yaş ekseninde: 51 kuramcı portresi, CDC 2022 basamakları, beyin olgunlaşması ve 12 vaka. | özel |

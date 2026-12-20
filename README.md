@@ -9,7 +9,7 @@
     <a href="#one-cikanlar"><strong>Öne Çıkanlar</strong></a> &nbsp;·&nbsp;
     <a href="#klinik-araclar">Klinik (5)</a> &nbsp;·&nbsp;
     <a href="#asistan-egitimi">Asistan Eğitimi (9)</a> &nbsp;·&nbsp;
-    <a href="#modeller-ve-gorevler">Modeller (9)</a> &nbsp;·&nbsp;
+    <a href="#modeller-ve-gorevler">Modeller (10)</a> &nbsp;·&nbsp;
     <a href="#aileler-icin">Aile &amp; Gençlik (7)</a> &nbsp;·&nbsp;
     <a href="#research">Research &amp; Bio</a>
   </p>
@@ -52,7 +52,7 @@
       <strong>Ders, Seminer &amp; Nörobilim</strong><br><br>
       · <a href="https://hypothermia15.github.io/neurarium/">neurarium</a> — 3B beyin anatomisi ve reseptör turları<br>
       · <a href="https://miracbarisusta.com/ruhsal-gelisim-atlasi/">Ruhsal Gelişim Atlası</a> — 42 kuram ve CDC ekseni<br>
-      · <a href="https://miracbarisusta.com/dopamin-simulatoru/">Dopamin Simülatörü</a> · <a href="https://miracbarisusta.com/bipolar-manzarasi/">Bipolar Manzarası</a><br>
+      · <a href="https://miracbarisusta.com/karar-algoritmalari/">Karar Algoritmaları</a> · <a href="https://miracbarisusta.com/dopamin-simulatoru/">Dopamin</a> · <a href="https://miracbarisusta.com/bipolar-manzarasi/">Bipolar</a><br>
       · <a href="https://hypothermia15.github.io/ocy-katmanlari/">Çocukluk Yaşantıları</a> · <a href="https://miracbarisusta.com/davranisin-biyolojisi/">Davranışın Biyolojisi</a>
     </td>
     <td width="50%" valign="top">
@@ -191,6 +191,7 @@
 | Kapak | Rehber | Özet | Kod |
 | :---: | :--- | :--- | :---: |
 | <a href="https://hypothermia15.github.io/neurarium/"><img src="assets/thumbs/neurarium.jpg" width="84" alt="neurarium"></a> | [**neurarium**](https://hypothermia15.github.io/neurarium/) | Türkçe ÇRS eğitim turlarıyla 3B beyin anatomisi, devreler, reseptörler ve psikofarmakoloji haritası. | [depo](https://github.com/hypothermia15/neurarium) |
+| <a href="https://miracbarisusta.com/karar-algoritmalari/"><img src="assets/thumbs/karar-algoritmalari.jpg" width="84" alt="Karar Algoritmaları"></a> | [**Karar Algoritmaları**](https://miracbarisusta.com/karar-algoritmalari/) | Belirsizlik ve zaman kısıtı için 9 karar algoritması (En Uygun Durma, Bayes, Çok Kollu Haydut, Kelly), hesaplayıcılar, Karar Pusulası ve 18 vaka sorusu (TR/EN). | [depo](https://github.com/hypothermia15/karar-algoritmalari) |
 | <a href="https://miracbarisusta.com/dehb-katmanlari/"><img src="assets/thumbs/dehb-katmanlari.jpg" width="84" alt="DEHB'nin Katmanları"></a> | [**DEHB’nin Katmanları**](https://miracbarisusta.com/dehb-katmanlari/) | Genden davranışa 4 katmanda DEHB (24 DOI): istatistiksel örtüşme grafikleri, efsane/kanıt kartları ve 20 faktörlü olasılık oyunu. | özel |
 | <a href="https://hypothermia15.github.io/ocy-katmanlari/"><img src="assets/thumbs/ocy-katmanlari.jpg" width="84" alt="Olumsuz ve Olumlu Çocukluk Yaşantılarının Katmanları"></a> | [**Olumsuz ve Olumlu Çocukluk Yaşantıları**](https://hypothermia15.github.io/ocy-katmanlari/) | Etkileşimli olay seçici, olumlu yaşantı aOR tabloları, HPA/inflamasyon nörobiyolojisi ve TF-CBT/EMDR matrisi (24 DOI). | özel |
 | <a href="https://miracbarisusta.com/bipolar-manzarasi/"><img src="assets/thumbs/bipolar-manzarasi.jpg" width="84" alt="Bipolar Duygudurum Manzarası"></a> | [**Bipolar Duygudurum Manzarası**](https://miracbarisusta.com/bipolar-manzarasi/) | 25 ilaç, madde ve tetikleyiciyle şekillenen dinamik enerji manzarası, 4 klinik senaryo ve ÇRS Bipolar/YDDDB modülü. | [depo](https://github.com/hypothermia15/bipolar) |
@@ -241,7 +242,7 @@
   <img src="assets/section-research-light.svg" alt="Research Focus and Selected Publications" width="100%">
 </picture>
 
-I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz Mayıs University Faculty of Medicine** (Samsun, Türkiye), focusing on computational phenotyping in neurodevelopmental disorders, AI-supported medical education, and open-access, privacy-preserving clinical tools (**30 client-side Turkish web applications**, 29 offline PWAs).
+I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz Mayıs University Faculty of Medicine** (Samsun, Türkiye), focusing on computational phenotyping in neurodevelopmental disorders, AI-supported medical education, and open-access, privacy-preserving clinical tools (**31 client-side web applications**, 29 offline PWAs).
 
 <table>
   <tr>

@@ -76,7 +76,7 @@
         <img src="assets/thumbs/crs-makale-kulubu.jpg" alt="ÇRS Makale Kulübü" width="100%">
       </a><br>
       <a href="https://hypothermia15.github.io/crs-makale-kulubu/"><strong>ÇRS Makale Kulübü</strong></a><br>
-      <sub>12 sayı · 36 makale · 5 boyutlu (/25) liderlik listesi, İngilizce başlık &amp; DOI, 5 levha ve haftalık sayı.</sub>
+      <sub>13 sayı · 39 makale · 5 boyutlu (/25) liderlik listesi, İngilizce başlık &amp; DOI, 5 levha ve haftalık sayı.</sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">
@@ -169,7 +169,7 @@
 | Kapak | Rehber | Özet | Kod |
 | :---: | :--- | :--- | :---: |
 | <a href="https://hypothermia15.github.io/crs-soru-bankasi/"><img src="assets/thumbs/crs-soru-bankasi.jpg" width="84" alt="ÇRS Soru Bankası"></a> | [**ÇRS Soru Bankası &amp; Aralıklı Tekrar**](https://hypothermia15.github.io/crs-soru-bankasi/) | 24 modülde 3.776 DOI/PMID kaynaklı maddeyle SM-2 aralıklı tekrar, uzmanlık denemesi ve Anki (`.tsv`) aktarımı. | özel |
-| <a href="https://hypothermia15.github.io/crs-makale-kulubu/"><img src="assets/thumbs/crs-makale-kulubu.jpg" width="84" alt="ÇRS Makale Kulübü"></a> | [**ÇRS Makale Kulübü**](https://hypothermia15.github.io/crs-makale-kulubu/) | Haftalık güncellenen 12 sayıda 36 makale (37 DOI): 5 boyutlu (`/25`) liderlik listesi, özgün İngilizce başlık &amp; tıklanabilir DOI, 5 editoryal kapak levhası, PICO ve seminer kâğıdı. | özel |
+| <a href="https://hypothermia15.github.io/crs-makale-kulubu/"><img src="assets/thumbs/crs-makale-kulubu.jpg" width="84" alt="ÇRS Makale Kulübü"></a> | [**ÇRS Makale Kulübü**](https://hypothermia15.github.io/crs-makale-kulubu/) | Haftalık güncellenen 13 sayıda 39 makale (40 DOI): 5 boyutlu (`/25`) liderlik listesi, özgün İngilizce başlık &amp; tıklanabilir DOI, 5 editoryal kapak levhası, PICO ve seminer kâğıdı. | özel |
 | <a href="https://miracbarisusta.com/kendini-test-et/"><img src="assets/thumbs/kendini-test-et.jpg" width="84" alt="Kendini Test Et"></a> | [**Kendini Test Et**](https://miracbarisusta.com/kendini-test-et/) | 1.500 soruluk ÇRS bilgi yarışı, konu aramalı pratik, yanlış tekrar defteri, yetkinlik radarı ve Anki dışa aktarımı. | özel |
 | <a href="https://hickam-dusturu.vercel.app/"><img src="assets/thumbs/hickam-dusturu.jpg" width="84" alt="Hickam'ın Düsturu"></a> | [**Hickam’ın Düsturu**](https://hickam-dusturu.vercel.app/) | Günlük 7 soruluk nadir ayırıcı tanı oyunu: doğru ama az akla gelen yanıtlar daha yüksek puan kazandırır. | özel |
 | <a href="https://miracbarisusta.com/ruhsal-gelisim-atlasi/"><img src="assets/thumbs/ruhsal-gelisim-atlasi.jpg" width="84" alt="Ruhsal Gelişim Atlası"></a> | [**Ruhsal Gelişim Atlası**](https://miracbarisusta.com/ruhsal-gelisim-atlasi/) | 42 gelişim kuramı tek yaş ekseninde: 51 kuramcı portresi, CDC 2022 basamakları, beyin olgunlaşması ve 12 vaka. | özel |
@@ -191,7 +191,7 @@
 | Kapak | Rehber | Özet | Kod |
 | :---: | :--- | :--- | :---: |
 | <a href="https://hypothermia15.github.io/neurarium/"><img src="assets/thumbs/neurarium.jpg" width="84" alt="neurarium"></a> | [**neurarium**](https://hypothermia15.github.io/neurarium/) | Türkçe ÇRS eğitim turlarıyla 3B beyin anatomisi, devreler, reseptörler ve psikofarmakoloji haritası. | [depo](https://github.com/hypothermia15/neurarium) |
-| <a href="https://miracbarisusta.com/karar-algoritmalari/"><img src="assets/thumbs/karar-algoritmalari.jpg" width="84" alt="Karar Algoritmaları"></a> | [**Karar Algoritmaları**](https://miracbarisusta.com/karar-algoritmalari/) | Belirsizlik ve zaman kısıtı için 9 karar algoritması (En Uygun Durma, Bayes, Çok Kollu Haydut, Kelly), hesaplayıcılar, Karar Pusulası ve 18 vaka sorusu (TR/EN). | [depo](https://github.com/hypothermia15/karar-algoritmalari) |
+| <a href="https://miracbarisusta.com/karar-algoritmalari/"><img src="assets/thumbs/karar-algoritmalari.jpg" width="84" alt="Karar Algoritmaları"></a> | [**Karar Algoritmaları**](https://miracbarisusta.com/karar-algoritmalari/) | Belirsizlik ve zaman kısıtı için 9 karar algoritması (En Uygun Durma, Bayes, Çok Kollu Haydut, Kelly), Karar Pusulası, 18 vaka sorusu, 3 okuma teması ve çevrimdışı PWA (TR/EN). | [depo](https://github.com/hypothermia15/karar-algoritmalari) |
 | <a href="https://miracbarisusta.com/dehb-katmanlari/"><img src="assets/thumbs/dehb-katmanlari.jpg" width="84" alt="DEHB'nin Katmanları"></a> | [**DEHB’nin Katmanları**](https://miracbarisusta.com/dehb-katmanlari/) | Genden davranışa 4 katmanda DEHB (24 DOI): istatistiksel örtüşme grafikleri, efsane/kanıt kartları ve 20 faktörlü olasılık oyunu. | özel |
 | <a href="https://hypothermia15.github.io/ocy-katmanlari/"><img src="assets/thumbs/ocy-katmanlari.jpg" width="84" alt="Olumsuz ve Olumlu Çocukluk Yaşantılarının Katmanları"></a> | [**Olumsuz ve Olumlu Çocukluk Yaşantıları**](https://hypothermia15.github.io/ocy-katmanlari/) | Etkileşimli olay seçici, olumlu yaşantı aOR tabloları, HPA/inflamasyon nörobiyolojisi ve TF-CBT/EMDR matrisi (24 DOI). | özel |
 | <a href="https://miracbarisusta.com/bipolar-manzarasi/"><img src="assets/thumbs/bipolar-manzarasi.jpg" width="84" alt="Bipolar Duygudurum Manzarası"></a> | [**Bipolar Duygudurum Manzarası**](https://miracbarisusta.com/bipolar-manzarasi/) | 25 ilaç, madde ve tetikleyiciyle şekillenen dinamik enerji manzarası, 4 klinik senaryo ve ÇRS Bipolar/YDDDB modülü. | [depo](https://github.com/hypothermia15/bipolar) |
@@ -226,7 +226,7 @@
 <br>
 
 - **Veri Kaydetmeme &amp; KVKK:** Tüm araçlar %100 tarayıcı içinde çalışır; klinik girdi araçları hasta yanıtlarını tarayıcı depolamasına da kaydetmez ve hiçbir sunucuya veri iletilmez.
-- **Kalite &amp; Çevrimdışı Kullanım:** 29 GitHub Pages deposunun tamamında otomatik bütünlük CI (`CODEOWNERS`, `copilot-instructions.md`, `dogrulama.yml`), çevrimdışı PWA desteği, Açık/Sepya/Koyu okuma temaları ve PubMed/Crossref doğrulamalı DOI kaynakçası bulunur.
+- **Kalite &amp; Çevrimdışı Kullanım:** 30 rehber deposunun tamamında otomatik bütünlük CI (`CODEOWNERS`, `copilot-instructions.md`, `dogrulama.yml`), çevrimdışı PWA desteği, Açık/Sepya/Koyu okuma temaları ve PubMed/Crossref doğrulamalı DOI kaynakçası bulunur.
 - **Telif:** © 2026 Doç. Dr. Miraç Barış Usta — Özgün rehber ve veri setleri özel depolardan herkese açık GitHub Pages üzerinden yayınlanır ([LICENSE](LICENSE)); eğitim amaçlıdır, klinik tanı/tedavi yerine geçmez.
 - **Açık Kaynak Uyarlama Atıfları:** Özgün yazarlar ve lisanslar her deponun `UYARLAMA.md` / `LICENSE` dosyasında yer alır: Biyolojik Yaş ([The Longevity Initiative](https://github.com/ajsteele/bioage)), Uzun Ömür ([geekan](https://github.com/geekan/HowToLiveLonger)), neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Psikofarmakoloji ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden) ve [Nicky Case](https://ncase.me/) kamu malı eserleri.
 
@@ -242,7 +242,7 @@
   <img src="assets/section-research-light.svg" alt="Research Focus and Selected Publications" width="100%">
 </picture>
 
-I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz Mayıs University Faculty of Medicine** (Samsun, Türkiye), focusing on computational phenotyping in neurodevelopmental disorders, AI-supported medical education, and open-access, privacy-preserving clinical tools (**31 client-side web applications**, 29 offline PWAs).
+I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz Mayıs University Faculty of Medicine** (Samsun, Türkiye), focusing on computational phenotyping in neurodevelopmental disorders, AI-supported medical education, and open-access, privacy-preserving clinical tools (**31 client-side web applications**, 30 offline PWAs).
 
 <table>
   <tr>

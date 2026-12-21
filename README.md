@@ -292,11 +292,11 @@ I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz 
 #### Aileler İçin Son Yazılar (`miracbarisusta.com`)
 
 <!-- BLOG-POST-LIST:START -->
+- [DEHB ve kan-beyin bariyeri: sıkı bağlantı proteinleri bize ne söylüyor, ne söylemiyor?](https://miracbarisusta.com/yazilar/dehb-kan-beyin-bariyeri-claudin/)
+- [Tıp eğitiminde iletişim becerilerini yapay zekâ puanlayabilir mi? 200 OSCE görüşmesinden dersler](https://miracbarisusta.com/yazilar/tip-egitiminde-osce-iletisim-yapay-zeka/)
 - [Çocukta ilaç &quot;onaylı&quot; ne demek? Onay yaşı, endikasyon dışı kullanım ve reçete rengi](https://miracbarisusta.com/yazilar/cocukta-ilac-onayli-ne-demek/)
 - [DEHB&#39;de yüz ifadelerini tanımak ve okumak: bilgisayarlı mimik analizi ne gösterdi?](https://miracbarisusta.com/yazilar/dehbde-yuz-duygu-tanima-ve-mimik-analizi/)
 - [Genetikse boşuna mı? DEHB, otizm ve kalıtsallık](https://miracbarisusta.com/yazilar/genetikse-bosuna-mi-kalitsallik/)
-- [Sınıfın en küçüğü: doğum ayı, kesme puanı ve DEHB tanısı](https://miracbarisusta.com/yazilar/sinifin-en-kucugu-dogum-ayi-ve-dehb/)
-- [Bildirim, dopamin ve ergen: ekran ne kadar zararlı, ne zaman sorun?](https://miracbarisusta.com/yazilar/bildirim-dopamin-ve-ergen/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

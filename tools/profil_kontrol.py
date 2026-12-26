@@ -162,14 +162,27 @@ def _check_citation_and_copilot(root: pathlib.Path, errors: list[str]) -> None:
     if not (gh_dir / "copilot-instructions.md").is_file():
         errors.append("copilot: .github/copilot-instructions.md eksik")
 
+    def _extract_frontmatter(text: str) -> str | None:
+        m = re.match(r"\A---\r?\n(.*?)\r?\n---(?:\r?\n|\Z)", text, flags=re.S)
+        return m.group(1) if m else None
+
+    def _has_nonempty_key(fm: str, key: str) -> bool:
+        return bool(
+            re.search(
+                rf'^{re.escape(key)}:[ \t]*(?:"[^"\r\n]+"|\'[^\'\r\n]+\'|[^\s"\'][^\r\n]*)',
+                fm,
+                flags=re.M,
+            )
+        )
+
     inst_dir = gh_dir / "instructions"
     inst_files = sorted(inst_dir.glob("*.instructions.md")) if inst_dir.is_dir() else []
     if not inst_files:
         errors.append("copilot: .github/instructions/*.instructions.md bulunamadi")
     for f in inst_files:
-        t = f.read_text(encoding="utf-8")
-        if not re.match(r"^---\n.*?applyTo:\s*['\"]?.+", t, flags=re.S):
-            errors.append(f"copilot: {f.name} frontmatter icinde applyTo eksik")
+        fm = _extract_frontmatter(f.read_text(encoding="utf-8"))
+        if fm is None or not _has_nonempty_key(fm, "applyTo"):
+            errors.append(f"copilot: {f.name} frontmatter icinde gecerli applyTo eksik")
 
     agents_dir = gh_dir / "agents"
     agent_files = sorted(agents_dir.glob("*.agent.md")) if agents_dir.is_dir() else []
@@ -178,19 +191,20 @@ def _check_citation_and_copilot(root: pathlib.Path, errors: list[str]) -> None:
     for f in agent_files:
         if not re.fullmatch(r"[a-zA-Z0-9._-]+\.agent\.md", f.name):
             errors.append(f"copilot: gecersiz ajan dosya adi: {f.name}")
-        t = f.read_text(encoding="utf-8")
-        m = re.match(r"^---\n(.*?)\n---", t, flags=re.S)
-        if not m or "name:" not in m.group(1) or "description:" not in m.group(1):
-            errors.append(f"copilot: {f.name} frontmatter icinde name ve description zorunlu")
+        fm = _extract_frontmatter(f.read_text(encoding="utf-8"))
+        if fm is None or not _has_nonempty_key(fm, "name") or not _has_nonempty_key(fm, "description"):
+            errors.append(f"copilot: {f.name} frontmatter icinde gecerli name ve description zorunlu")
+        elif re.search(r"^tools:[ \t]*", fm, flags=re.M):
+            errors.append(f"copilot: {f.name} frontmatter icinde tools: kisitlamasi kullanilmamali")
 
     prompts_dir = gh_dir / "prompts"
     prompt_files = sorted(prompts_dir.glob("*.prompt.md")) if prompts_dir.is_dir() else []
     if not prompt_files:
         errors.append("copilot: .github/prompts/*.prompt.md bulunamadi")
     for f in prompt_files:
-        t = f.read_text(encoding="utf-8")
-        if not re.match(r"^---\n.*?description:\s*", t, flags=re.S):
-            errors.append(f"copilot: {f.name} frontmatter icinde description eksik")
+        fm = _extract_frontmatter(f.read_text(encoding="utf-8"))
+        if fm is None or not _has_nonempty_key(fm, "description"):
+            errors.append(f"copilot: {f.name} frontmatter icinde gecerli description eksik")
 
     setup_wf = gh_dir / "workflows" / "copilot-setup-steps.yml"
     if not setup_wf.is_file():

@@ -4,7 +4,10 @@ import pathlib
 import tempfile
 import unittest
 
-import profil_kontrol
+try:
+    from tools import profil_kontrol
+except ImportError:
+    import profil_kontrol
 
 
 def _minimal_svg(height: int, body: str = "") -> str:
@@ -155,6 +158,43 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("description", errs)
             self.assertIn("copilot-setup-steps", errs)
             self.assertIn("doi_kontrol.py", errs)
+
+    def test_copilot_frontmatter_boundaries_empty_values_and_tools_guard(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            _seed_valid_repo(root)
+            (root / ".github" / "instructions" / "spoof.instructions.md").write_text(
+                '---\ntitle: "x"\n---\nBody mentions applyTo: "assets/**"\n',
+                encoding="utf-8",
+            )
+            (root / ".github" / "instructions" / "empty.instructions.md").write_text(
+                "---\napplyTo:\n---\nBody\n",
+                encoding="utf-8",
+            )
+            (root / ".github" / "prompts" / "spoof.prompt.md").write_text(
+                '---\ntitle: "x"\n---\nBody mentions description: "fake"\n',
+                encoding="utf-8",
+            )
+            (root / ".github" / "prompts" / "empty.prompt.md").write_text(
+                "---\ndescription:\n---\nBody\n",
+                encoding="utf-8",
+            )
+            (root / ".github" / "agents" / "spoof-agent.agent.md").write_text(
+                '---\ndescription: "mentions name: fake"\n---\nBody\n',
+                encoding="utf-8",
+            )
+            (root / ".github" / "agents" / "restricted-agent.agent.md").write_text(
+                '---\nname: restricted-agent\ndescription: "Restricted"\ntools: ["read"]\n---\nBody\n',
+                encoding="utf-8",
+            )
+            errs = "\n".join(profil_kontrol.validate_repo(root))
+            self.assertIn("spoof.instructions.md", errs)
+            self.assertIn("empty.instructions.md", errs)
+            self.assertIn("spoof.prompt.md", errs)
+            self.assertIn("empty.prompt.md", errs)
+            self.assertIn("spoof-agent.agent.md", errs)
+            self.assertIn("restricted-agent.agent.md", errs)
+            self.assertIn("tools:", errs)
 
 
 if __name__ == "__main__":

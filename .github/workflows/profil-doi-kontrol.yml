@@ -2,6 +2,9 @@ name: Profil DOI Dogrulama
 
 # Haftalik kaynakca butunluk denetimi: profil deposundaki tum yayin DOI'leri
 # doi.org uzerinde kayitli mi? Ortak is akisi ayni depodaki doi-kontrol.yml'dedir.
+# Not: tools/doi_kontrol.py uzerindeki PR degisikliklerinin birim testleri
+# profil-kalite.yml icinde PR dalindan calistirilir; bu is akisi @main uzerinden
+# PR icindeki README.md ve CITATION.cff DOI kayitlarini canli dogrular.
 
 on:
   push:

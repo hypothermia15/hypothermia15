@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Bu açık erişimli klinik karar destek ve eğitim kütüphanesine atıf yapmak için aşağıdaki bilgileri kullanabilirsiniz."
 title: "Çocuk ve Ergen Psikiyatrisi Açık Erişimli Klinik Karar Destek ve Eğitim Kütüphanesi"
+version: "2026.12"
 type: software
 authors:
   - family-names: "Usta"

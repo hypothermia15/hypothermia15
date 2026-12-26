@@ -16,7 +16,7 @@ jobs:
       contents: read
     steps:
       - name: Depoyu indir
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Python 3.12 kur
         uses: actions/setup-python@v7
         with:

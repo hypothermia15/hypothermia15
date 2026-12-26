@@ -320,6 +320,8 @@ I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz 
 &nbsp;·&nbsp;
 [ORCID `0000-0002-1573-3165`](https://orcid.org/0000-0002-1573-3165)
 &nbsp;·&nbsp;
+[Soru &amp; Öneri Forumu](https://github.com/hypothermia15/hypothermia15/discussions)
+&nbsp;·&nbsp;
 [Telif ve Kullanım Koşulları](LICENSE)
 
 <details>
@@ -364,6 +366,7 @@ I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz 
   <sub>
     <code>miracbaris.usta@omu.edu.tr</code> <em>(Yalnızca akademik iletişim · Klinik danışma veya randevu için kullanılmaz)</em><br>
     <a href="https://miracbarisusta.com">Website</a> ·
+    <a href="https://github.com/hypothermia15/hypothermia15/discussions">Hekim Forumu</a> ·
     <a href="https://www.linkedin.com/in/miracbarisusta">LinkedIn</a> ·
     <a href="https://www.researchgate.net/profile/Mirac_Usta2">ResearchGate</a> ·
     <a href="https://avesis.omu.edu.tr/miracbaris.usta">OMÜ AVESİS</a> ·

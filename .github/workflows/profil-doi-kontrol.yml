@@ -4,6 +4,13 @@ name: Profil DOI Dogrulama
 # doi.org uzerinde kayitli mi? Ortak is akisi ayni depodaki doi-kontrol.yml'dedir.
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'CITATION.cff'
+      - '.github/workflows/profil-doi-kontrol.yml'
+      - 'tools/doi_kontrol.py'
   schedule:
     - cron: '17 4 * * 1'
   workflow_dispatch:

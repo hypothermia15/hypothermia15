@@ -97,7 +97,7 @@
   <text x="34" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#BDCECA">Hekimler, asistanlar ve aileler için kanıta dayalı, kurulumsuz</text>
   <text x="34" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#BDCECA">klinik karar destek ve tıp eğitimi kütüphanesi.</text>
 
-  <text x="34" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#8EA8A2">Ücretsiz · Üyeliksiz · Reklamsız · Samsun, Türkiye · Aralık 2026</text>
+  <text x="34" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#8EA8A2">Ücretsiz · Üyeliksiz · Reklamsız · Samsun, Türkiye</text>
 
   <!-- Bottom 4-Card KPI Strip (34..886 = 852px -> 4 * 204 + 3 * 12 = 852px) -->
   <g transform="translate(34, 182)">

@@ -52,7 +52,22 @@ PRIVATE_REPOS = {
 }
 
 FORBIDDEN_SVG = ("<script", "<foreignObject", "@import", "fonts.googleapis", "fonts.gstatic")
-STALE_SVG = ("30 ücretsiz", "29 çevrimdışı", "29/29", "30 Araç", "27 çalışma", "14 Açık Kaynak", "27 Açık Erişimli", "Aralık 2026")
+STALE_SVG = (
+    "30 ücretsiz",
+    "29 çevrimdışı",
+    "29/29",
+    "30 Araç",
+    "27 çalışma",
+    "14 Açık Kaynak",
+    "27 Açık Erişimli",
+    "Aralık 2026",
+    "31 Etkileşimli",
+    "31 Araç",
+    "31 Açık Erişimli",
+    "14 Açık Depo",
+    "30'u internetsiz",
+    "30 rehber",
+)
 CLINICIAN_JARGON = ("PWA", "XML", "CODEOWNERS", "dogrulama.yml", "copilot-instructions", "SM-2")
 
 

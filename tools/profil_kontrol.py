@@ -114,6 +114,14 @@ def _check_svgs(root: pathlib.Path, errors: list[str]) -> None:
             for jargon in CLINICIAN_JARGON:
                 if jargon in raw:
                     errors.append(f"svg: assets/{fname} hekim vitrininde teknik jargon iceriyor: {jargon}")
+        if fname.startswith("ecosystem-map-"):
+            for node in el.iter():
+                if node.tag.endswith("text") and node.attrib.get("font-size") == "11.8":
+                    line_txt = (node.text or "").strip()
+                    if len(line_txt) > 66:
+                        errors.append(
+                            f"svg: assets/{fname} kart satiri cok uzun (>66 karakter, DejaVu Sans sag bosluk <16px riski): {line_txt}"
+                        )
 
 
 def _check_readme(root: pathlib.Path, errors: list[str]) -> None:

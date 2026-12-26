@@ -238,6 +238,18 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("contents: read", errs)
             self.assertIn("write-all", errs)
 
+    def test_ecosystem_map_rejects_overlong_card_bullet_for_dejavu_margin(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            _seed_valid_repo(root)
+            overlong = "• Acil Konsültasyon (A4 güvenlik planı) &amp; ÇÖZGER / Adli ÇRS Pusulası"
+            (root / "assets" / "ecosystem-map-light.svg").write_text(
+                _minimal_svg(448, f'<text x="16" y="79" font-size="11.8">{overlong}</text>'),
+                encoding="utf-8",
+            )
+            errs = "\n".join(profil_kontrol.validate_repo(root))
+            self.assertIn("sag bosluk", errs)
+
 
 if __name__ == "__main__":
     unittest.main()

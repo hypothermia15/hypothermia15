@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 96" width="920" height="96" role="img" aria-label="Hekimler İçin 3 Adımda Başlangıç: Tıklayın hemen açılır, hasta verisi kaydedilmez, internetsiz de kullanılır">
+  <!-- Card 1: Tıklayın, Hemen Açılır -->
+  <g transform="translate(1, 2)">
+    <rect x="0" y="0" width="298" height="92" rx="12" fill="#162624" stroke="#243B37" stroke-width="1.1"/>
+    <circle cx="34" cy="46" r="19" fill="#132E2A" stroke="#24544D" stroke-width="1"/>
+    <!-- Browser/Launch Icon -->
+    <rect x="25" y="38" width="18" height="14" rx="2.5" fill="none" stroke="#6EE7D2" stroke-width="1.6"/>
+    <line x1="25" y1="42.5" x2="43" y2="42.5" stroke="#6EE7D2" stroke-width="1.3"/>
+    <path d="M32 47 L36 47 L36 51" fill="none" stroke="#6EE7D2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F2F8F7">1 · Tıklayın, Hemen Açılır</text>
+    <text x="64" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.3" fill="#BDCECA">GitHub hesabı, üyelik veya</text>
+    <text x="64" y="71" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.3" fill="#BDCECA">herhangi bir kurulum gerekmez.</text>
+  </g>
+
+  <!-- Card 2: Hasta Verisi Kaydedilmez -->
+  <g transform="translate(311, 2)">
+    <rect x="0" y="0" width="298" height="92" rx="12" fill="#162624" stroke="#243B37" stroke-width="1.1"/>
+    <circle cx="34" cy="46" r="19" fill="#142536" stroke="#264666" stroke-width="1"/>
+    <!-- KVKK Shield Icon -->
+    <path d="M34 35 L42 38.5 V45.5 C42 50.8 38.5 54.6 34 56.5 C29.5 54.6 26 50.8 26 45.5 V38.5 Z" fill="none" stroke="#7DD3FC" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M30.5 46 L33 48.5 L37.8 43.2" fill="none" stroke="#7DD3FC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F2F8F7">2 · Hasta Verisi Kaydedilmez</text>
+    <text x="64" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.3" fill="#BDCECA">Tüm işlemler yalnızca kendi</text>
+    <text x="64" y="71" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.3" fill="#BDCECA">cihazınızda çalışır (KVKK uyumlu).</text>
+  </g>
+
+  <!-- Card 3: İnternetsiz de Kullanılır -->
+  <g transform="translate(621, 2)">
+    <rect x="0" y="0" width="298" height="92" rx="12" fill="#162624" stroke="#243B37" stroke-width="1.1"/>
+    <circle cx="34" cy="46" r="19" fill="#2A2213" stroke="#54411C" stroke-width="1"/>
+    <!-- Mobile Offline Ready Icon -->
+    <rect x="28" y="35" width="12" height="22" rx="2.5" fill="none" stroke="#FBBF24" stroke-width="1.6"/>
+    <line x1="32" y1="53.5" x2="36" y2="53.5" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M31 44.5 L33.2 46.8 L37.2 42" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F2F8F7">3 · İnternetsiz de Kullanılır</text>
+    <text x="64" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.3" fill="#BDCECA">30 rehber telefona eklenip</text>
+    <text x="64" y="71" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.3" fill="#BDCECA">poliklinikte çevrimdışı açılabilir.</text>
+  </g>
+</svg>

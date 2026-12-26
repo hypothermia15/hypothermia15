@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Research Focus and Selected Publications">
-  <rect x="0" y="9" width="3.5" height="34" rx="2" fill="#2A4441"/>
-  <text x="16" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#142220">Research Focus &amp; Selected Publications</text>
-  <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#465A56">Ondokuz Mayıs University · Neurodevelopmental AI/ML, Virtual Patient OSCE &amp; HPA-Axis Biomarkers</text>
-  <text x="916" y="27" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#2A4441">EN</text>
-  <line x1="0" y1="55" x2="920" y2="55" stroke="#DDE4E1" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 62" width="920" height="62" role="img" aria-label="Research Focus and Selected Publications">
+  <defs>
+    <linearGradient id="s-line-research" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2C4542" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#D4E0DC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D4E0DC" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="21" cy="28" r="18" fill="#EBF1F0" stroke="#C8D6D3" stroke-width="1.1"/>
+  <circle cx="21" cy="28" r="8.5" fill="none" stroke="#2C4542" stroke-width="1.6"/><ellipse cx="21" cy="28" rx="4" ry="8.5" fill="none" stroke="#2C4542" stroke-width="1.3"/><line x1="12.8" y1="28" x2="29.2" y2="28" stroke="#2C4542" stroke-width="1.3"/>
+
+  <text x="50" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#142220">Research Focus &amp; Selected Publications</text>
+  <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#3F5450">Ondokuz Mayıs University · Neurodevelopmental AI/ML, Virtual Patient OSCE &amp; HPA-Axis Biomarkers</text>
+
+  <rect x="798" y="12" width="120" height="26" rx="13" fill="#EBF1F0" stroke="#C8D6D3" stroke-width="1"/>
+  <text x="858.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#2C4542">EN · Academic</text>
+
+  <line x1="0" y1="60.5" x2="920" y2="60.5" stroke="url(#s-line-research)" stroke-width="1.2"/>
 </svg>

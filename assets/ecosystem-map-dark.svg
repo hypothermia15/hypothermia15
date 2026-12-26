@@ -53,7 +53,7 @@
     <text x="16" y="28" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#7DD3FC">3 · Nörobilim Modelleri &amp; Görevler (10)</text>
     <text x="16" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#8EA8A2">Seminer · Tıp Eğitimi · Dinamik Simülasyon &amp; Karar</text>
     <line x1="16" y1="56" x2="412" y2="56" stroke="#1F3330" stroke-width="1"/>
-    <text x="16" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• neurarium 3B Beyin Atlası &amp; Karar Algoritmaları (9 · TR/EN)</text>
+    <text x="16" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• neurarium 3B Beyin Atlası &amp; Karar Algoritmaları (9 alg. · TR/EN)</text>
     <text x="16" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• DEHB &amp; Yaşantılar (4 Katman), Dopamin &amp; Bipolar Modelleri</text>
     <text x="16" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Stroop/N-Geri/Go-NoGo, Aralıklı Tekrar, Nöronlar &amp; Güven</text>
   </g>

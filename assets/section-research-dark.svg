@@ -13,8 +13,8 @@
   <text x="50" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#F2F8F7">Research Focus &amp; Selected Publications</text>
   <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#BDCECA">Ondokuz Mayıs University · Neurodevelopmental AI/ML, Virtual Patient OSCE &amp; HPA-Axis Biomarkers</text>
 
-  <rect x="806" y="12" width="112" height="26" rx="13" fill="#182725" stroke="#2E4541" stroke-width="1"/>
-  <text x="862.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#94B3AE">EN · Academic</text>
+  <rect x="798" y="12" width="120" height="26" rx="13" fill="#182725" stroke="#2E4541" stroke-width="1"/>
+  <text x="858.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#94B3AE">EN · Academic</text>
 
   <line x1="0" y1="60.5" x2="920" y2="60.5" stroke="url(#s-line-research)" stroke-width="1.2"/>
 </svg>

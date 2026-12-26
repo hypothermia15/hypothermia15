@@ -103,7 +103,10 @@ class ProfilKontrolTest(unittest.TestCase):
             root = pathlib.Path(tmp)
             _seed_valid_repo(root)
             (root / "assets" / "hero-light.svg").write_text(
-                _minimal_svg(256, "<script>alert(1)</script><style>@keyframes x{}</style>Aralık 2026"),
+                _minimal_svg(
+                    256,
+                    "<script>alert(1)</script><style>@keyframes x{}</style>Aralık 2026 31 Etkileşimli 30'u internetsiz 14 Açık Depo",
+                ),
                 encoding="utf-8",
             )
             (root / "assets" / "hero-dark.svg").write_text(
@@ -114,6 +117,9 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("<script", errs)
             self.assertIn("prefers-reduced-motion", errs)
             self.assertIn("Aralık 2026", errs)
+            self.assertIn("31 Etkileşimli", errs)
+            self.assertIn("30'u internetsiz", errs)
+            self.assertIn("14 Açık Depo", errs)
             self.assertIn("viewBox", errs)
             self.assertIn("<foreignObject", errs)
 

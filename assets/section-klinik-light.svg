@@ -11,10 +11,10 @@
   <path d="M21 20 V36 M13 28 H29" stroke="#174D3D" stroke-width="2.4" stroke-linecap="round"/>
 
   <text x="50" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#142220">Klinik Araçlar ve Karar Destek</text>
-  <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#3F5450">Psikofarmakoloji, ölçek puanlama, çocuk koruma bildirimi, perioperatif konsültasyon ve yapay zekâ şablonları</text>
+  <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#3F5450">Acil konsültasyon atlası, psikofarmakoloji, ölçek puanlama, çocuk koruma, perioperatif ve yapay zekâ şablonları</text>
 
   <rect x="844" y="12" width="74" height="26" rx="13" fill="#E6F2EE" stroke="#BDD8CE" stroke-width="1"/>
-  <text x="881.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#174D3D">5 araç</text>
+  <text x="881.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#174D3D">6 araç</text>
 
   <line x1="0" y1="60.5" x2="920" y2="60.5" stroke="url(#s-line-klinik)" stroke-width="1.2"/>
 </svg>

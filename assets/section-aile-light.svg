@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Aileler, Gençler ve Genel Okur">
-  <rect x="0" y="9" width="3.5" height="34" rx="2" fill="#634082"/>
-  <text x="16" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#142220">Aileler, Gençler ve Genel Okur</text>
-  <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#465A56">DEHB günlük adımları, dijital medya planı, nöroçeşitlilik, kaygı yönetimi ve sağlıklı yaşam</text>
-  <text x="916" y="27" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#634082">7 rehber</text>
-  <line x1="0" y1="55" x2="920" y2="55" stroke="#DDE4E1" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 62" width="920" height="62" role="img" aria-label="Aileler, Gençler ve Genel Okur">
+  <defs>
+    <linearGradient id="s-line-aile" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#634082" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#D4E0DC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D4E0DC" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="21" cy="28" r="18" fill="#F3EDF9" stroke="#D9C8EA" stroke-width="1.1"/>
+  <path d="M21 35 C21 35 12.5 29.8 12.5 24.4 C12.5 21.8 14.5 20 16.9 20 C18.6 20 20.1 21 21 22.4 C21.9 21 23.4 20 25.1 20 C27.5 20 29.5 21.8 29.5 24.4 C29.5 29.8 21 35 21 35 Z" fill="none" stroke="#634082" stroke-width="1.7" stroke-linejoin="round"/>
+
+  <text x="50" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#142220">Aileler, Gençler ve Genel Okur</text>
+  <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#3F5450">DEHB günlük adımları, dijital medya planı, nöroçeşitlilik, kaygı yönetimi ve sağlıklı yaşam rehberleri</text>
+
+  <rect x="834" y="12" width="84" height="26" rx="13" fill="#F3EDF9" stroke="#D9C8EA" stroke-width="1"/>
+  <text x="876.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#634082">7 rehber</text>
+
+  <line x1="0" y1="60.5" x2="920" y2="60.5" stroke="url(#s-line-aile)" stroke-width="1.2"/>
 </svg>

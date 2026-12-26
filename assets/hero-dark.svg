@@ -1,31 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 198" width="920" height="198" role="img" aria-label="Doç. Dr. Miraç Barış Usta — Çocuk ve Ergen Ruh Sağlığı Dijital Kütüphanesi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256" width="920" height="256" role="img" aria-label="Doç. Dr. Miraç Barış Usta — Çocuk ve Ergen Psikiyatrisi Açık Erişimli Klinik Karar Destek ve Eğitim Kütüphanesi">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F1514"/>
-      <stop offset="100%" stop-color="#131E1C"/>
+    <linearGradient id="h-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1413"/>
+      <stop offset="100%" stop-color="#12201E"/>
     </linearGradient>
+    <linearGradient id="h-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6EE7D2"/>
+      <stop offset="52%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <radialGradient id="h-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6EE7D2" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6EE7D2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="h-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#3A5A54" opacity="0.24"/>
+    </pattern>
+    <clipPath id="h-clip">
+      <rect x="1" y="1" width="918" height="254" rx="16"/>
+    </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="918" height="196" rx="14" fill="url(#bg)" stroke="#263834" stroke-width="1.2"/>
+  <style>
+    @keyframes nodeBreath {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.98; }
+    }
+    @keyframes ringBreath {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 0.58; }
+    }
+    @keyframes synapseFlow {
+      0% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .n-pulse-1 { animation: nodeBreath 5.6s ease-in-out infinite; }
+    .n-pulse-2 { animation: nodeBreath 7.2s ease-in-out 1.4s infinite; }
+    .n-ring { animation: ringBreath 8.0s ease-in-out infinite; }
+    .n-flow-1 { stroke-dasharray: 12 24; animation: synapseFlow 9s linear infinite; }
+    .n-flow-2 { stroke-dasharray: 10 26; animation: synapseFlow 11s linear infinite reverse; }
+    @media (prefers-reduced-motion: reduce) {
+      .n-pulse-1, .n-pulse-2, .n-ring, .n-flow-1, .n-flow-2 { animation: none !important; }
+    }
+  </style>
 
-  <g transform="translate(730, 14)" opacity="0.24">
-    <circle cx="88" cy="68" r="56" fill="none" stroke="#6EE7D2" stroke-width="1.2"/>
-    <circle cx="88" cy="68" r="34" fill="none" stroke="#FBBF24" stroke-width="1" stroke-dasharray="3 5"/>
-    <path d="M18 98 C54 54, 102 40, 152 36" fill="none" stroke="#6EE7D2" stroke-width="1.4"/>
-    <path d="M32 112 C70 82, 108 74, 156 72" fill="none" stroke="#FBBF24" stroke-width="1.2"/>
-    <circle cx="54" cy="64" r="3.5" fill="#6EE7D2"/>
-    <circle cx="96" cy="46" r="4" fill="#FBBF24"/>
-    <circle cx="128" cy="74" r="3.5" fill="#6EE7D2"/>
+  <!-- Card Surface -->
+  <g clip-path="url(#h-clip)">
+    <rect x="1" y="1" width="918" height="254" fill="url(#h-bg)"/>
+    <rect x="1" y="1" width="918" height="254" fill="url(#h-dots)"/>
+    <rect x="1" y="1" width="918" height="4" fill="url(#h-bar)"/>
+  </g>
+  <rect x="1" y="1" width="918" height="254" rx="16" fill="none" stroke="#243B37" stroke-width="1.2"/>
+
+  <!-- Top Masthead Row -->
+  <rect x="34" y="25" width="4" height="14" rx="2" fill="#6EE7D2"/>
+  <text x="46" y="36" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#6EE7D2">ONDOKUZ MAYIS ÜNİVERSİTESİ TIP FAKÜLTESİ · ÇOCUK VE ERGEN PSİKİYATRİSİ</text>
+
+  <rect x="630" y="20" width="256" height="24" rx="12" fill="#132E2A" stroke="#24544D" stroke-width="1"/>
+  <text x="758" y="35.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.5" fill="#6EE7D2">AÇIK ERİŞİM · AKADEMİK KÜTÜPHANE</text>
+
+  <!-- Right-Side Editorial Neural-Atlas Constellation -->
+  <g transform="translate(686, 51)">
+    <circle cx="102" cy="60" r="72" fill="url(#h-aura)"/>
+    <!-- Concentric Atlas Rings -->
+    <circle cx="102" cy="60" r="56" fill="none" stroke="#6EE7D2" stroke-width="1" opacity="0.28" class="n-ring"/>
+    <circle cx="102" cy="60" r="41" fill="none" stroke="#7DD3FC" stroke-width="1" stroke-dasharray="3 5" opacity="0.40"/>
+    <circle cx="102" cy="60" r="22" fill="none" stroke="#FBBF24" stroke-width="1" opacity="0.45"/>
+    <!-- Subtle Compass Axis Ticks -->
+    <line x1="102" y1="0" x2="102" y2="8" stroke="#6EE7D2" stroke-width="1.2" opacity="0.45"/>
+    <line x1="102" y1="112" x2="102" y2="120" stroke="#6EE7D2" stroke-width="1.2" opacity="0.45"/>
+    <line x1="42" y1="60" x2="50" y2="60" stroke="#6EE7D2" stroke-width="1.2" opacity="0.45"/>
+    <line x1="154" y1="60" x2="162" y2="60" stroke="#6EE7D2" stroke-width="1.2" opacity="0.45"/>
+    <!-- Base Cortical Pathways -->
+    <path d="M20 92 C54 50, 92 26, 174 28" fill="none" stroke="#6EE7D2" stroke-width="1.5" opacity="0.34"/>
+    <path d="M26 42 C68 58, 118 78, 182 60" fill="none" stroke="#7DD3FC" stroke-width="1.3" opacity="0.34"/>
+    <path d="M42 104 C82 88, 128 50, 166 90" fill="none" stroke="#FBBF24" stroke-width="1.2" opacity="0.34"/>
+    <path d="M64 18 C88 44, 114 74, 134 108" fill="none" stroke="#D8B4FE" stroke-width="1.1" opacity="0.30"/>
+    <!-- Animated Synaptic Flow Overlay -->
+    <path d="M20 92 C54 50, 92 26, 174 28" fill="none" stroke="#6EE7D2" stroke-width="2" stroke-linecap="round" opacity="0.82" class="n-flow-1"/>
+    <path d="M26 42 C68 58, 118 78, 182 60" fill="none" stroke="#7DD3FC" stroke-width="1.7" stroke-linecap="round" opacity="0.72" class="n-flow-2"/>
+    <!-- Synaptic Nodes -->
+    <circle cx="54" cy="60" r="4" fill="#6EE7D2"/>
+    <circle cx="102" cy="38" r="5" fill="#FBBF24" class="n-pulse-1"/>
+    <circle cx="102" cy="38" r="10" fill="none" stroke="#FBBF24" stroke-width="1" class="n-pulse-1"/>
+    <circle cx="144" cy="46" r="4" fill="#7DD3FC"/>
+    <circle cx="122" cy="74" r="4.5" fill="#6EE7D2" class="n-pulse-2"/>
+    <circle cx="122" cy="74" r="9" fill="none" stroke="#6EE7D2" stroke-width="1" class="n-pulse-2"/>
+    <circle cx="76" cy="88" r="3.5" fill="#D8B4FE"/>
+    <circle cx="156" cy="82" r="3.2" fill="#FBBF24"/>
+    <circle cx="72" cy="28" r="3" fill="#7DD3FC"/>
   </g>
 
-  <text x="36" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#6EE7D2">ONDOKUZ MAYIS ÜNİVERSİTESİ TIP FAKÜLTESİ · ÇOCUK VE ERGEN PSİKİYATRİSİ</text>
+  <!-- Primary Editorial Typography -->
+  <text x="34" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700" fill="#F2F8F7">Doç. Dr. Miraç Barış Usta</text>
 
-  <text x="36" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#F4F9F8">Doç. Dr. Miraç Barış Usta</text>
+  <text x="34" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#BDCECA">Hekimler, asistanlar ve aileler için kanıta dayalı, kurulumsuz</text>
+  <text x="34" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#BDCECA">klinik karar destek ve tıp eğitimi kütüphanesi.</text>
 
-  <text x="36" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#C4D6D2">Hekimler, asistanlar ve aileler için açık erişimli, kanıta dayalı klinik karar destek ve eğitim kütüphanesi.</text>
+  <text x="34" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#8EA8A2">Ücretsiz · Üyeliksiz · Reklamsız · Samsun, Türkiye · Aralık 2026</text>
 
-  <line x1="36" y1="142" x2="884" y2="142" stroke="#243532" stroke-width="1"/>
+  <!-- Bottom 4-Card KPI Strip (34..886 = 852px -> 4 * 204 + 3 * 12 = 852px) -->
+  <g transform="translate(34, 182)">
+    <!-- KPI 1 -->
+    <rect x="0" y="0" width="204" height="56" rx="10" fill="#121E1C" stroke="#243B37" stroke-width="1"/>
+    <rect x="10" y="0.5" width="184" height="3" rx="1.5" fill="#6EE7D2"/>
+    <text x="14" y="26" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#6EE7D2">31 Etkileşimli Araç</text>
+    <text x="14" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" fill="#8EA8A2">30'u internetsiz çalışır</text>
 
-  <text x="36" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#B2C7C2"><tspan font-weight="600" fill="#6EE7D2">30 ücretsiz web aracı</tspan>  ·  29 çevrimdışı PWA  ·  %100 tarayıcı içi &amp; KVKK uyumlu  ·  PubMed / Crossref DOI</text>
-  <text x="884" y="170" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#8EA8A2">Aralık 2026</text>
+    <!-- KPI 2 -->
+    <g transform="translate(216, 0)">
+      <rect x="0" y="0" width="204" height="56" rx="10" fill="#121E1C" stroke="#243B37" stroke-width="1"/>
+      <rect x="10" y="0.5" width="184" height="3" rx="1.5" fill="#FBBF24"/>
+      <text x="14" y="26" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#FBBF24">51 Ölçek · 71 İlaç</text>
+      <text x="14" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" fill="#8EA8A2">poliklinik karar destek</text>
+    </g>
+
+    <!-- KPI 3 -->
+    <g transform="translate(432, 0)">
+      <rect x="0" y="0" width="204" height="56" rx="10" fill="#121E1C" stroke="#243B37" stroke-width="1"/>
+      <rect x="10" y="0.5" width="184" height="3" rx="1.5" fill="#7DD3FC"/>
+      <text x="14" y="26" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#7DD3FC">3.776 Kaynaklı Madde</text>
+      <text x="14" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" fill="#8EA8A2">PubMed / Crossref DOI</text>
+    </g>
+
+    <!-- KPI 4 -->
+    <g transform="translate(648, 0)">
+      <rect x="0" y="0" width="204" height="56" rx="10" fill="#121E1C" stroke="#243B37" stroke-width="1"/>
+      <rect x="10" y="0.5" width="184" height="3" rx="1.5" fill="#D8B4FE"/>
+      <text x="14" y="26" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#D8B4FE">%100 Tarayıcı İçi</text>
+      <text x="14" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" fill="#8EA8A2">KVKK · hasta verisi tutmaz</text>
+    </g>
+  </g>
 </svg>

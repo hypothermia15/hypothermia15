@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Nörobilim Modelleri ve Bilişsel Görevler">
-  <rect x="0" y="9" width="3.5" height="34" rx="2" fill="#25548C"/>
-  <text x="16" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#142220">Nörobilim Modelleri ve Bilişsel Görevler</text>
-  <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#465A56">3B beyin anatomisi, karar algoritmaları, dopamin, duygudurum, Stroop/N-geri ve oyun kuramı</text>
-  <text x="916" y="27" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#25548C">10 model</text>
-  <line x1="0" y1="55" x2="920" y2="55" stroke="#DDE4E1" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 62" width="920" height="62" role="img" aria-label="Nörobilim Modelleri ve Bilişsel Görevler">
+  <defs>
+    <linearGradient id="s-line-modeller" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#25548C" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#D4E0DC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D4E0DC" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="21" cy="28" r="18" fill="#EAF1FA" stroke="#C3D6EE" stroke-width="1.1"/>
+  <line x1="15" y1="23" x2="27" y2="23" stroke="#25548C" stroke-width="1.5"/><line x1="15" y1="23" x2="21" y2="34" stroke="#25548C" stroke-width="1.5"/><line x1="27" y1="23" x2="21" y2="34" stroke="#25548C" stroke-width="1.5"/><circle cx="15" cy="23" r="2.7" fill="#25548C"/><circle cx="27" cy="23" r="2.7" fill="#25548C"/><circle cx="21" cy="34" r="2.7" fill="#25548C"/>
+
+  <text x="50" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#142220">Nörobilim Modelleri ve Bilişsel Görevler</text>
+  <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#3F5450">3B beyin anatomisi, karar algoritmaları, dopamin, duygudurum, dikkat görevleri ve oyun kuramı</text>
+
+  <rect x="830" y="12" width="88" height="26" rx="13" fill="#EAF1FA" stroke="#C3D6EE" stroke-width="1"/>
+  <text x="874.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#25548C">10 model</text>
+
+  <line x1="0" y1="60.5" x2="920" y2="60.5" stroke="url(#s-line-modeller)" stroke-width="1.2"/>
 </svg>

@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Asistan Eğitimi ve Okuma Rehberleri">
-  <rect x="0" y="9" width="3.5" height="34" rx="2" fill="#FBBF24"/>
-  <text x="16" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#F4F9F8">Asistan Eğitimi ve Okuma Rehberleri</text>
-  <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#B5C9C4">Aralıklı tekrar panoları, haftalık makale kulübü, gelişim/OSB atlasları ve etkileşimli ders kitapları</text>
-  <text x="916" y="27" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#FBBF24">9 rehber</text>
-  <line x1="0" y1="55" x2="920" y2="55" stroke="#283A36" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 62" width="920" height="62" role="img" aria-label="Asistan Eğitimi ve Okuma Rehberleri">
+  <defs>
+    <linearGradient id="s-line-asistan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#243B37" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#243B37" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="21" cy="28" r="18" fill="#2A2213" stroke="#54411C" stroke-width="1.1"/>
+  <path d="M12 22 C15 21 18.5 21.5 21 23.5 C23.5 21.5 27 21 30 22 V34 C27 33 23.5 33.5 21 35.5 C18.5 33.5 15 33 12 34 Z M21 23.5 V35.5" fill="none" stroke="#FBBF24" stroke-width="1.7" stroke-linejoin="round"/>
+
+  <text x="50" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#F2F8F7">Asistan Eğitimi ve Okuma Rehberleri</text>
+  <text x="50" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.8" fill="#BDCECA">Aralıklı tekrar panoları, haftalık makale kulübü, gelişim ve OSB atlasları, etkileşimli ders kitapları</text>
+
+  <rect x="834" y="12" width="84" height="26" rx="13" fill="#2A2213" stroke="#54411C" stroke-width="1"/>
+  <text x="876.0" y="29" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FBBF24">9 rehber</text>
+
+  <line x1="0" y1="60.5" x2="920" y2="60.5" stroke="url(#s-line-asistan)" stroke-width="1.2"/>
 </svg>

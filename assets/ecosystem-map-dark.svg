@@ -1,67 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 428" width="920" height="428" role="img" aria-label="ÇRS Dijital Eğitim ve Klinik Karar Destek Ekosistemi Mimari Haritası">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 448" width="920" height="448" role="img" aria-label="ÇRS Açık Dijital Kütüphane Haritası — 4 Sütunda 31 Araç">
   <defs>
-    <linearGradient id="ebg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1817"/>
-      <stop offset="100%" stop-color="#122321"/>
+    <linearGradient id="e-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1413"/>
+      <stop offset="100%" stop-color="#12201E"/>
     </linearGradient>
+    <pattern id="e-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#3A5A54" opacity="0.24"/>
+    </pattern>
+    <clipPath id="e-clip">
+      <rect x="1" y="1" width="918" height="446" rx="16"/>
+    </clipPath>
   </defs>
 
-  <rect x="2" y="2" width="916" height="424" rx="18" fill="url(#ebg)" stroke="#24423E" stroke-width="1.8"/>
+  <g clip-path="url(#e-clip)">
+    <rect x="1" y="1" width="918" height="446" fill="url(#e-bg)"/>
+    <rect x="1" y="1" width="918" height="446" fill="url(#e-dots)"/>
+  </g>
+  <rect x="1" y="1" width="918" height="446" rx="16" fill="none" stroke="#243B37" stroke-width="1.3"/>
 
   <!-- Header -->
-  <text x="26" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" fill="#EEF7F5">ÇRS Dijital Ekosistem Mimarisi — 4 Sütunda 30 Araç</text>
-  <rect x="652" y="16" width="242" height="30" rx="15" fill="#163330" stroke="#285751" stroke-width="1.2"/>
-  <text x="773" y="36" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#7CE7D5">Ücretsiz · Üyeliksiz · Reklamsız</text>
+  <text x="26" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#F2F8F7">ÇRS Açık Dijital Kütüphane Haritası — 4 Sütunda 31 Araç</text>
+  <rect x="652" y="17" width="242" height="28" rx="14" fill="#132E2A" stroke="#24544D" stroke-width="1"/>
+  <text x="773" y="35" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#6EE7D2">Ücretsiz · Üyeliksiz · Reklamsız</text>
 
-  <!-- Row 1: Pillar 1 & Pillar 2 -->
-  <g transform="translate(26, 58)">
-    <rect x="0" y="0" width="426" height="144" rx="13" fill="#132523" stroke="#254843" stroke-width="1.5"/>
-    <rect x="0" y="0" width="426" height="5.5" rx="3" fill="#5EEAD4"/>
-    <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#6EE7D2">1 · Klinik Karar Destek (5)</text>
-    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#8FB8B2">Poliklinik · Acil · Konsültasyon · Çocuk Koruma</text>
-    <line x1="16" y1="53" x2="410" y2="53" stroke="#23423E" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#DAEBE8">• Psikofarmakoloji v54 (71 ilaç, 35 RKÇ) &amp; Ölçek (51 · 32 DOI)</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#DAEBE8">• Çocuk İstismarı Bildirim v3.0 (42 DOI · OCSEA · Poster)</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="600" fill="#DAEBE8">• Ameliyat Sabahı (31 DOI) &amp; ÇRS YZ Prompt (149 XML · 34 DOI)</text>
+  <!-- Row 1: Pillar 1 (Klinik) & Pillar 2 (Asistan) -->
+  <g transform="translate(24, 60)">
+    <rect x="0" y="0" width="428" height="148" rx="12" fill="#121E1C" stroke="#24544D" stroke-width="1.2"/>
+    <rect x="12" y="0.5" width="404" height="3.5" rx="1.75" fill="#6EE7D2"/>
+    <text x="16" y="28" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#6EE7D2">1 · Klinik Karar Destek (5)</text>
+    <text x="16" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#8EA8A2">Poliklinik · Acil · Konsültasyon · Çocuk Koruma</text>
+    <line x1="16" y1="56" x2="412" y2="56" stroke="#1F3330" stroke-width="1"/>
+    <text x="16" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Psikofarmakoloji (71 ilaç, 35 RKÇ) &amp; Ölçek Puanlama (51 ölçek)</text>
+    <text x="16" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Çocuk İstismarı Bildirim Akışı (42 DOI · TCK 280 · A4 Poster)</text>
+    <text x="16" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Ameliyat Sabahı (39 psikotrop) &amp; ÇRS YZ Kılavuzu (149 şablon)</text>
   </g>
 
-  <g transform="translate(468, 58)">
-    <rect x="0" y="0" width="426" height="144" rx="13" fill="#132523" stroke="#264059" stroke-width="1.5"/>
-    <rect x="0" y="0" width="426" height="5.5" rx="3" fill="#60A5FA"/>
-    <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#93C5FD">2 · Asistan &amp; Uzmanlık Eğitimi (9)</text>
-    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#9BB8DB">SM-2 Aralıklı Tekrar · Makale Kulübü · 4P Formülasyon</text>
-    <line x1="16" y1="53" x2="410" y2="53" stroke="#23423E" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• ÇRS Soru Bankası v7.3 (24 modül, 3.776 madde)</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• ÇRS Makale Kulübü (27 çalışma · /25) &amp; Kendini Test Et</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• Ruhsal Gelişim (51 portre), OSB v4.5 (40 DOI) &amp; 3 Kitap</text>
+  <g transform="translate(468, 60)">
+    <rect x="0" y="0" width="428" height="148" rx="12" fill="#121E1C" stroke="#54411C" stroke-width="1.2"/>
+    <rect x="12" y="0.5" width="404" height="3.5" rx="1.75" fill="#FBBF24"/>
+    <text x="16" y="28" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#FBBF24">2 · Asistan &amp; Uzmanlık Eğitimi (9)</text>
+    <text x="16" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#8EA8A2">Aralıklı Tekrar · Makale Kulübü · Gelişim &amp; 4P Formülasyon</text>
+    <line x1="16" y1="56" x2="412" y2="56" stroke="#1F3330" stroke-width="1"/>
+    <text x="16" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• ÇRS Soru Bankası (24 modül, 3.776 madde) &amp; Kendini Test Et</text>
+    <text x="16" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• ÇRS Makale Kulübü (18 sayı · 54 makale) &amp; Hickam’ın Düsturu</text>
+    <text x="16" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Ruhsal Gelişim (42 kuram), OSB Erken Müdahale (13) &amp; 3 Kitap</text>
   </g>
 
-  <!-- Row 2: Pillar 3 & Pillar 4 -->
-  <g transform="translate(26, 214)">
-    <rect x="0" y="0" width="426" height="144" rx="13" fill="#132523" stroke="#362E57" stroke-width="1.5"/>
-    <rect x="0" y="0" width="426" height="5.5" rx="3" fill="#C084FC"/>
-    <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#D8B4FE">3 · Nörobilim &amp; Etkileşimli Modeller (9)</text>
-    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#BBA9DC">Seminer · Tıp Eğitimi · Dinamik Simülasyon</text>
-    <line x1="16" y1="53" x2="410" y2="53" stroke="#23423E" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• neurarium 3B Beyin, Devre &amp; Reseptör Atlası</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• DEHB &amp; Yaşantılar (4 Katman), Dopamin v4.0 &amp; Bipolar</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• Stroop/N-Geri/Go-NoGo, Aralıklı Tekrar &amp; 7 Atlas Eki</text>
+  <!-- Row 2: Pillar 3 (Modeller) & Pillar 4 (Aile) -->
+  <g transform="translate(24, 222)">
+    <rect x="0" y="0" width="428" height="148" rx="12" fill="#121E1C" stroke="#264666" stroke-width="1.2"/>
+    <rect x="12" y="0.5" width="404" height="3.5" rx="1.75" fill="#7DD3FC"/>
+    <text x="16" y="28" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#7DD3FC">3 · Nörobilim Modelleri &amp; Görevler (10)</text>
+    <text x="16" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#8EA8A2">Seminer · Tıp Eğitimi · Dinamik Simülasyon &amp; Karar</text>
+    <line x1="16" y1="56" x2="412" y2="56" stroke="#1F3330" stroke-width="1"/>
+    <text x="16" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• neurarium 3B Beyin Atlası &amp; Karar Algoritmaları (9 · TR/EN)</text>
+    <text x="16" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• DEHB &amp; Yaşantılar (4 Katman), Dopamin &amp; Bipolar Modelleri</text>
+    <text x="16" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Stroop/N-Geri/Go-NoGo, Aralıklı Tekrar, Nöronlar &amp; Güven</text>
   </g>
 
-  <g transform="translate(468, 214)">
-    <rect x="0" y="0" width="426" height="144" rx="13" fill="#132523" stroke="#4D3A1F" stroke-width="1.5"/>
-    <rect x="0" y="0" width="426" height="5.5" rx="3" fill="#FBBF24"/>
-    <text x="16" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#FCD34D">4 · Aile, Okul &amp; Gençlik Rehberleri (7)</text>
-    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#DEC18A">Psikoeğitim · RAM / BEP Yolu · Ev Planı</text>
-    <line x1="16" y1="53" x2="410" y2="53" stroke="#23423E" stroke-width="1"/>
-    <text x="16" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• DEHB Eylem Atlası v3.0 (22 DOI) &amp; Öğretmen Kartı</text>
-    <text x="16" y="96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• Brain Rot mu? (13 oturum) &amp; Nöroçeşitlilik v2.1 (40 DOI)</text>
-    <text x="16" y="117" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.4" font-weight="600" fill="#DAEBE8">• Kaygı Kurdu, Kaygı Serüveni, PhenoAge &amp; Uzun Ömür</text>
+  <g transform="translate(468, 222)">
+    <rect x="0" y="0" width="428" height="148" rx="12" fill="#121E1C" stroke="#462E61" stroke-width="1.2"/>
+    <rect x="12" y="0.5" width="404" height="3.5" rx="1.75" fill="#D8B4FE"/>
+    <text x="16" y="28" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#D8B4FE">4 · Aile, Okul &amp; Gençlik Rehberleri (7)</text>
+    <text x="16" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#8EA8A2">Psikoeğitim · RAM / BEP / ÇÖZGER · Aile Medya Planı</text>
+    <line x1="16" y1="56" x2="412" y2="56" stroke="#1F3330" stroke-width="1"/>
+    <text x="16" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• DEHB’de Bir Sonraki Adım (22 DOI) &amp; Öğretmen Görüşme Kartı</text>
+    <text x="16" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Brain Rot mu? (13 oturum) &amp; Nöroçeşitlilik Rehberi (40 DOI)</text>
+    <text x="16" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#F2F8F7">• Kaygı Kurdu, Kaygıyla Serüvenler, Biyolojik Yaş &amp; Uzun Ömür</text>
   </g>
 
-  <!-- Governance Foundation Bar -->
-  <rect x="26" y="370" width="868" height="42" rx="11" fill="#16302D" stroke="#29524D" stroke-width="1.3"/>
-  <text x="172" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">%100 Tarayıcı İçi &amp; KVKK Uyumlu</text>
-  <text x="460" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">DOI / PMID / KÜB / Mevzuat Kaynaklı</text>
-  <text x="748" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" fill="#A7F3D0">29 Çevrimdışı PWA &amp; 29/29 GitHub Pro CI</text>
+  <!-- Footer Strip (24..896 = 872px -> 3 * 282 + 2 * 13 = 872px) -->
+  <g transform="translate(24, 386)">
+    <rect x="0" y="0" width="282" height="40" rx="10" fill="#162624" stroke="#243B37" stroke-width="1"/>
+    <text x="141" y="24.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#F2F8F7">%100 Tarayıcı İçi &amp; KVKK Uyumlu</text>
+
+    <g transform="translate(295, 0)">
+      <rect x="0" y="0" width="282" height="40" rx="10" fill="#162624" stroke="#243B37" stroke-width="1"/>
+      <text x="141" y="24.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#F2F8F7">Haftalık Otomatik DOI Doğrulaması</text>
+    </g>
+
+    <g transform="translate(590, 0)">
+      <rect x="0" y="0" width="282" height="40" rx="10" fill="#162624" stroke="#243B37" stroke-width="1"/>
+      <text x="141" y="24.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#6EE7D2">31 Açık Erişimli Araç · 14 Açık Depo</text>
+    </g>
+  </g>
 </svg>

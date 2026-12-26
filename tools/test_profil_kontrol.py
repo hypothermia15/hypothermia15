@@ -105,7 +105,7 @@ class ProfilKontrolTest(unittest.TestCase):
             (root / "assets" / "hero-light.svg").write_text(
                 _minimal_svg(
                     256,
-                    "<script>alert(1)</script><style>@keyframes x{}</style>Aralık 2026 31 Etkileşimli 30'u internetsiz 14 Açık Depo",
+                    "<script>alert(1)</script><style>@keyframes x{}</style>Aralık 2026 31 Etkileşimli 30'u internetsiz 14 Açık Depo 32 Etkileşimli 32 Araç 32 Açık Erişimli 15 Açık Depo 31'i internetsiz 31 rehber",
                 ),
                 encoding="utf-8",
             )
@@ -120,6 +120,12 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("31 Etkileşimli", errs)
             self.assertIn("30'u internetsiz", errs)
             self.assertIn("14 Açık Depo", errs)
+            self.assertIn("32 Etkileşimli", errs)
+            self.assertIn("32 Araç", errs)
+            self.assertIn("32 Açık Erişimli", errs)
+            self.assertIn("15 Açık Depo", errs)
+            self.assertIn("31'i internetsiz", errs)
+            self.assertIn("31 rehber", errs)
             self.assertIn("viewBox", errs)
             self.assertIn("<foreignObject", errs)
 
@@ -231,6 +237,18 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("pull_request", errs)
             self.assertIn("contents: read", errs)
             self.assertIn("write-all", errs)
+
+    def test_ecosystem_map_rejects_overlong_card_bullet_for_dejavu_margin(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            _seed_valid_repo(root)
+            overlong = "• Acil Konsültasyon (A4 güvenlik planı) &amp; ÇÖZGER / Adli ÇRS Pusulası"
+            (root / "assets" / "ecosystem-map-light.svg").write_text(
+                _minimal_svg(448, f'<text x="16" y="79" font-size="11.8">{overlong}</text>'),
+                encoding="utf-8",
+            )
+            errs = "\n".join(profil_kontrol.validate_repo(root))
+            self.assertIn("sag bosluk", errs)
 
 
 if __name__ == "__main__":

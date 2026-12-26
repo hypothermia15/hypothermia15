@@ -7,7 +7,7 @@
 
   <p>
     <a href="#one-cikanlar"><strong>Öne Çıkanlar</strong></a> &nbsp;·&nbsp;
-    <a href="#klinik-araclar">Klinik (6)</a> &nbsp;·&nbsp;
+    <a href="#klinik-araclar">Klinik (7)</a> &nbsp;·&nbsp;
     <a href="#asistan-egitimi">Asistan Eğitimi (9)</a> &nbsp;·&nbsp;
     <a href="#modeller-ve-gorevler">Modeller (10)</a> &nbsp;·&nbsp;
     <a href="#aileler-icin">Aile (7)</a> &nbsp;·&nbsp;
@@ -43,9 +43,10 @@
     <td width="50%" valign="top">
       <strong>Poliklinikteyim &amp; Konsültasyondayım</strong><br><br>
       · <a href="https://hypothermia15.github.io/crs-acil-konsultasyon/">Acil &amp; Konsültasyon Atlası</a> — A4 güvenlik planı, ajitasyon ve katatoni<br>
+      · <a href="https://hypothermia15.github.io/crs-cozger-mevzuat/">ÇÖZGER &amp; Adli ÇRS Pusulası</a> — Kurul, A4 BEP/okul formu, TCK 31–33 ve 18 yaş geçiş<br>
       · <a href="https://miracbarisusta.com/psikofarmakoloji-rehberi/">Psikofarmakoloji Rehberi</a> — 71 ilaç, mg/kg doz ve CYP450<br>
-      · <a href="https://miracbarisusta.com/olcek-puanlama/">Ölçek Puanlama</a> — 51 ölçek ve poliklinik rapor sepeti<br>
-      · <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">İstismar Bildirim Akışı</a> · <a href="https://miracbarisusta.com/ameliyat-sabahi/">Ameliyat Sabahı</a> · <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/">ÇRS YZ Kılavuzu</a>
+      · <a href="https://miracbarisusta.com/olcek-puanlama/">Ölçek Puanlama</a> — 51 ölçek ve poliklinik rapor sepeti · <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/">İstismar Bildirimi</a><br>
+      · <a href="https://miracbarisusta.com/ameliyat-sabahi/">Ameliyat Sabahı</a> · <a href="https://hypothermia15.github.io/crs-ai-prompt-rehberi/">ÇRS YZ Kılavuzu</a>
     </td>
     <td width="50%" valign="top">
       <strong>Asistanım &amp; Uzmanlığa Hazırlanıyorum</strong><br><br>
@@ -133,7 +134,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-map-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-map-light.svg">
-  <img src="assets/ecosystem-map-light.svg" alt="ÇRS Açık Dijital Kütüphane Haritası — 4 Sütunda 32 Araç" width="100%">
+  <img src="assets/ecosystem-map-light.svg" alt="ÇRS Açık Dijital Kütüphane Haritası — 4 Sütunda 33 Araç" width="100%">
 </picture>
 
 <br>
@@ -154,7 +155,7 @@
 
 - **Psikofarma:** [Klinik Seçici](https://hypothermia15.github.io/psikofarmarehber/#/secici) · [Geçiş Takvimi](https://hypothermia15.github.io/psikofarmarehber/#/degisim) · [CYP450](https://hypothermia15.github.io/psikofarmarehber/#/cyp) · [QTc &amp; Klozapin](https://hypothermia15.github.io/psikofarmarehber/#/izlem) · [FDA/TİTCK Onay](https://hypothermia15.github.io/psikofarmarehber/#/onay) · [İlk 10 RKÇ](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10) · [15 Vaka Sınavı](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/sinav)
 - **Ölçekler:** [CTRS-28](https://hypothermia15.github.io/olcek-puanlama/#conners-ogretmen) · [CPRS-48](https://hypothermia15.github.io/olcek-puanlama/#conners-ebeveyn) · [BRIEF](https://hypothermia15.github.io/olcek-puanlama/#brief-ebeveyn) · [SCARED](https://hypothermia15.github.io/olcek-puanlama/#scared) · [RCADS](https://hypothermia15.github.io/olcek-puanlama/#rcads) · [CDI](https://hypothermia15.github.io/olcek-puanlama/#cdi) · [CBCL](https://hypothermia15.github.io/olcek-puanlama/#cbcl) · [GGA/SDQ](https://hypothermia15.github.io/olcek-puanlama/#gga) · [SRS-2](https://hypothermia15.github.io/olcek-puanlama/#srs-2) · [ÇUAA](https://hypothermia15.github.io/olcek-puanlama/#cuaa) · [ISAS](https://hypothermia15.github.io/olcek-puanlama/#isas) · [ÇÇTÖ-28](https://hypothermia15.github.io/olcek-puanlama/#ccto)
-- **Asistan Kıdem Rotası:** 1. Yıl ([İlk 10 RKÇ](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10), [Acil Konsültasyon Atlası](https://hypothermia15.github.io/crs-acil-konsultasyon/), [Ölçek Puanlama](https://miracbarisusta.com/olcek-puanlama/), [İstismar Bildirim](https://hypothermia15.github.io/cocuk-istismari-bildirim/)) → 2–3. Yıl ([Makale Kulübü](https://hypothermia15.github.io/crs-makale-kulubu/), [4P Formülasyon](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/#/formulasyon), [Ameliyat Sabahı](https://miracbarisusta.com/ameliyat-sabahi/)) → Kıdemli ([Soru Bankası](https://hypothermia15.github.io/crs-soru-bankasi/), [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/), [YZ Kılavuzu](https://hypothermia15.github.io/crs-ai-prompt-rehberi/))
+- **Asistan Kıdem Rotası:** 1. Yıl ([İlk 10 RKÇ](https://hypothermia15.github.io/psikofarmarehber/#/calismalar/ilk10), [Acil Konsültasyon Atlası](https://hypothermia15.github.io/crs-acil-konsultasyon/), [Ölçek Puanlama](https://miracbarisusta.com/olcek-puanlama/), [İstismar Bildirim](https://hypothermia15.github.io/cocuk-istismari-bildirim/)) → 2–3. Yıl ([ÇÖZGER &amp; Adli ÇRS Pusulası](https://hypothermia15.github.io/crs-cozger-mevzuat/), [Makale Kulübü](https://hypothermia15.github.io/crs-makale-kulubu/), [4P Formülasyon](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/#/formulasyon), [Ameliyat Sabahı](https://miracbarisusta.com/ameliyat-sabahi/)) → Kıdemli ([Soru Bankası](https://hypothermia15.github.io/crs-soru-bankasi/), [Kendini Test Et](https://miracbarisusta.com/kendini-test-et/), [YZ Kılavuzu](https://hypothermia15.github.io/crs-ai-prompt-rehberi/))
 
 </details>
 
@@ -171,6 +172,7 @@
 | Kapak | Rehber | Ne İşe Yarar? | Erişim |
 | :---: | :--- | :--- | :---: |
 | <a href="https://hypothermia15.github.io/crs-acil-konsultasyon/"><img src="assets/thumbs/crs-acil-konsultasyon.jpg" width="84" alt="ÇRS Acil ve Pediatri Konsültasyon Cep Atlası"></a> | [**ÇRS Acil &amp; Pediatri Konsültasyon Cep Atlası**](https://hypothermia15.github.io/crs-acil-konsultasyon/) | Öz kıyım triyajı ve tek sayfa A4 Stanley–Brown güvenlik planı, yaş/kilo tavan korumalı akut ajitasyon (Project BETA), katatoni/toksidrom ayırıcı tanısı, Neyzi 2015 anoreksiya refeeding protokolü, konsültasyon notu üretici ve 25 DOI. | [**Aç&nbsp;→**](https://hypothermia15.github.io/crs-acil-konsultasyon/)<br><sub><a href="https://github.com/hypothermia15/crs-acil-konsultasyon">kod</a></sub> |
+| <a href="https://hypothermia15.github.io/crs-cozger-mevzuat/"><img src="assets/thumbs/crs-cozger-mevzuat.jpg" width="84" alt="ÇÖZGER, RAM / BEP ve Adli ÇRS Mevzuat ve Kurul Pusulası"></a> | [**ÇÖZGER, RAM / BEP ve Adli ÇRS Mevzuat &amp; Kurul Pusulası**](https://hypothermia15.github.io/crs-cozger-mevzuat/) | ÇÖZGER çoklu alan ve Ek-1/Ek-3 karar masası, tek sayfa A4 veli/okul BEP yönlendirme formu ve sınav tedbirleri, TCK 31–33 sağır-dilsiz +3 yaş adli değerlendirme, 18 yaş Balthazard/TMK 419 geçiş köprüsü ve 25 DOI. | [**Aç&nbsp;→**](https://hypothermia15.github.io/crs-cozger-mevzuat/)<br><sub><a href="https://github.com/hypothermia15/crs-cozger-mevzuat">kod</a></sub> |
 | <a href="https://miracbarisusta.com/psikofarmakoloji-rehberi/"><img src="assets/thumbs/psikofarmakoloji-rehberi.jpg" width="84" alt="Psikofarmakoloji Rehberi"></a> | [**Psikofarmakoloji Rehberi**](https://miracbarisusta.com/psikofarmakoloji-rehberi/) | 71 ilaç ve 8 depo form: klinik seçici, mg/kg ve mL/damla dozajı, 5×t½ simülatörü, CYP450/QTc araçları ve 35 köşe taşı RKÇ. | [**Aç&nbsp;→**](https://miracbarisusta.com/psikofarmakoloji-rehberi/)<br><sub><a href="https://github.com/hypothermia15/psikofarmarehber">kod</a></sub> |
 | <a href="https://miracbarisusta.com/olcek-puanlama/"><img src="assets/thumbs/olcek-puanlama.jpg" width="84" alt="Ölçek Puanlama"></a> | [**Ölçek Puanlama**](https://miracbarisusta.com/olcek-puanlama/) | 51 ÇRS ölçeği (344 formül) için yerel puanlayıcı: 7 poliklinik paketi, önceki vizit Δ karşılaştırması, rapor sepeti ve 32 DOI. | [**Aç&nbsp;→**](https://miracbarisusta.com/olcek-puanlama/) |
 | <a href="https://hypothermia15.github.io/cocuk-istismari-bildirim/"><img src="assets/thumbs/cocuk-istismari-bildirim.jpg" width="84" alt="Çocuk İstismarı Bildirim Akışı"></a> | [**Çocuk İstismarı ve İhmali Bildirim Akışı**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) | TCK 280 / 5395 ÇKK / ÇİM protokolü, 9 alanlı kırmızı bayraklar, 42 DOI, kontrol listesi ve [A4 Duvar Posteri (PDF ↓)](https://hypothermia15.github.io/cocuk-istismari-bildirim/assets/Cocuk_Istismari_Bildirim_Akis_Semasi.pdf). | [**Aç&nbsp;→**](https://hypothermia15.github.io/cocuk-istismari-bildirim/) |
@@ -252,7 +254,7 @@
   <img src="assets/section-research-light.svg" alt="Research Focus and Selected Publications" width="100%">
 </picture>
 
-I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz Mayıs University Faculty of Medicine** (Samsun, Türkiye), focusing on computational phenotyping in neurodevelopmental disorders, AI-supported medical education, and open-access, privacy-preserving clinical tools (**32 browser-based clinical &amp; educational tools**, 31 offline-capable).
+I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz Mayıs University Faculty of Medicine** (Samsun, Türkiye), focusing on computational phenotyping in neurodevelopmental disorders, AI-supported medical education, and open-access, privacy-preserving clinical tools (**33 browser-based clinical &amp; educational tools**, 32 offline-capable).
 
 <table>
   <tr>
@@ -355,7 +357,7 @@ I combine clinical child &amp; adolescent psychiatry with research at **Ondokuz 
 <br>
 
 - **Veri Kaydetmeme &amp; KVKK:** Tüm araçlar %100 tarayıcı içinde çalışır; klinik girdi araçları hasta yanıtlarını tarayıcı depolamasına da kaydetmez ve hiçbir sunucuya veri iletilmez.
-- **Kalite Güvencesi &amp; Çevrimdışı Kullanım:** 31 çevrimdışı destekli araçta otomatik bütünlük doğrulaması (`CODEOWNERS`, `dogrulama.yml`), Açık/Sepya/Koyu okuma temaları ve PubMed/Crossref doğrulamalı DOI kaynakçası bulunur; açık depolarda ve bu profilde haftalık otomatik `doi.org` doğrulaması (`tools/doi_kontrol.py`), ÇRS Soru Bankası’nda ise akıllı aralıklı tekrar (SM-2) yer alır.
+- **Kalite Güvencesi &amp; Çevrimdışı Kullanım:** 32 çevrimdışı destekli araçta otomatik bütünlük doğrulaması (`CODEOWNERS`, `dogrulama.yml`), Açık/Sepya/Koyu okuma temaları ve PubMed/Crossref doğrulamalı DOI kaynakçası bulunur; açık depolarda ve bu profilde haftalık otomatik `doi.org` doğrulaması (`tools/doi_kontrol.py`), ÇRS Soru Bankası’nda ise akıllı aralıklı tekrar (SM-2) yer alır.
 - **Telif ve Lisans Ayrımı:** © 2026 Doç. Dr. Miraç Barış Usta — Özgün rehber ve veri setleri özel depolardan herkese açık web sayfaları üzerinden yayınlanır ([LICENSE](LICENSE)); eğitim amaçlıdır, klinik tanı/tedavi yerine geçmez. Kaynak kodu açık depoların her biri kendi `LICENSE` (uyarlamalarda ek olarak `NOTICE.md`) dosyalarındaki lisans koşullarına (MIT, CC0-1.0, Unlicense, AGPL-3.0, CC BY-NC-SA 4.0 veya özgün telif) tabidir.
 - **Açık Kaynak Uyarlama Atıfları:** Özgün yazarlar ve lisanslar her deponun `UYARLAMA.md` / `NOTICE.md` / `LICENSE` dosyasında yer alır: Biyolojik Yaş ([The Longevity Initiative](https://github.com/ajsteele/bioage)), Uzun Ömür ([geekan](https://github.com/geekan/HowToLiveLonger)), neurarium ([Olivier Cornelis](https://github.com/thiswillbeyourgithub/neurarium)), Psikofarmakoloji ([lipsumation](https://github.com/lipsumation/psikofarmarehber)), Bipolar ([ciessielski](https://github.com/ciessielski/bipolar)), Dopamin ([Stefano Caronia](https://github.com/stefanocaronia/dopamine-simulator)), Dikkat Görevleri ([Cognitive Arcade](https://github.com/anyma-exe/cognitive-arcade)), DEHB'de Bir Sonraki Adım ([Danya Dotan](https://github.com/danyadotan/how-to-adhd)), Ruhsal Gelişim Atlası (Dr. Mehmet Tekden) ve [Nicky Case](https://ncase.me/) kamu malı eserleri.
 

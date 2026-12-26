@@ -1,0 +1,31 @@
+name: Profil Kalite
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'CITATION.cff'
+      - 'assets/**/*.svg'
+      - 'tools/**'
+      - '.github/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kalite:
+    name: Cevrimdisi Profil ve Birim Testleri
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Birim testlerini calistir
+        run: python3 -m unittest discover -s tools -p "test_*.py" -v
+      - name: Profil, SVG, README ve Copilot semalarini dogrula
+        run: python3 tools/profil_kontrol.py

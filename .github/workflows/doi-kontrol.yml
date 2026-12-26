@@ -1,0 +1,33 @@
+name: DOI Dogrulama (ortak)
+
+# Diger depolardan cagrilan ortak is akisi:
+#   jobs:
+#     doi:
+#       uses: hypothermia15/hypothermia15/.github/workflows/doi-kontrol.yml@main
+# Cagiran depodaki tum DOI'lerin doi.org uzerinde kayitli oldugunu dogrular.
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  doi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dogrulama aracini al
+        uses: actions/checkout@v4
+        with:
+          repository: hypothermia15/hypothermia15
+          ref: main
+          path: .doi-kontrol-araci
+          sparse-checkout: tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: DOI kayitlarini dogrula
+        run: python3 .doi-kontrol-araci/tools/doi_kontrol.py .

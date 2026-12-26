@@ -67,6 +67,12 @@ STALE_SVG = (
     "14 Açık Depo",
     "30'u internetsiz",
     "30 rehber",
+    "32 Etkileşimli",
+    "32 Araç",
+    "32 Açık Erişimli",
+    "15 Açık Depo",
+    "31'i internetsiz",
+    "31 rehber",
 )
 CLINICIAN_JARGON = ("PWA", "XML", "CODEOWNERS", "dogrulama.yml", "copilot-instructions", "SM-2")
 

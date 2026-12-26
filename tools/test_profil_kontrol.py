@@ -105,7 +105,7 @@ class ProfilKontrolTest(unittest.TestCase):
             (root / "assets" / "hero-light.svg").write_text(
                 _minimal_svg(
                     256,
-                    "<script>alert(1)</script><style>@keyframes x{}</style>Aralık 2026 31 Etkileşimli 30'u internetsiz 14 Açık Depo",
+                    "<script>alert(1)</script><style>@keyframes x{}</style>Aralık 2026 31 Etkileşimli 30'u internetsiz 14 Açık Depo 32 Etkileşimli 32 Araç 32 Açık Erişimli 15 Açık Depo 31'i internetsiz 31 rehber",
                 ),
                 encoding="utf-8",
             )
@@ -120,6 +120,12 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("31 Etkileşimli", errs)
             self.assertIn("30'u internetsiz", errs)
             self.assertIn("14 Açık Depo", errs)
+            self.assertIn("32 Etkileşimli", errs)
+            self.assertIn("32 Araç", errs)
+            self.assertIn("32 Açık Erişimli", errs)
+            self.assertIn("15 Açık Depo", errs)
+            self.assertIn("31'i internetsiz", errs)
+            self.assertIn("31 rehber", errs)
             self.assertIn("viewBox", errs)
             self.assertIn("<foreignObject", errs)
 

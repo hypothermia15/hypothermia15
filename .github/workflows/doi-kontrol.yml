@@ -26,7 +26,7 @@ jobs:
           ref: main
           path: .doi-kontrol-araci
           sparse-checkout: tools
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: DOI kayitlarini dogrula

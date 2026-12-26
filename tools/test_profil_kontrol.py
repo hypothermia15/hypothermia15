@@ -250,6 +250,13 @@ class ProfilKontrolTest(unittest.TestCase):
             errs = "\n".join(profil_kontrol.validate_repo(root))
             self.assertIn("sag bosluk", errs)
 
+    def test_real_repo_gitignore_covers_pycache(self) -> None:
+        repo_root = pathlib.Path(__file__).resolve().parent.parent
+        gitignore = repo_root / ".gitignore"
+        self.assertTrue(gitignore.is_file(), ".gitignore eksik")
+        txt = gitignore.read_text(encoding="utf-8")
+        self.assertIn("__pycache__/", txt)
+
 
 if __name__ == "__main__":
     unittest.main()

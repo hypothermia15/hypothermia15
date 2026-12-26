@@ -87,6 +87,12 @@ def _check_svgs(root: pathlib.Path, errors: list[str]) -> None:
         for stale in STALE_SVG:
             if stale in raw:
                 errors.append(f"svg: assets/{fname} eski/sabit ifade iceriyor: {stale}")
+        if "GitHub Pro CI" in raw:
+            errors.append(f"svg: assets/{fname} yasak pazarlama/jargon ifadesi iceriyor: GitHub Pro CI")
+        if not fname.startswith("section-research-"):
+            for jargon in CLINICIAN_JARGON:
+                if jargon in raw:
+                    errors.append(f"svg: assets/{fname} hekim vitrininde teknik jargon iceriyor: {jargon}")
 
 
 def _check_readme(root: pathlib.Path, errors: list[str]) -> None:
@@ -137,7 +143,8 @@ def _check_readme(root: pathlib.Path, errors: list[str]) -> None:
             errors.append(f"readme: eksik akademik/atif ogesi: {req}")
 
     ids = set(re.findall(r'id="([^"]+)"', txt))
-    for anchor in sorted(set(re.findall(r'href="#([^"]+)"', txt))):
+    anchors = set(re.findall(r'href="#([^"]+)"', txt)) | set(re.findall(r"\]\(#([^)\s]+)\)", txt))
+    for anchor in sorted(anchors):
         if anchor not in ids:
             errors.append(f"readme: kirik ic baglanti #{anchor}")
 
@@ -215,12 +222,16 @@ def _check_citation_and_copilot(root: pathlib.Path, errors: list[str]) -> None:
             errors.append("copilot: copilot-setup-steps.yml icinde 'copilot-setup-steps' job adi zorunlu")
         if "doi_kontrol.py" in cs:
             errors.append("copilot: copilot-setup-steps.yml dis ag gerektiren doi_kontrol.py cagirmamali")
+        if not re.search(r"^\s*contents:\s*read\s*$", cs, flags=re.M):
+            errors.append("copilot: copilot-setup-steps.yml icinde 'contents: read' izni zorunlu")
+        if "write-all" in cs:
+            errors.append("copilot: copilot-setup-steps.yml icinde 'write-all' izni kullanilamaz")
 
     pdoi = gh_dir / "workflows" / "profil-doi-kontrol.yml"
     if not pdoi.is_file():
         errors.append("workflow: .github/workflows/profil-doi-kontrol.yml eksik")
-    elif "pull_request:" not in pdoi.read_text(encoding="utf-8"):
-        errors.append("workflow: profil-doi-kontrol.yml icinde pull_request tetikleyicisi eksik")
+    elif not re.search(r"^\s*pull_request:\s*$", pdoi.read_text(encoding="utf-8"), flags=re.M):
+        errors.append("workflow: profil-doi-kontrol.yml icinde aktif pull_request tetikleyicisi eksik")
 
 
 def validate_repo(repo_root: pathlib.Path) -> list[str]:

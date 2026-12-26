@@ -196,6 +196,36 @@ class ProfilKontrolTest(unittest.TestCase):
             self.assertIn("restricted-agent.agent.md", errs)
             self.assertIn("tools:", errs)
 
+    def test_secondary_svg_jargon_markdown_anchor_commented_pr_and_permissions(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            _seed_valid_repo(root)
+            (root / "assets" / "doctor-guide-light.svg").write_text(
+                _minimal_svg(96, "<text>PWA ve GitHub Pro CI</text>"),
+                encoding="utf-8",
+            )
+            readme_path = root / "README.md"
+            readme_path.write_text(
+                readme_path.read_text(encoding="utf-8") + "\n[Kırık Markdown Çapası](#olmayan-capa)\n",
+                encoding="utf-8",
+            )
+            (root / ".github" / "workflows" / "profil-doi-kontrol.yml").write_text(
+                "name: Profil DOI\non:\n  push:\n    branches: [main]\n  # pull_request:\npermissions:\n  contents: read\njobs:\n  doi:\n    uses: x/y@main\n",
+                encoding="utf-8",
+            )
+            (root / ".github" / "workflows" / "copilot-setup-steps.yml").write_text(
+                "name: Copilot Setup Steps\non:\n  workflow_dispatch:\npermissions: write-all\n"
+                "jobs:\n  copilot-setup-steps:\n    runs-on: ubuntu-latest\n    steps:\n      - run: python3 tools/profil_kontrol.py\n",
+                encoding="utf-8",
+            )
+            errs = "\n".join(profil_kontrol.validate_repo(root))
+            self.assertIn("PWA", errs)
+            self.assertIn("GitHub Pro CI", errs)
+            self.assertIn("#olmayan-capa", errs)
+            self.assertIn("pull_request", errs)
+            self.assertIn("contents: read", errs)
+            self.assertIn("write-all", errs)
+
 
 if __name__ == "__main__":
     unittest.main()
